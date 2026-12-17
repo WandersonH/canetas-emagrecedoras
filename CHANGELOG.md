@@ -2,6 +2,28 @@
 
 Cada entrada diz o que mudou, por quê, o que foi executado de verdade, o que ficou pendente e onde está a evidência. As mais recentes ficam em cima.
 
+## 17/12/2026 · YouTube histórico (run 50129095466)
+
+**O que mudou**
+
+- data/youtube/historico.json: estimativa e vídeos lidos por termo e mês; manifesto do run.
+
+**Por quê**
+
+- Pedido do pesquisador em 23/11/2026 18h28: carga histórica do YouTube, pronta para sexta-feira 27/11.
+
+**O que foi executado de verdade**
+
+- Workflow 'YouTube histórico', run 50129095466: gravado data/manifestos/youtube_historico_20261217T184216Z.json: 488 de 840 pares termo × mês, 14 neste run, 12520 vídeos distintos (cota esgotada)
+
+**O que ficou pendente**
+
+- Seguir rodando um por dia até completar todos os pares termo × mês.
+
+**Onde está a evidência**
+
+- https://github.com/WandersonH/canetas-emagrecedoras/actions/runs/50129095466 e data/youtube/historico.json.
+
 ## 17/12/2026 · Dados públicos e checagens das agências (run 50123893125)
 
 **O que mudou**

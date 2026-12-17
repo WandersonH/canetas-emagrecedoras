@@ -1,17 +1,17 @@
 {
-  "obtido_em": "2026-11-27T08:21:49Z",
-  "run_id": "45965017345",
+  "obtido_em": "2026-12-17T18:42:16Z",
+  "run_id": "50129095466",
   "periodo": {
     "inicio": "2022-05-13",
-    "fim": "2026-11-27"
+    "fim": "2026-12-17"
   },
   "progresso": {
-    "feitos": 474,
-    "total": 825,
+    "feitos": 488,
+    "total": 840,
     "esgotou_cota_neste_run": true
   },
-  "videos_distintos": 12049,
-  "canais_distintos": 6399,
+  "videos_distintos": 12520,
+  "canais_distintos": 6700,
   "nota": "Estimativa = total que o YouTube informa para o termo naquele mês (aproximado). Lidos = até 50 vídeos por termo e mês.",
   "por_termo": [
     {
@@ -399,6 +399,13 @@
           "mes": "2026-11",
           "feito": true,
           "estimativa": 120295,
+          "lidos": 50,
+          "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 111503,
           "lidos": 50,
           "no_limite": true
         }
@@ -791,6 +798,13 @@
           "estimativa": 94890,
           "lidos": 50,
           "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 122546,
+          "lidos": 50,
+          "no_limite": true
         }
       ]
     },
@@ -1181,6 +1195,13 @@
           "estimativa": 4510,
           "lidos": 12,
           "no_limite": false
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 3295,
+          "lidos": 19,
+          "no_limite": false
         }
       ]
     },
@@ -1569,6 +1590,13 @@
           "mes": "2026-11",
           "feito": true,
           "estimativa": 306151,
+          "lidos": 50,
+          "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 329739,
           "lidos": 50,
           "no_limite": true
         }
@@ -1961,6 +1989,13 @@
           "estimativa": 99191,
           "lidos": 50,
           "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 103213,
+          "lidos": 50,
+          "no_limite": true
         }
       ]
     },
@@ -2349,6 +2384,13 @@
           "mes": "2026-11",
           "feito": true,
           "estimativa": 188106,
+          "lidos": 50,
+          "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 211633,
           "lidos": 50,
           "no_limite": true
         }
@@ -2741,6 +2783,13 @@
           "estimativa": 10404,
           "lidos": 43,
           "no_limite": false
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 6212,
+          "lidos": 38,
+          "no_limite": false
         }
       ]
     },
@@ -3129,6 +3178,13 @@
           "mes": "2026-11",
           "feito": true,
           "estimativa": 38881,
+          "lidos": 50,
+          "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 42286,
           "lidos": 50,
           "no_limite": true
         }
@@ -3521,6 +3577,13 @@
           "estimativa": 19611,
           "lidos": 50,
           "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 23614,
+          "lidos": 50,
+          "no_limite": true
         }
       ]
     },
@@ -3910,6 +3973,13 @@
           "feito": true,
           "estimativa": 140,
           "lidos": 33,
+          "no_limite": false
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 581,
+          "lidos": 43,
           "no_limite": false
         }
       ]
@@ -4301,6 +4371,13 @@
           "estimativa": 58,
           "lidos": 19,
           "no_limite": false
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 97,
+          "lidos": 34,
+          "no_limite": false
         }
       ]
     },
@@ -4690,6 +4767,13 @@
           "feito": true,
           "estimativa": 35,
           "lidos": 2,
+          "no_limite": false
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 42,
+          "lidos": 7,
           "no_limite": false
         }
       ]
@@ -5081,6 +5165,13 @@
           "estimativa": 555,
           "lidos": 5,
           "no_limite": false
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 385,
+          "lidos": 8,
+          "no_limite": false
         }
       ]
     },
@@ -5470,6 +5561,13 @@
           "feito": true,
           "estimativa": 3463,
           "lidos": 10,
+          "no_limite": false
+        },
+        {
+          "mes": "2026-12",
+          "feito": true,
+          "estimativa": 1630,
+          "lidos": 9,
           "no_limite": false
         }
       ]
@@ -5861,6 +5959,13 @@
           "estimativa": 32772,
           "lidos": 50,
           "no_limite": true
+        },
+        {
+          "mes": "2026-12",
+          "feito": false,
+          "estimativa": null,
+          "lidos": null,
+          "no_limite": null
         }
       ]
     }
