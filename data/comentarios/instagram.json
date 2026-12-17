@@ -193,6 +193,10 @@
   },
   "nuvem": [
     {
+      "forma": "protocolo",
+      "n": 19
+    },
+    {
       "forma": "listar",
       "n": 19
     },
@@ -201,15 +205,11 @@
       "n": 19
     },
     {
-      "forma": "protocolo",
-      "n": 19
-    },
-    {
-      "forma": "suplemento",
+      "forma": "semana",
       "n": 17
     },
     {
-      "forma": "semana",
+      "forma": "suplemento",
       "n": 17
     },
     {
@@ -229,7 +229,7 @@
       "n": 8
     },
     {
-      "forma": "bom",
+      "forma": "estar",
       "n": 8
     },
     {
@@ -237,20 +237,16 @@
       "n": 8
     },
     {
-      "forma": "estar",
+      "forma": "bom",
       "n": 8
-    },
-    {
-      "forma": "lula",
-      "n": 7
     },
     {
       "forma": "picanha",
       "n": 7
     },
     {
-      "forma": "comer",
-      "n": 6
+      "forma": "lula",
+      "n": 7
     },
     {
       "forma": "caneta",
@@ -261,11 +257,19 @@
       "n": 6
     },
     {
-      "forma": "dormir",
+      "forma": "comer",
+      "n": 6
+    },
+    {
+      "forma": "emagrecer",
       "n": 5
     },
     {
       "forma": "agua",
+      "n": 5
+    },
+    {
+      "forma": "prometer",
       "n": 5
     },
     {
@@ -277,11 +281,7 @@
       "n": 5
     },
     {
-      "forma": "prometer",
-      "n": 5
-    },
-    {
-      "forma": "emagrecer",
+      "forma": "dormir",
       "n": 5
     }
   ],
@@ -460,13 +460,13 @@
   "mencoes": {
     "nos": [
       {
-        "id": "A24420",
-        "rotulo": "A24420",
+        "id": "A24918",
+        "rotulo": "A24918",
         "tipo": "comentarista",
         "n": 0,
         "grupo": 1,
-        "x": 2.15,
-        "y": 0.4369
+        "x": 2.9059,
+        "y": 0.319
       },
       {
         "id": "M0001",
@@ -474,8 +474,8 @@
         "tipo": "marcada",
         "n": 1,
         "grupo": 1,
-        "x": 2.9059,
-        "y": 0.319
+        "x": 2.15,
+        "y": 0.4369
       },
       {
         "id": "C01468",
@@ -505,8 +505,8 @@
         "y": 1.2217
       },
       {
-        "id": "A24359",
-        "rotulo": "A24359",
+        "id": "A24857",
+        "rotulo": "A24857",
         "tipo": "comentarista",
         "n": 0,
         "grupo": 2,
@@ -514,8 +514,8 @@
         "y": 0.319
       },
       {
-        "id": "A4539",
-        "rotulo": "A4539",
+        "id": "A5038",
+        "rotulo": "A5038",
         "tipo": "comentarista",
         "n": 1,
         "grupo": 2,
@@ -624,7 +624,7 @@
     ],
     "arestas": [
       [
-        "A24420",
+        "A24918",
         "M0001",
         1
       ],
@@ -694,8 +694,8 @@
         1
       ],
       [
-        "A24359",
-        "A4539",
+        "A24857",
+        "A5038",
         1
       ]
     ],

@@ -3,206 +3,206 @@
 <graph defaultedgetype="undirected">
 <attributes class="node"><attribute id="0" title="tipo" type="string"/><attribute id="1" title="peso" type="double"/><attribute id="2" title="comunidade" type="string"/></attributes>
 <nodes>
-<node id="caneta" label="caneta"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="1757"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="mounjaro" label="mounjaro"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="1303"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="estar" label="estar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="1071"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="ozempic" label="ozempic"><attvalues><attvalue for="0" value="x"/><attvalue for="1" value="1027"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="video" label="video"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="927"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="medico" label="medico"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="880"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="medicamento" label="medicamento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="838"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="tirzepatida" label="tirzepatida"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="808"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="tomar" label="tomar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="776"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="perder" label="perder"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="768"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="peso" label="peso"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="760"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="tratamento" label="tratamento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="725"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="emagrecer" label="emagrecer"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="688"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="saude" label="saude"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="655"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="semaglutida" label="semaglutida"><attvalues><attvalue for="0" value="x"/><attvalue for="1" value="633"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="uso" label="uso"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="628"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="so" label="so"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="613"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="querer" label="querer"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="574"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="efeito" label="efeito"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="565"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="dose" label="dose"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="552"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="emagrecimento" label="emagrecimento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="551"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="dia" label="dia"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="533"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="novo" label="novo"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="533"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="obesidade" label="obesidade"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="524"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="anvisa" label="anvisa"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="522"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="brasil" label="brasil"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="520"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="paraguai" label="paraguai"><attvalues><attvalue for="0" value="tiktok"/><attvalue for="1" value="508"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="ficar" label="ficar"><attvalues><attvalue for="0" value="transcricao_kwai"/><attvalue for="1" value="505"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="usar" label="usar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="488"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="emagrecedora" label="emagrecedora"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="482"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="mes" label="mes"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="474"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="falar" label="falar"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="473"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="wegovy" label="wegovy"><attvalues><attvalue for="0" value="x"/><attvalue for="1" value="468"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="emagrecedoras" label="emagrecedoras"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="459"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="kg" label="kg"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="458"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="dar" label="dar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="433"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="risco" label="risco"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="431"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="semana" label="semana"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="415"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="entender" label="entender"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="402"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="comecar" label="comecar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="396"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="perda" label="perda"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="395"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="resultado" label="resultado"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="395"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="ano" label="ano"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="388"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="saber" label="saber"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="384"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="comprar" label="comprar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="379"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="melhor" label="melhor"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="368"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="precisar" label="precisar"><attvalues><attvalue for="0" value="instagram"/><attvalue for="1" value="367"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="bom" label="bom"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="353"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="mg" label="mg"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="336"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="retatrutida" label="retatrutida"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="334"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="comer" label="comer"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="333"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="acompanhamento" label="acompanhamento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="326"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="receita" label="receita"><attvalues><attvalue for="0" value="transcricao_kwai"/><attvalue for="1" value="319"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="corpo" label="corpo"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="318"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="remedio" label="remedio"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="317"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="diabetes" label="diabetes"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="307"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="estudo" label="estudo"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="304"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="canal" label="canal"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="303"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="caneta" label="caneta"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="1872"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="mounjaro" label="mounjaro"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="1404"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="ozempic" label="ozempic"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="1078"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="estar" label="estar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="989"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="video" label="video"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="983"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="medico" label="medico"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="949"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="medicamento" label="medicamento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="903"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="tirzepatida" label="tirzepatida"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="892"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="peso" label="peso"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="824"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="perder" label="perder"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="776"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="tomar" label="tomar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="728"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="tratamento" label="tratamento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="726"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="emagrecer" label="emagrecer"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="673"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="semaglutida" label="semaglutida"><attvalues><attvalue for="0" value="x"/><attvalue for="1" value="665"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="saude" label="saude"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="650"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="uso" label="uso"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="632"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="anvisa" label="anvisa"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="616"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="efeito" label="efeito"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="589"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="novo" label="novo"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="578"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="so" label="so"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="578"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="emagrecimento" label="emagrecimento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="573"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="querer" label="querer"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="552"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="dia" label="dia"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="550"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="dose" label="dose"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="543"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="obesidade" label="obesidade"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="536"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="emagrecedora" label="emagrecedora"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="525"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="paraguai" label="paraguai"><attvalues><attvalue for="0" value="tiktok"/><attvalue for="1" value="503"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="brasil" label="brasil"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="500"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="emagrecedoras" label="emagrecedoras"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="498"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="usar" label="usar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="485"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="falar" label="falar"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="475"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="ficar" label="ficar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="474"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="kg" label="kg"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="462"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="mes" label="mes"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="453"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="wegovy" label="wegovy"><attvalues><attvalue for="0" value="x"/><attvalue for="1" value="447"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="semana" label="semana"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="442"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="perda" label="perda"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="437"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="resultado" label="resultado"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="427"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="risco" label="risco"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="424"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="comecar" label="comecar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="405"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="entender" label="entender"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="404"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="retatrutida" label="retatrutida"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="396"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="ano" label="ano"><attvalues><attvalue for="0" value="x"/><attvalue for="1" value="381"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="saber" label="saber"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="378"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="dar" label="dar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="376"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="melhor" label="melhor"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="367"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="precisar" label="precisar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="367"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="estudo" label="estudo"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="366"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="acompanhamento" label="acompanhamento"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="364"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="comprar" label="comprar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="353"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="canal" label="canal"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="343"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="remedio" label="remedio"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="343"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="bom" label="bom"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="341"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="diabetes" label="diabetes"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="337"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="mg" label="mg"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="318"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="comer" label="comer"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="316"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="receita" label="receita"><attvalues><attvalue for="0" value="comum"/><attvalue for="1" value="316"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="colateral" label="colateral"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="313"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="conteudo" label="conteudo"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="309"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="dr" label="dr"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="304"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="glp" label="glp"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="303"/><attvalue for="2" value="G6"/></attvalues></node>
+<node id="vida" label="vida"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="302"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="corpo" label="corpo"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="299"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="explicar" label="explicar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="299"/><attvalue for="2" value="G3"/></attvalues></node>
 <node id="fome" label="fome"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="299"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="vida" label="vida"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="299"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="gente" label="gente"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="298"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="glp" label="glp"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="296"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="colateral" label="colateral"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="294"/><attvalue for="2" value="G6"/></attvalues></node>
-<node id="explicar" label="explicar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="292"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="dr" label="dr"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="291"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="funcionar" label="funcionar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="286"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="passar" label="passar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="286"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="risada" label="risada"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="285"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="dieta" label="dieta"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="283"/><attvalue for="2" value="G5"/></attvalues></node>
-<node id="paciente" label="paciente"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="272"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="farmacia" label="farmacia"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="270"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="achar" label="achar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="269"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="chegar" label="chegar"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="266"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="deixar" label="deixar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="266"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="gente" label="gente"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="292"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="deixar" label="deixar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="291"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="funcionar" label="funcionar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="288"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="chegar" label="chegar"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="287"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="farmacia" label="farmacia"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="284"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="aprovar" label="aprovar"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="280"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="passar" label="passar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="276"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="achar" label="achar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="270"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="dieta" label="dieta"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="270"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="sentir" label="sentir"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="267"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="contar" label="contar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="265"/><attvalue for="2" value="G1"/></attvalues></node>
 <node id="medicacao" label="medicacao"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="262"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="ajudar" label="ajudar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="260"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="vir" label="vir"><attvalues><attvalue for="0" value="transcricao_kwai"/><attvalue for="1" value="255"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="sentir" label="sentir"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="253"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="obrigar" label="obrigar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="252"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="produto" label="produto"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="251"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="conteudo" label="conteudo"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="250"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="forma" label="forma"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="250"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="vez" label="vez"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="242"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="contar" label="contar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="239"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="preco" label="preco"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="237"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="ver" label="ver"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="236"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="aprovar" label="aprovar"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="235"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="seguir" label="seguir"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="234"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="conseguir" label="conseguir"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="232"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="informacao" label="informacao"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="228"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="vc" label="vc"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="228"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="real" label="real"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="223"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="importante" label="importante"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="220"/><attvalue for="2" value="G4"/></attvalues></node>
-<node id="instagram" label="instagram"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="220"/><attvalue for="2" value="G3"/></attvalues></node>
-<node id="vender" label="vender"><attvalues><attvalue for="0" value="transcricao_tiktok"/><attvalue for="1" value="211"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="brasileiro" label="brasileiro"><attvalues><attvalue for="0" value="imprensa"/><attvalue for="1" value="206"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="diferenca" label="diferenca"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="204"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="to" label="to"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="202"/><attvalue for="2" value="G2"/></attvalues></node>
-<node id="alimentacao" label="alimentacao"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="201"/><attvalue for="2" value="G1"/></attvalues></node>
-<node id="inscrever" label="inscrever"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="201"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="ajudar" label="ajudar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="261"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="produto" label="produto"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="256"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="paciente" label="paciente"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="255"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="vir" label="vir"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="255"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="seguir" label="seguir"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="254"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="instagram" label="instagram"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="242"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="risada" label="risada"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="238"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="forma" label="forma"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="236"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="importante" label="importante"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="236"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="obrigar" label="obrigar"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="233"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="informacao" label="informacao"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="229"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="real" label="real"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="227"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="preco" label="preco"><attvalues><attvalue for="0" value="x"/><attvalue for="1" value="226"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="inscrever" label="inscrever"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="225"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="vez" label="vez"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="225"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="vc" label="vc"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="221"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="consulta" label="consulta"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="218"/><attvalue for="2" value="G4"/></attvalues></node>
+<node id="compartilhar" label="compartilhar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="217"/><attvalue for="2" value="G3"/></attvalues></node>
+<node id="acontecer" label="acontecer"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="215"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="parar" label="parar"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="214"/><attvalue for="2" value="G5"/></attvalues></node>
+<node id="alimentacao" label="alimentacao"><attvalues><attvalue for="0" value="youtube"/><attvalue for="1" value="212"/><attvalue for="2" value="G1"/></attvalues></node>
+<node id="conseguir" label="conseguir"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="211"/><attvalue for="2" value="G2"/></attvalues></node>
+<node id="ver" label="ver"><attvalues><attvalue for="0" value="comentario_youtube"/><attvalue for="1" value="211"/><attvalue for="2" value="G3"/></attvalues></node>
 </nodes><edges>
-<edge id="0" source="caneta" target="emagrecedora" weight="476"/>
-<edge id="1" source="caneta" target="emagrecedoras" weight="450"/>
-<edge id="2" source="caneta" target="emagrecer" weight="260"/>
-<edge id="3" source="caneta" target="anvisa" weight="209"/>
-<edge id="4" source="caneta" target="mounjaro" weight="197"/>
-<edge id="5" source="caneta" target="semaglutida" weight="184"/>
-<edge id="6" source="caneta" target="uso" weight="183"/>
-<edge id="7" source="caneta" target="medicamento" weight="170"/>
-<edge id="8" source="caneta" target="novo" weight="163"/>
-<edge id="9" source="caneta" target="emagrecimento" weight="158"/>
-<edge id="10" source="caneta" target="risco" weight="149"/>
-<edge id="11" source="caneta" target="saude" weight="145"/>
-<edge id="12" source="caneta" target="brasil" weight="141"/>
-<edge id="13" source="caneta" target="paraguai" weight="132"/>
-<edge id="14" source="caneta" target="entender" weight="96"/>
-<edge id="15" source="caneta" target="brasileiro" weight="89"/>
-<edge id="16" source="caneta" target="funcionar" weight="86"/>
-<edge id="17" source="caneta" target="saber" weight="85"/>
-<edge id="18" source="caneta" target="preco" weight="81"/>
-<edge id="19" source="caneta" target="precisar" weight="76"/>
-<edge id="20" source="caneta" target="chegar" weight="74"/>
-<edge id="21" source="caneta" target="falar" weight="73"/>
-<edge id="22" source="caneta" target="farmacia" weight="66"/>
-<edge id="23" source="caneta" target="vender" weight="65"/>
-<edge id="24" source="caneta" target="produto" weight="56"/>
-<edge id="25" source="caneta" target="diferenca" weight="55"/>
-<edge id="26" source="caneta" target="vir" weight="54"/>
-<edge id="27" source="caneta" target="contar" weight="50"/>
-<edge id="28" source="caneta" target="vez" weight="40"/>
-<edge id="29" source="caneta" target="alimentacao" weight="36"/>
-<edge id="30" source="mounjaro" target="ozempic" weight="324"/>
-<edge id="31" source="mounjaro" target="tirzepatida" weight="201"/>
-<edge id="32" source="mounjaro" target="video" weight="154"/>
-<edge id="33" source="mounjaro" target="peso" weight="144"/>
-<edge id="34" source="mounjaro" target="efeito" weight="120"/>
-<edge id="35" source="mounjaro" target="glp" weight="60"/>
-<edge id="36" source="mounjaro" target="retatrutida" weight="58"/>
-<edge id="37" source="estar" target="tomar" weight="232"/>
-<edge id="38" source="estar" target="perder" weight="204"/>
-<edge id="39" source="estar" target="dose" weight="161"/>
-<edge id="40" source="estar" target="mes" weight="154"/>
-<edge id="41" source="estar" target="semana" weight="138"/>
-<edge id="42" source="estar" target="usar" weight="125"/>
-<edge id="43" source="estar" target="dia" weight="115"/>
-<edge id="44" source="estar" target="comecar" weight="109"/>
-<edge id="45" source="estar" target="sentir" weight="96"/>
-<edge id="46" source="estar" target="dar" weight="82"/>
-<edge id="47" source="estar" target="ano" weight="82"/>
-<edge id="48" source="estar" target="comer" weight="71"/>
-<edge id="49" source="estar" target="passar" weight="61"/>
-<edge id="50" source="estar" target="bom" weight="55"/>
-<edge id="51" source="estar" target="gente" weight="50"/>
-<edge id="52" source="estar" target="achar" weight="49"/>
-<edge id="53" source="estar" target="conseguir" weight="48"/>
-<edge id="54" source="estar" target="vida" weight="45"/>
-<edge id="55" source="estar" target="risada" weight="45"/>
-<edge id="56" source="estar" target="ver" weight="41"/>
-<edge id="57" source="estar" target="vc" weight="35"/>
-<edge id="58" source="ozempic" target="wegovy" weight="236"/>
-<edge id="59" source="video" target="explicar" weight="147"/>
-<edge id="60" source="video" target="canal" weight="104"/>
-<edge id="61" source="video" target="dr" weight="66"/>
-<edge id="62" source="video" target="melhor" weight="59"/>
-<edge id="63" source="video" target="real" weight="58"/>
-<edge id="64" source="video" target="obrigar" weight="57"/>
-<edge id="65" source="video" target="forma" weight="56"/>
-<edge id="66" source="video" target="medicacao" weight="55"/>
-<edge id="67" source="video" target="deixar" weight="51"/>
-<edge id="68" source="video" target="ajudar" weight="46"/>
-<edge id="69" source="medico" target="acompanhamento" weight="177"/>
-<edge id="70" source="medico" target="tratamento" weight="163"/>
-<edge id="71" source="medico" target="paciente" weight="77"/>
-<edge id="72" source="medico" target="receita" weight="76"/>
-<edge id="73" source="medico" target="conteudo" weight="73"/>
-<edge id="74" source="medicamento" target="tratamento" weight="161"/>
-<edge id="75" source="medicamento" target="importante" weight="52"/>
-<edge id="76" source="tomar" target="ficar" weight="78"/>
-<edge id="77" source="tomar" target="to" weight="54"/>
-<edge id="78" source="perder" target="peso" weight="227"/>
-<edge id="79" source="perder" target="kg" weight="214"/>
-<edge id="80" source="perder" target="so" weight="96"/>
-<edge id="81" source="perder" target="dieta" weight="65"/>
-<edge id="82" source="peso" target="perda" weight="264"/>
-<edge id="83" source="peso" target="estudo" weight="88"/>
-<edge id="84" source="peso" target="resultado" weight="73"/>
-<edge id="85" source="peso" target="corpo" weight="55"/>
-<edge id="86" source="tratamento" target="obesidade" weight="205"/>
-<edge id="87" source="emagrecer" target="querer" weight="85"/>
-<edge id="88" source="emagrecer" target="remedio" weight="70"/>
-<edge id="89" source="saude" target="informacao" weight="70"/>
-<edge id="90" source="efeito" target="colateral" weight="263"/>
-<edge id="91" source="dose" target="mg" weight="112"/>
-<edge id="92" source="obesidade" target="diabetes" weight="118"/>
-<edge id="93" source="anvisa" target="aprovar" weight="156"/>
-<edge id="94" source="paraguai" target="comprar" weight="88"/>
-<edge id="95" source="canal" target="inscrever" weight="141"/>
-<edge id="96" source="canal" target="instagram" weight="60"/>
+<edge id="0" source="caneta" target="emagrecedora" weight="518"/>
+<edge id="1" source="caneta" target="emagrecedoras" weight="490"/>
+<edge id="2" source="caneta" target="emagrecer" weight="258"/>
+<edge id="3" source="caneta" target="anvisa" weight="233"/>
+<edge id="4" source="caneta" target="mounjaro" weight="211"/>
+<edge id="5" source="caneta" target="semaglutida" weight="198"/>
+<edge id="6" source="caneta" target="medicamento" weight="190"/>
+<edge id="7" source="caneta" target="uso" weight="189"/>
+<edge id="8" source="caneta" target="medico" weight="187"/>
+<edge id="9" source="caneta" target="novo" weight="173"/>
+<edge id="10" source="caneta" target="emagrecimento" weight="169"/>
+<edge id="11" source="caneta" target="risco" weight="147"/>
+<edge id="12" source="caneta" target="brasil" weight="144"/>
+<edge id="13" source="caneta" target="paraguai" weight="134"/>
+<edge id="14" source="caneta" target="usar" weight="122"/>
+<edge id="15" source="caneta" target="entender" weight="97"/>
+<edge id="16" source="caneta" target="saber" weight="93"/>
+<edge id="17" source="caneta" target="funcionar" weight="90"/>
+<edge id="18" source="caneta" target="precisar" weight="79"/>
+<edge id="19" source="caneta" target="preco" weight="73"/>
+<edge id="20" source="caneta" target="chegar" weight="65"/>
+<edge id="21" source="caneta" target="corpo" weight="64"/>
+<edge id="22" source="caneta" target="farmacia" weight="63"/>
+<edge id="23" source="caneta" target="vir" weight="61"/>
+<edge id="24" source="caneta" target="contar" weight="59"/>
+<edge id="25" source="caneta" target="produto" weight="57"/>
+<edge id="26" source="caneta" target="gente" weight="53"/>
+<edge id="27" source="caneta" target="acontecer" weight="51"/>
+<edge id="28" source="caneta" target="ajudar" weight="43"/>
+<edge id="29" source="caneta" target="alimentacao" weight="37"/>
+<edge id="30" source="mounjaro" target="ozempic" weight="356"/>
+<edge id="31" source="mounjaro" target="tirzepatida" weight="220"/>
+<edge id="32" source="mounjaro" target="peso" weight="171"/>
+<edge id="33" source="mounjaro" target="video" weight="162"/>
+<edge id="34" source="mounjaro" target="efeito" weight="135"/>
+<edge id="35" source="mounjaro" target="remedio" weight="76"/>
+<edge id="36" source="mounjaro" target="melhor" weight="60"/>
+<edge id="37" source="ozempic" target="wegovy" weight="223"/>
+<edge id="38" source="ozempic" target="glp" weight="68"/>
+<edge id="39" source="estar" target="tomar" weight="215"/>
+<edge id="40" source="estar" target="perder" weight="187"/>
+<edge id="41" source="estar" target="semana" weight="140"/>
+<edge id="42" source="estar" target="dose" weight="139"/>
+<edge id="43" source="estar" target="dia" weight="114"/>
+<edge id="44" source="estar" target="comecar" weight="108"/>
+<edge id="45" source="estar" target="sentir" weight="98"/>
+<edge id="46" source="estar" target="falar" weight="85"/>
+<edge id="47" source="estar" target="ano" weight="81"/>
+<edge id="48" source="estar" target="ficar" weight="70"/>
+<edge id="49" source="estar" target="dar" weight="70"/>
+<edge id="50" source="estar" target="comer" weight="68"/>
+<edge id="51" source="estar" target="bom" weight="58"/>
+<edge id="52" source="estar" target="passar" weight="52"/>
+<edge id="53" source="estar" target="achar" weight="46"/>
+<edge id="54" source="estar" target="conseguir" weight="42"/>
+<edge id="55" source="estar" target="risada" weight="41"/>
+<edge id="56" source="estar" target="vc" weight="39"/>
+<edge id="57" source="video" target="explicar" weight="143"/>
+<edge id="58" source="video" target="canal" weight="122"/>
+<edge id="59" source="video" target="compartilhar" weight="96"/>
+<edge id="60" source="video" target="querer" weight="83"/>
+<edge id="61" source="video" target="dr" weight="68"/>
+<edge id="62" source="video" target="forma" weight="56"/>
+<edge id="63" source="video" target="medicacao" weight="53"/>
+<edge id="64" source="video" target="obrigar" weight="52"/>
+<edge id="65" source="video" target="real" weight="52"/>
+<edge id="66" source="video" target="ver" weight="42"/>
+<edge id="67" source="medico" target="acompanhamento" weight="211"/>
+<edge id="68" source="medico" target="tratamento" weight="178"/>
+<edge id="69" source="medico" target="saude" weight="144"/>
+<edge id="70" source="medico" target="consulta" weight="117"/>
+<edge id="71" source="medico" target="conteudo" weight="112"/>
+<edge id="72" source="medico" target="receita" weight="84"/>
+<edge id="73" source="medico" target="paciente" weight="69"/>
+<edge id="74" source="medico" target="vida" weight="52"/>
+<edge id="75" source="medicamento" target="importante" weight="58"/>
+<edge id="76" source="tirzepatida" target="retatrutida" weight="73"/>
+<edge id="77" source="peso" target="perda" weight="310"/>
+<edge id="78" source="peso" target="perder" weight="242"/>
+<edge id="79" source="peso" target="estudo" weight="119"/>
+<edge id="80" source="peso" target="resultado" weight="83"/>
+<edge id="81" source="peso" target="parar" weight="59"/>
+<edge id="82" source="perder" target="kg" weight="213"/>
+<edge id="83" source="perder" target="so" weight="90"/>
+<edge id="84" source="perder" target="dieta" weight="61"/>
+<edge id="85" source="tratamento" target="obesidade" weight="202"/>
+<edge id="86" source="saude" target="informacao" weight="70"/>
+<edge id="87" source="anvisa" target="aprovar" weight="198"/>
+<edge id="88" source="efeito" target="colateral" weight="282"/>
+<edge id="89" source="dose" target="mg" weight="97"/>
+<edge id="90" source="obesidade" target="diabetes" weight="136"/>
+<edge id="91" source="paraguai" target="comprar" weight="71"/>
+<edge id="92" source="kg" target="mes" weight="150"/>
+<edge id="93" source="semana" target="vez" weight="38"/>
+<edge id="94" source="canal" target="inscrever" weight="156"/>
+<edge id="95" source="canal" target="instagram" weight="67"/>
+<edge id="96" source="canal" target="deixar" weight="64"/>
 <edge id="97" source="fome" target="sentir" weight="73"/>
-<edge id="98" source="seguir" target="instagram" weight="70"/>
+<edge id="98" source="seguir" target="instagram" weight="74"/>
 </edges>
 </graph>
 </gexf>

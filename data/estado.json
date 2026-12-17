@@ -1,6 +1,6 @@
 {
   "nota": "Gerado por scripts/build_estado.py a partir dos manifestos. Campo null é dado ausente.",
-  "manifestos_lidos": 69,
+  "manifestos_lidos": 70,
   "frentes": [
     {
       "id": "youtube",

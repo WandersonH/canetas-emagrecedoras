@@ -1,0 +1,54 @@
+{
+  "frente": "venda_irregular",
+  "etapa": "gratis",
+  "run_id": "50129340792",
+  "iniciado_em": "2026-12-17T18:53:23Z",
+  "terminado_em": "2026-12-17T18:53:33Z",
+  "consulta": {
+    "fontes": [
+      "youtube",
+      "tiktok",
+      "instagram",
+      "x",
+      "kwai",
+      "comentario_youtube",
+      "comentario_tiktok",
+      "comentario_instagram",
+      "comentario_x",
+      "transcricao_tiktok",
+      "transcricao_kwai",
+      "transcricao_youtube"
+    ],
+    "inicio": "2022-05-13",
+    "fim": "2026-12-17",
+    "regras": "data/config/venda_irregular.json"
+  },
+  "universo": {
+    "valor": 44894,
+    "fonte": "textos de redes já coletados no período (publicações, comentários e falas)"
+  },
+  "lido": 44894,
+  "amostra": {
+    "n": 704,
+    "como": "candidatos da triagem automática, revisão pendente"
+  },
+  "parou_por": "lista_inteira",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/venda/agregado.json",
+      "sha256": "2717848e5530fee1b1e3bfc27eb6a9e1c2243fbd8d4a1eb27f11fd858e573612",
+      "bytes": 17345,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [
+    {
+      "caminho": "terceiros/venda_irregular/candidatos_20261217T185323Z.csv",
+      "sha256": "e8fae747c0bf13435abcae3f7b9246f73982b048b15e5eb1f0ccdab2f499ffbb",
+      "bytes": 944046,
+      "linhas": 705
+    }
+  ],
+  "bloqueios": []
+}
