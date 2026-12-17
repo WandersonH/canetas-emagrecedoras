@@ -141,6 +141,40 @@ def ler_bruto(pasta: pathlib.Path) -> tuple[list[dict], list[dict]]:
     return buscas, videos
 
 
+def gravar_tabela(privado: pathlib.Path, carimbo: str, buscas: list[dict], videos: list[dict]) -> pathlib.Path:
+    """Tabela de vídeos no privado: metadados e descrição (texto de terceiros), uma linha por vídeo.
+
+    A descrição vem de videos.list, com os espaços normalizados e até 2.000 caracteres, como na carga histórica."""
+    tabela = privado / "terceiros" / "youtube" / f"videos_{carimbo}.csv"
+    tabela.parent.mkdir(parents=True, exist_ok=True)
+    termos_do_video = collections.defaultdict(list)
+    for b in buscas:
+        for vid in b["ids"]:
+            termos_do_video[vid].append(b["termo"])
+    with open(tabela, "w", encoding="utf-8", newline="") as arquivo:
+        escritor = csv.writer(arquivo)
+        escritor.writerow(["video_id", "termos", "publicado_em", "canal_id", "canal", "titulo", "descricao", "visualizacoes",
+                           "curtidas", "comentarios", "duracao"])
+        for v in videos:
+            s, e = v["snippet"], v.get("statistics") or {}
+            escritor.writerow([v["id"], "|".join(dict.fromkeys(termos_do_video[v["id"]])), s.get("publishedAt"),
+                               s.get("channelId"), s.get("channelTitle"), s.get("title"),
+                               " ".join((s.get("description") or "").split())[:2000], e.get("viewCount"),
+                               e.get("likeCount"), e.get("commentCount"), (v.get("contentDetails") or {}).get("duration")])
+    return tabela
+
+
+def tabela_do_bruto(privado: pathlib.Path, pasta: pathlib.Path) -> int:
+    """Refaz só a tabela de vídeos de uma coleta a partir do bruto guardado, sem consultar a API.
+
+    Serve para a tabela da coleta de 23/11/2026, gravada sem a coluna de descrição; o bruto não é alterado."""
+    buscas, videos = ler_bruto(pasta)
+    tabela = gravar_tabela(privado, pasta.name, buscas, videos)
+    com = sum(1 for v in videos if (v["snippet"].get("description") or "").strip())
+    print(f"{tabela.relative_to(privado)}: {len(videos)} vídeos, {com} com descrição")
+    return 0
+
+
 def reconstruir(privado: pathlib.Path, pasta: pathlib.Path, run_id: str | None) -> int:
     buscas, videos = ler_bruto(pasta)
     carimbo = pasta.name  # AAAAMMDDTHHMMSSZ do início da coleta original
@@ -182,8 +216,81 @@ def main(argumentos=None) -> int:
     leitor.add_argument("--privado", required=True)
     leitor.add_argument("--run-id", default=None)
     leitor.add_argument("--do-bruto", default=None, help="pasta do bruto no privado; não consulta a API")
+    leitor.add_argument("--tabela-do-bruto", default=None, help="pasta do bruto no privado; refaz só a tabela de vídeos, sem a API")
     opcoes = leitor.parse_args(argumentos)
     privado = pathlib.Path(opcoes.privado)
+    if opcoes.tabela_do_bruto:
+        return tabela_do_bruto(privado, privado / opcoes.tabela_do_bruto)
+    if opcoes.do_bruto:
+        return reconstruir(privado, privado / opcoes.do_bruto, opcoes.run_id)
+    chave = os.environ.get("YOUTUBE_API_KEY", "")
+    inicio, fim = rede.periodo_lido(gratuita=True)
+    termos = rede.termos_de_busca()
+    manifesto = rede.Manifesto("youtube", {"termos": [t["termo"] for t in termos], "inicio": inicio.isoformat(),
+                                           "fim": fim.isoformat(), "ordem": "date", "regiao": "BR", "idioma": "pt",
+                                           "max_paginas_por_termo": MAX_PAGINAS, "por_pagina": POR_PAGINA},
+                               opcoes.run_id)
+    if not chave:
+        manifesto.bloqueio("YOUTUBE_API_KEY ausente")
+        manifesto.gravar()
+        print("BLOQUEADO: YOUTUBE_API_KEY ausente")
+        return 1
+    pasta = privado / "bruto" / "youtube" / rede.carimbo(manifesto.dados["iniciado_em"])
+    pasta.mkdir(parents=True, exist_ok=True)
+    buscas = []
+    for t in termos:
+        try:
+            busca = buscar_termo(chave, t["termo"], inicio, fim)
+        except Exception as erro:  # cota esgotada, chave recusada, rede
+            manifesto.bloqueio(f"busca '{t['termo']}': {type(erro).__name__}: {erro}")
+            continue
+        caminho = pasta / f"busca_{len(buscas):02d}.json"
+        caminho.write_text(json.dumps({"termo": t["termo"], "paginas": busca.pop("bruto")}, ensure_ascii=False), encoding="utf-8")
+        manifesto.arquivo(caminho, privado, privado=True)
+        buscas.append(busca)
+        print(f"{t['termo']}: estimativa {busca['universo_estimado']}, lidos {busca['lido']}, {busca['parou_por']}")
+    ids = list(dict.fromkeys(vid for b in buscas for vid in b["ids"]))
+    videos = []
+    try:
+        videos = detalhes(chave, ids)
+    except Exception as erro:
+        manifesto.bloqueio(f"detalhes: {type(erro).__name__}: {erro}")
+    caminho = pasta / "videos.json"
+    caminho.write_text(json.dumps(videos, ensure_ascii=False), encoding="utf-8")
+    manifesto.arquivo(caminho, privado, privado=True)
+    tabela = gravar_tabela(privado, rede.carimbo(manifesto.dados["iniciado_em"]), buscas, videos)
+    manifesto.arquivo(tabela, privado, privado=True)
+    return publicar(manifesto, buscas, videos, inicio, fim, run_id, iniciado)
+
+
+def publicar(manifesto, buscas, videos, inicio, fim, run_id, obtido_em) -> int:
+    agregado = agregar(buscas, videos, inicio, fim)
+    agregado.update({"obtido_em": obtido_em, "run_id": run_id})
+    destino = comum.RAIZ / "data" / "youtube" / "agregado.json"
+    comum.gravar(destino, agregado)
+    manifesto.arquivo(destino, comum.RAIZ)
+    lido = sum(b["lido"] for b in buscas) if buscas else None
+    manifesto.dados.update({
+        "universo": {"valor": None, "fonte": "O YouTube informa só uma estimativa por termo (pageInfo.totalResults), registrada em data/youtube/agregado.json; os termos se sobrepõem e a soma não é universo."},
+        "lido": lido,
+        "amostra": {"n": agregado["videos_distintos"] if buscas else None,
+                    "como": f"vídeos distintos da busca por data, até {MAX_PAGINAS} páginas de {POR_PAGINA} por termo"},
+        "parou_por": "limite" if any(b["parou_por"] == "limite" for b in buscas) else ("fim_dos_resultados" if buscas else None),
+    })
+    print(f"gravado {manifesto.gravar().relative_to(comum.RAIZ)}: {agregado['videos_distintos']} vídeos distintos")
+    return 0 if buscas else 1
+
+
+def main(argumentos=None) -> int:
+    leitor = argparse.ArgumentParser(description="Coleta de vídeos do YouTube por termo.")
+    leitor.add_argument("--privado", required=True)
+    leitor.add_argument("--run-id", default=None)
+    leitor.add_argument("--do-bruto", default=None, help="pasta do bruto no privado; não consulta a API")
+    leitor.add_argument("--tabela-do-bruto", default=None, help="pasta do bruto no privado; refaz só a tabela de vídeos, sem a API")
+    opcoes = leitor.parse_args(argumentos)
+    privado = pathlib.Path(opcoes.privado)
+    if opcoes.tabela_do_bruto:
+        return tabela_do_bruto(privado, privado / opcoes.tabela_do_bruto)
     if opcoes.do_bruto:
         return reconstruir(privado, privado / opcoes.do_bruto, opcoes.run_id)
     chave = os.environ.get("YOUTUBE_API_KEY", "")

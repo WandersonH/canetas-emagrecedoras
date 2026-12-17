@@ -2,6 +2,33 @@
 
 Cada entrada diz o que mudou, por quê, o que foi executado de verdade, o que ficou pendente e onde está a evidência. As mais recentes ficam em cima.
 
+## 17/12/2026 · Descrição dos vídeos na coleta recente do YouTube
+
+**O que mudou**
+
+- `scripts/collect_youtube.py`:
+  - a tabela de vídeos no privado passa a gravar a coluna `descricao`, a descrição de videos.list com os espaços normalizados e até 2.000 caracteres, como na carga histórica;
+  - novo modo `--tabela-do-bruto`, que refaz só essa tabela a partir do bruto, sem consultar a API.
+
+**Por quê**
+
+- A tabela da coleta recente saía sem a descrição, embora a API a devolvesse. No corpus (IRaMuTeQ, CHD, redes), os 3.001 vídeos de 23/11 tinham só o título. Pergunta do pesquisador em 17/12/2026, por chat: "estamos coletando as descrições dos vídeos?".
+
+**O que foi executado de verdade**
+
+- `--tabela-do-bruto bruto/youtube/20261123T204018Z` num clone do privado: 3.001 vídeos, 2.435 com descrição, 304 cortados em 2.000 caracteres. As colunas antigas ficaram iguais (0 diferenças). Gravado no privado, commit bf1f825.
+- Na carga histórica, que já gravava a descrição, 8.950 de 12.049 vídeos têm descrição.
+- `python -m unittest discover -s tests` OK.
+
+**O que ficou pendente**
+
+- Rodar as Análises para o corpus ler as descrições.
+- Retomar as coletas até fechar dezembro, pedido do pesquisador em 17/12/2026.
+
+**Onde está a evidência**
+
+- Este commit e o commit bf1f825 do repositório privado.
+
 ## 27/11/2026 · Análises de texto e redes (run 45965312190)
 
 **O que mudou**
