@@ -1,25 +1,12 @@
 {
-  "obtido_em": "2026-11-23T21:06:21Z",
-  "run_id": "45264522808",
+  "obtido_em": "2026-12-17T18:15:33Z",
+  "run_id": "50118964356",
   "periodo": {
-    "inicio": "2025-01-01",
-    "fim": "2026-11-23"
+    "inicio": "2022-05-13",
+    "fim": "2026-12-17"
   },
   "nota": "Rótulo e texto são das agências. Quem fez a alegação é omitido.",
   "checagens": [
-    {
-      "alegacao": "How Do I Protect My Muscle Mass on Ozempic or Other GLP-1 Medications?",
-      "agencia": "FitChef",
-      "site": "fitchef.com",
-      "rotulo": "True",
-      "titulo": "How Do I Protect Muscle on Ozempic? What Trials in People Dieting ...",
-      "data": "2026-05-22",
-      "idioma": "en",
-      "link": "https://fitchef.com/claims/glp1-muscle-protection/",
-      "termos": [
-        "Ozempic"
-      ]
-    },
     {
       "alegacao": "Australia’s therapeutic goods regulator has approved a new weight loss treatment.",
       "agencia": "AAP",
@@ -35,26 +22,13 @@
     },
     {
       "alegacao": "Pharmaceutical companies behind weight loss and diabetes medication such as Ozempic are facing a lawsuit that could potentially pay out more than $2 billion.",
-      "agencia": "Snopes",
+      "agencia": "Snopes.com",
       "site": "snopes.com",
       "rotulo": "Mostly True",
       "titulo": "Ozempic, other weight-loss drug makers face lawsuits. Here's what ...",
       "data": "2025-08-20",
       "idioma": "en",
       "link": "https://www.snopes.com/fact-check/ozempic-2-billion-lawsuit/",
-      "termos": [
-        "Ozempic"
-      ]
-    },
-    {
-      "alegacao": "study concluded that ozempic causes blindness",
-      "agencia": "Lead Stories",
-      "site": "leadstories.com",
-      "rotulo": "Not Causation",
-      "titulo": "Fact Check: January 2025 Study Did NOT Conclude Ozempic ...",
-      "data": "2025-02-12",
-      "idioma": "en",
-      "link": "https://leadstories.com/hoax-alert/2025/02/fact-check-january-2025-study-did-not-conclude-ozempic-caused-blindness.html",
       "termos": [
         "Ozempic"
       ]
@@ -73,14 +47,14 @@
       ]
     },
     {
-      "alegacao": "Denmark announced an export tariff on Ozempic to the US, discount for Canada, in response to Trump's Greenland threats",
-      "agencia": "Lead Stories",
-      "site": "leadstories.com",
-      "rotulo": "Didn't Happen",
-      "titulo": "Fact Check: Denmark Did NOT Announce 500% Export Tariff On ...",
-      "data": "2025-02-01",
+      "alegacao": "Ozempic could cause unplanned pregnancy",
+      "agencia": "WCNC",
+      "site": "wcnc.com",
+      "rotulo": "True",
+      "titulo": "Can taking Ozempic cause an unplanned pregnancy? | wcnc.com",
+      "data": "2024-04-02",
       "idioma": "en",
-      "link": "https://leadstories.com/hoax-alert/2025/01/fact-check-denmark-did-not-announce-500-percent-export-tariff-on-ozempic-to-us.html",
+      "link": "https://www.wcnc.com/article/news/verify/ozempic-birth-control-pregnancy-women-health/275-d95e888d-5586-4ada-aee8-b52716c3d5cd",
       "termos": [
         "Ozempic"
       ]

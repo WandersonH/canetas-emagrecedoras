@@ -1,0 +1,54 @@
+{
+  "frente": "imprensa",
+  "etapa": "gratis",
+  "run_id": "50118964356",
+  "iniciado_em": "2026-12-17T17:55:21Z",
+  "terminado_em": "2026-12-17T18:15:33Z",
+  "consulta": {
+    "termos": [
+      "semaglutida",
+      "tirzepatida",
+      "liraglutida",
+      "Ozempic",
+      "Wegovy",
+      "Mounjaro",
+      "Saxenda",
+      "caneta emagrecedora",
+      "caneta para emagrecer",
+      "caneta do Paraguai",
+      "tirzepatida manipulada",
+      "semaglutida manipulada",
+      "Ozempic sem receita",
+      "Mounjaro sem receita",
+      "retatrutida"
+    ],
+    "inicio": "2022-05-13",
+    "fim": "2026-12-17",
+    "fatia": "mês",
+    "limite_por_consulta": 100,
+    "fonte": "https://news.google.com/rss/search",
+    "regiao": "BR",
+    "idioma": "pt-BR"
+  },
+  "universo": {
+    "valor": null,
+    "fonte": "O Google Notícias não informa o total de resultados."
+  },
+  "lido": 14585,
+  "amostra": {
+    "n": 9961,
+    "como": "notícias distintas (link) do RSS, por termo e mês, até 100 por consulta"
+  },
+  "parou_por": "limite",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/imprensa/resultados.json",
+      "sha256": "bbfdd44cb56ef7bf5497b6d296d46168a15e63e786f0d589a8f8636f7ce38b8a",
+      "bytes": 6792787,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [],
+  "bloqueios": []
+}

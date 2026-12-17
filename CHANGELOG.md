@@ -2,6 +2,33 @@
 
 Cada entrada diz o que mudou, por quê, o que foi executado de verdade, o que ficou pendente e onde está a evidência. As mais recentes ficam em cima.
 
+## 17/12/2026 · Coletas grátis (run 50118964356)
+
+**O que mudou**
+
+- Manifestos em data/manifestos/, resultados públicos em data/youtube, data/trends, data/imprensa e data/checagens, e data/estado.json.
+
+**Por quê**
+
+- Coletas grátis pedidas pelo pesquisador em 23/11/2026, no período lido de data/config/projeto.json.
+
+**O que foi executado de verdade**
+
+- Workflow 'Coletas grátis', disparo manual, run 50118964356, frentes: youtube trends imprensa checagens.
+- gravado data/manifestos/youtube_20261217T175236Z.json: 3084 vídeos distintos
+- gravado data/manifestos/trends_20261217T175325Z.json: 4 de 4 grupos
+- gravado data/manifestos/imprensa_20261217T175521Z.json: 9961 notícias, 55 consultas no limite
+- gravado data/manifestos/checagens_20261217T181533Z.json: 4 checagens no período
+- gravado data/estado.json: 9 frentes, 9 com coleta
+
+**O que ficou pendente**
+
+- Escolha do marco e das janelas; leitura e codificação do conteúdo coletado.
+
+**Onde está a evidência**
+
+- https://github.com/WandersonH/canetas-emagrecedoras/actions/runs/50118964356 e os manifestos deste run em data/manifestos/.
+
 ## 17/12/2026 · Descrição dos vídeos na coleta recente do YouTube
 
 **O que mudou**

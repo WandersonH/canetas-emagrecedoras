@@ -1,0 +1,123 @@
+{
+  "frente": "trends",
+  "etapa": "gratis",
+  "run_id": "50118964356",
+  "iniciado_em": "2026-12-17T17:53:25Z",
+  "terminado_em": "2026-12-17T17:55:21Z",
+  "consulta": {
+    "grupos": [
+      {
+        "nome": "marcas",
+        "termos": [
+          "Ozempic",
+          "Wegovy",
+          "Mounjaro",
+          "Saxenda"
+        ]
+      },
+      {
+        "nome": "substancias",
+        "termos": [
+          "semaglutida",
+          "tirzepatida",
+          "liraglutida"
+        ]
+      },
+      {
+        "nome": "nomes_populares",
+        "termos": [
+          "caneta emagrecedora",
+          "caneta para emagrecer",
+          "Ozempic"
+        ]
+      },
+      {
+        "nome": "venda_irregular",
+        "termos": [
+          "caneta do Paraguai",
+          "retatrutida",
+          "tirzepatida manipulada",
+          "Mounjaro"
+        ]
+      }
+    ],
+    "periodo": "2022-05-13 2026-12-17",
+    "geo": "BR",
+    "aviso": "Índice de 0 a 100 relativo dentro de cada grupo; não é volume."
+  },
+  "universo": {
+    "valor": null,
+    "fonte": "O Google Trends dá índice relativo de 0 a 100, sem total de buscas."
+  },
+  "lido": 964,
+  "amostra": {
+    "n": 4,
+    "como": "grupos de termos com série semanal no Brasil (índice 0-100)"
+  },
+  "parou_por": "data_inicial",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/trends/20261217T175325Z/marcas__serie.csv",
+      "sha256": "7f17166772eab5f22ae942b9b02467074f4dea2a8c11d001bca4bd55d8a08b9f",
+      "bytes": 13044,
+      "linhas": 242
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/marcas__uf.csv",
+      "sha256": "53eb9461d9ce1d148b8e915daaf60b7f5d068cacf6789880f73b904ea06aee1a",
+      "bytes": 773,
+      "linhas": 28
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/marcas__relacionados.csv",
+      "sha256": "55a8e3915026bc38a83640c01fe2a4473356d4e99b8f048ddc6a7617209af41e",
+      "bytes": 11233,
+      "linhas": 188
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/substancias__serie.csv",
+      "sha256": "bb11341b348f4a7d67c5825dfe37a1194781a547e5e94be7ac28360a55a5d977",
+      "bytes": 12333,
+      "linhas": 242
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/substancias__uf.csv",
+      "sha256": "6f379d4803e7f1cad4bedb40c4cff9aae357768a28356269cb80f244b0ea00ad",
+      "bytes": 714,
+      "linhas": 28
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/nomes_populares__serie.csv",
+      "sha256": "758b5a202d8912ba20843ca239676273a89839bfc820ab9d56dc455cb3a4986a",
+      "bytes": 12391,
+      "linhas": 242
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/nomes_populares__uf.csv",
+      "sha256": "c321a11ff6b41accf6615e2954f2570c1d744b6d3a90f36ca63791020adbc725",
+      "bytes": 701,
+      "linhas": 28
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/venda_irregular__serie.csv",
+      "sha256": "be02de69072002a98224cfd9fcba4355a6970caba31b18eabb7a85a223036798",
+      "bytes": 12763,
+      "linhas": 242
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/venda_irregular__uf.csv",
+      "sha256": "c03fab77f67de44e390a506a60d83bef9ef6e3d071e8982650c4edd718ed71ab",
+      "bytes": 768,
+      "linhas": 28
+    },
+    {
+      "caminho": "data/trends/20261217T175325Z/venda_irregular__relacionados.csv",
+      "sha256": "c8336860b1c99c4ded3b181d79f21073bfc45804c7c70037aba2e3d6e1a98708",
+      "bytes": 4695,
+      "linhas": 71
+    }
+  ],
+  "arquivos_privados": [],
+  "bloqueios": []
+}

@@ -1,0 +1,157 @@
+{
+  "frente": "youtube",
+  "etapa": "gratis",
+  "run_id": "50118964356",
+  "iniciado_em": "2026-12-17T17:52:36Z",
+  "terminado_em": "2026-12-17T17:53:25Z",
+  "consulta": {
+    "termos": [
+      "semaglutida",
+      "tirzepatida",
+      "liraglutida",
+      "Ozempic",
+      "Wegovy",
+      "Mounjaro",
+      "Saxenda",
+      "caneta emagrecedora",
+      "caneta para emagrecer",
+      "caneta do Paraguai",
+      "tirzepatida manipulada",
+      "semaglutida manipulada",
+      "Ozempic sem receita",
+      "Mounjaro sem receita",
+      "retatrutida"
+    ],
+    "inicio": "2022-05-13",
+    "fim": "2026-12-17",
+    "ordem": "date",
+    "regiao": "BR",
+    "idioma": "pt",
+    "max_paginas_por_termo": 5,
+    "por_pagina": 50
+  },
+  "universo": {
+    "valor": null,
+    "fonte": "O YouTube informa só uma estimativa por termo (pageInfo.totalResults), registrada em data/youtube/agregado.json; os termos se sobrepõem e a soma não é universo."
+  },
+  "lido": 3359,
+  "amostra": {
+    "n": 3084,
+    "como": "vídeos distintos da busca por data, até 5 páginas de 50 por termo"
+  },
+  "parou_por": "limite",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/youtube/agregado.json",
+      "sha256": "c60a7408e9970b399832713c255a7c430382622ecd7459cb615631795ff90e56",
+      "bytes": 9804,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_00.json",
+      "sha256": "909514fe54383cf8fa875505fb761e0c2e66d8fad8cccdae08b7ca02ff6e8119",
+      "bytes": 273982,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_01.json",
+      "sha256": "e8b198db6f993626ba5049718f1559a4481262f8b9f321c8fabc13e182a155b2",
+      "bytes": 269741,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_02.json",
+      "sha256": "0ecf92ed12ae441119eef0b0acb9af7eec8a5b12069451f2f65e7859ff98423b",
+      "bytes": 259279,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_03.json",
+      "sha256": "d02a3a55de5f9ff9dbd98ffc2d6101159808ff5376a560e8a5f01c4f53926060",
+      "bytes": 275215,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_04.json",
+      "sha256": "2fa0b7313ee88f559bee583f5f906764ada1e725e890e93737e2daf47a77c7ec",
+      "bytes": 272027,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_05.json",
+      "sha256": "d325b4ebe723ffb3ee6b4697de53a9150b496a16bb79e233cef4e704424af497",
+      "bytes": 270176,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_06.json",
+      "sha256": "0b3b8669a4246481e2e27d12f724a82874c2a2cb6c3fa65323cd595cb6f9ea26",
+      "bytes": 263395,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_07.json",
+      "sha256": "9668404be25ba734013a280dbbe582aaba438e44d34cf26958899dc5d2c15b39",
+      "bytes": 274300,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_08.json",
+      "sha256": "d41fe60bcfaae4844ef024f3d675c40afefccbdab255be6dd971db6b64db3179",
+      "bytes": 273313,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_09.json",
+      "sha256": "ba9a0482d8690867df35167d034fa0aa29991a3c16a3a2c86ef237195a2b33e9",
+      "bytes": 204730,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_10.json",
+      "sha256": "399928cb0ed72135f9c7cbaf202be6783c7c500ae6bddebbaf758b2f0d010b5e",
+      "bytes": 262878,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_11.json",
+      "sha256": "c4125a90965c931afde4095c783347a6058e40e7987116a0cdd6000d9f924043",
+      "bytes": 77224,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_12.json",
+      "sha256": "cec847b30c0057395f63350769886011a9aabc5c2b3de81c4bc47548891a1d93",
+      "bytes": 170529,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_13.json",
+      "sha256": "7c21cf450b5ddd4994f15e5dac5ba584f6d70afdbb7dff606ff77e659661841f",
+      "bytes": 192441,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/busca_14.json",
+      "sha256": "62ec71361d65ceeff7e4807339d68d6e2974720524057ed4dd25d89317f17f8e",
+      "bytes": 270288,
+      "linhas": null
+    },
+    {
+      "caminho": "bruto/youtube/20261217T175236Z/videos.json",
+      "sha256": "0832a805143dcc4dc25302d18ae15979ad08017409a538072835847f574df9e6",
+      "bytes": 10211233,
+      "linhas": null
+    },
+    {
+      "caminho": "terceiros/youtube/videos_20261217T175236Z.csv",
+      "sha256": "643b546f9fd70a9ee723bc0a585374e3a92376eebd6fbc996da049005b1604d0",
+      "bytes": 553530,
+      "linhas": 3092
+    }
+  ],
+  "bloqueios": []
+}
