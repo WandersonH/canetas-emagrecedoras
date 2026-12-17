@@ -2,6 +2,35 @@
 
 Cada entrada diz o que mudou, por quê, o que foi executado de verdade, o que ficou pendente e onde está a evidência. As mais recentes ficam em cima.
 
+## 17/12/2026 · Dados públicos e checagens das agências (run 50123893125)
+
+**O que mudou**
+
+- Manifestos em data/manifestos/, resultados em data/dados_publicos/ e data/checagens/agencias.json.
+
+**Por quê**
+
+- Frentes de dados públicos e checagens brasileiras pendentes; pedido do pesquisador em 23/11/2026 para prosseguir com o que faltava coletar.
+
+**O que foi executado de verdade**
+
+- Workflow 'Dados públicos e checagens das agências', run 50123893125, frentes: registro cmed vigimed sngpc agencias camara.
+- gravado data/manifestos/checagens_agencias_20261217T181641Z.json: 14 checagens de agências brasileiras
+- gravado data/manifestos/dados_publicos_20261217T181725Z.json: camara, 61 proposições
+- gravado data/manifestos/dados_publicos_20261217T181749Z.json: registro, 246 de 230353 linhas
+- gravado data/manifestos/dados_publicos_20261217T181806Z.json: cmed, 131 de 80072 linhas
+- gravado data/manifestos/dados_publicos_20261217T181830Z.json: vigimed, 4766 notificações
+- gravado data/manifestos/dados_publicos_20261217T182004Z.json: sngpc industrializados, 4549490 linhas
+- gravado data/manifestos/dados_publicos_20261217T183748Z.json: sngpc manipulados, 98512 linhas
+
+**O que ficou pendente**
+
+- Conferir as colunas usadas em cada agregado (campo colunas_usadas) com o dicionário de dados da Anvisa.
+
+**Onde está a evidência**
+
+- https://github.com/WandersonH/canetas-emagrecedoras/actions/runs/50123893125 e os manifestos deste run.
+
 ## 17/12/2026 · Coletas grátis (run 50118964356)
 
 **O que mudou**

@@ -1,6 +1,6 @@
 {
-  "obtido_em": "2026-11-24T02:12:15Z",
-  "run_id": "45310587332",
+  "obtido_em": "2026-12-17T18:18:30Z",
+  "run_id": "50123893125",
   "nota": "Notificações espontâneas de suspeita de evento adverso. Notificação não prova que o medicamento causou o evento. Contagem menor que 5 aparece como '<5'. As linhas por paciente ficam só no repositório privado.",
   "arquivos": [
     {
@@ -29,16 +29,16 @@
         "VIA_ADMINISTRACAO_MAE_PAI",
         "NUMELO_LOTE"
       ],
-      "linhas_no_arquivo": 711105,
-      "linhas_que_citam": 5763,
+      "linhas_no_arquivo": 737803,
+      "linhas_que_citam": 6877,
       "relacao_com_o_evento": [
         {
           "valor": "Suspeito",
-          "n": 5548
+          "n": 6641
         },
         {
           "valor": "Concomitante",
-          "n": 194
+          "n": 215
         },
         {
           "valor": "Interação",
@@ -83,8 +83,8 @@
         "ACAO_ADOTADA",
         "NOTIFICADOR"
       ],
-      "linhas_no_arquivo": 396495,
-      "linhas_que_citam": 4030
+      "linhas_no_arquivo": 413086,
+      "linhas_que_citam": 4756
     },
     {
       "arquivo": "VigiMed_Reacoes.csv",
@@ -102,31 +102,31 @@
         "GRAVIDADE",
         "DESFECHO"
       ],
-      "linhas_no_arquivo": 1114975,
-      "linhas_que_citam": 15301
+      "linhas_no_arquivo": 1153208,
+      "linhas_que_citam": 17632
     }
   ],
-  "notificacoes": 4040,
+  "notificacoes": 4766,
   "por_substancia": [
     {
       "valor": "semaglutida",
-      "n": 2256
+      "n": 2711
     },
     {
       "valor": "tirzepatida",
-      "n": 968
+      "n": 1217
     },
     {
       "valor": "liraglutida",
-      "n": 778
+      "n": 804
     },
     {
       "valor": "liraglutida com insulina",
-      "n": 250
+      "n": 266
     },
     {
       "valor": "dulaglutida",
-      "n": 66
+      "n": 67
     },
     {
       "valor": "lixisenatida",
@@ -164,17 +164,17 @@
     },
     {
       "valor": "2025",
-      "n": 1402
+      "n": 1400
     },
     {
       "valor": "2026",
-      "n": 1260
+      "n": 1988
     }
   ],
   "por_uf": [
     {
       "valor": "SP",
-      "n": 3092
+      "n": 3747
     },
     {
       "valor": "Não informado",
@@ -182,43 +182,43 @@
     },
     {
       "valor": "PR",
-      "n": 353
+      "n": 376
     },
     {
       "valor": "RJ",
-      "n": 24
+      "n": 28
     },
     {
       "valor": "MG",
+      "n": 27
+    },
+    {
+      "valor": "BA",
       "n": 17
     },
     {
       "valor": "DF",
-      "n": 11
-    },
-    {
-      "valor": "RS",
-      "n": 10
-    },
-    {
-      "valor": "SC",
-      "n": 10
-    },
-    {
-      "valor": "BA",
-      "n": 9
-    },
-    {
-      "valor": "ES",
-      "n": 9
-    },
-    {
-      "valor": "CE",
-      "n": 8
+      "n": 15
     },
     {
       "valor": "GO",
-      "n": 8
+      "n": 15
+    },
+    {
+      "valor": "RS",
+      "n": 13
+    },
+    {
+      "valor": "SC",
+      "n": 13
+    },
+    {
+      "valor": "ES",
+      "n": 12
+    },
+    {
+      "valor": "CE",
+      "n": 9
     },
     {
       "valor": "MS",
@@ -229,11 +229,15 @@
       "n": "<5"
     },
     {
+      "valor": "AL",
+      "n": "<5"
+    },
+    {
       "valor": "MA",
       "n": "<5"
     },
     {
-      "valor": "AL",
+      "valor": "PE",
       "n": "<5"
     },
     {
@@ -245,7 +249,7 @@
       "n": "<5"
     },
     {
-      "valor": "PE",
+      "valor": "RN",
       "n": "<5"
     },
     {
@@ -259,20 +263,24 @@
     {
       "valor": "AM",
       "n": "<5"
+    },
+    {
+      "valor": "PB",
+      "n": "<5"
     }
   ],
   "por_sexo": [
     {
       "valor": "Feminino",
-      "n": 2900
+      "n": 3446
     },
     {
       "valor": "Masculino",
-      "n": 1034
+      "n": 1203
     },
     {
       "valor": "Não Informado",
-      "n": 92
+      "n": 103
     },
     {
       "valor": "Desconhecido",
@@ -282,22 +290,26 @@
   "por_faixa_etaria": [
     {
       "valor": "None",
-      "n": 3190
+      "n": 3726
     },
     {
       "valor": "Adulto",
-      "n": 601
+      "n": 775
     },
     {
       "valor": "Idoso",
-      "n": 230
+      "n": 242
     },
     {
       "valor": "Adolescente",
-      "n": 6
+      "n": 8
     },
     {
       "valor": "Neonato",
+      "n": "<5"
+    },
+    {
+      "valor": "Criança",
       "n": "<5"
     },
     {
@@ -308,61 +320,61 @@
   "por_gravidade": [
     {
       "valor": "Sim",
-      "n": 3589
+      "n": 4026
     },
     {
       "valor": "Não",
-      "n": 402
+      "n": 681
     },
     {
       "valor": "Non",
-      "n": 20
+      "n": 25
     },
     {
       "valor": "|||",
-      "n": 8
+      "n": 9
     },
     {
       "valor": "|",
-      "n": 5
+      "n": 6
     },
     {
       "valor": "||",
       "n": "<5"
     },
     {
-      "valor": "|Nã",
+      "valor": "|Si",
       "n": "<5"
     },
     {
-      "valor": "|Si",
+      "valor": "|Nã",
       "n": "<5"
     }
   ],
   "por_quem_notificou": [
     {
       "valor": "Consumidor ou outro não profissional de saúde",
-      "n": 2456
+      "n": 2806
     },
     {
       "valor": "Médico",
-      "n": 1032
+      "n": 1112
     },
     {
       "valor": "Farmacêutico",
-      "n": 369
+      "n": 635
     },
     {
       "valor": "Outro profissional de saúde",
-      "n": 145
+      "n": 157
     },
     {
       "valor": "None",
-      "n": 24
+      "n": 41
     },
     {
       "valor": "Advogado",
-      "n": "<5"
+      "n": 5
     }
   ],
   "por_ano_e_substancia": [
@@ -529,12 +541,12 @@
     {
       "ano": "2024",
       "substancia": "semaglutida",
-      "n": 326
+      "n": 327
     },
     {
       "ano": "2024",
       "substancia": "tirzepatida",
-      "n": 31
+      "n": 30
     },
     {
       "ano": "2025",
@@ -544,22 +556,22 @@
     {
       "ano": "2025",
       "substancia": "liraglutida",
-      "n": 167
+      "n": 166
     },
     {
       "ano": "2025",
       "substancia": "liraglutida com insulina",
-      "n": 79
+      "n": 78
     },
     {
       "ano": "2025",
       "substancia": "semaglutida",
-      "n": 925
+      "n": 923
     },
     {
       "ano": "2025",
       "substancia": "tirzepatida",
-      "n": 321
+      "n": 322
     },
     {
       "ano": "2026",
@@ -569,22 +581,22 @@
     {
       "ano": "2026",
       "substancia": "liraglutida",
-      "n": 48
+      "n": 75
     },
     {
       "ano": "2026",
       "substancia": "liraglutida com insulina",
-      "n": 22
+      "n": 39
     },
     {
       "ano": "2026",
       "substancia": "semaglutida",
-      "n": 605
+      "n": 1061
     },
     {
       "ano": "2026",
       "substancia": "tirzepatida",
-      "n": 614
+      "n": 863
     }
   ],
   "colunas_usadas": {
@@ -598,103 +610,103 @@
   "reacoes_mais_notificadas": [
     {
       "valor": "Náusea",
-      "n": 688
+      "n": 893
     },
     {
       "valor": "Uso não descrito em bula (off label)",
-      "n": 650
+      "n": 725
     },
     {
       "valor": "Vômito",
-      "n": 518
+      "n": 610
     },
     {
       "valor": "Diarreia",
-      "n": 400
+      "n": 510
     },
     {
       "valor": "Mal-estar",
-      "n": 331
-    },
-    {
-      "valor": "Cefaleia",
-      "n": 258
+      "n": 383
     },
     {
       "valor": "Constipação",
-      "n": 252
+      "n": 325
+    },
+    {
+      "valor": "Cefaleia",
+      "n": 320
     },
     {
       "valor": "Dor abdominal",
-      "n": 235
+      "n": 288
     },
     {
       "valor": "Astenia",
-      "n": 198
+      "n": 244
     },
     {
       "valor": "Tontura",
-      "n": 193
+      "n": 224
     },
     {
       "valor": "Uso de produto em indicação não aprovada",
-      "n": 189
+      "n": 206
     },
     {
       "valor": "Técnica incorreta no processo de utilização de produto",
-      "n": 167
-    },
-    {
-      "valor": "Pancreatite",
-      "n": 166
+      "n": 189
     },
     {
       "valor": "Medicamento ineficaz",
-      "n": 163
+      "n": 186
+    },
+    {
+      "valor": "Pancreatite",
+      "n": 180
     },
     {
       "valor": "Dor abdominal superior",
-      "n": 132
-    },
-    {
-      "valor": "Desidratação",
-      "n": 127
+      "n": 162
     },
     {
       "valor": "Cirurgia",
-      "n": 127
+      "n": 150
+    },
+    {
+      "valor": "Desidratação",
+      "n": 144
     },
     {
       "valor": "Apetite diminuído",
-      "n": 122
-    },
-    {
-      "valor": "Glicemia aumentada",
-      "n": 121
+      "n": 138
     },
     {
       "valor": "Fadiga",
-      "n": 120
+      "n": 133
     },
     {
-      "valor": "Posologia inadequada de administração de produto",
-      "n": 117
-    },
-    {
-      "valor": "Hipoglicemia",
-      "n": 111
+      "valor": "Glicemia aumentada",
+      "n": 132
     },
     {
       "valor": "Distensão abdominal",
-      "n": 107
+      "n": 132
     },
     {
-      "valor": "Peso aumentado",
-      "n": 105
+      "valor": "Posologia inadequada de administração de produto",
+      "n": 129
+    },
+    {
+      "valor": "Hipoglicemia",
+      "n": 121
     },
     {
       "valor": "Síncope",
-      "n": 103
+      "n": 117
+    },
+    {
+      "valor": "Peso aumentado",
+      "n": 115
     }
   ],
   "coluna_da_reacao": "PT"

@@ -1,0 +1,37 @@
+{
+  "frente": "dados_publicos",
+  "etapa": "gratis",
+  "run_id": "50123893125",
+  "iniciado_em": "2026-12-17T18:18:06Z",
+  "terminado_em": "2026-12-17T18:18:30Z",
+  "consulta": {
+    "subfrente": "cmed",
+    "fonte": "https://dados.anvisa.gov.br/dados/",
+    "arquivos": [
+      "TA_PRECO_MEDICAMENTO.csv",
+      "TA_PRECOS_MEDICAMENTOS.csv"
+    ],
+    "filtro": "linha que cita substância ou marca de data/config/termos.json"
+  },
+  "universo": {
+    "valor": 80072,
+    "fonte": "linhas dos arquivos da Anvisa, contadas na leitura"
+  },
+  "lido": 80072,
+  "amostra": {
+    "n": 131,
+    "como": "linhas que citam substância ou marca"
+  },
+  "parou_por": "arquivo_inteiro",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/dados_publicos/cmed.json",
+      "sha256": "7deb4af6bb5e730a597cf2d724fefd646ea7c2af8ca5e01ef8cc27e841c2e70b",
+      "bytes": 321914,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [],
+  "bloqueios": []
+}

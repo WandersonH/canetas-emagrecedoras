@@ -1,0 +1,107 @@
+{
+  "frente": "dados_publicos",
+  "etapa": "gratis",
+  "run_id": "50123893125",
+  "iniciado_em": "2026-12-17T18:20:04Z",
+  "terminado_em": "2026-12-17T18:37:47Z",
+  "consulta": {
+    "subfrente": "sngpc_industrializados",
+    "fonte": "https://dados.anvisa.gov.br/dados/SNGPC/Industrializados/",
+    "filtro": "linha que cita substância ou marca",
+    "meses_desde": "202205"
+  },
+  "universo": {
+    "valor": 93480863,
+    "fonte": "linhas dos arquivos mensais do SNGPC (industrializados) publicados a partir de 202205, contadas na leitura"
+  },
+  "lido": 93480863,
+  "amostra": {
+    "n": 4549490,
+    "como": "linhas que citam substância ou marca"
+  },
+  "parou_por": "arquivo_inteiro",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/dados_publicos/sngpc_industrializados.json",
+      "sha256": "b2b5079570f274e12056095cf1a65cad80a5e557e7aa08cab6fa44f69305035c",
+      "bytes": 13532,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202601.csv.gz",
+      "sha256": "a14d6183a296ffa59c5c77134fcf2a071216c65d8ab365f8897eb357be847215",
+      "bytes": 1512109,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202602.csv.gz",
+      "sha256": "f348b2f159aaed76e60e179856dcef47d944bcf48737547d7a447bdaf220dec0",
+      "bytes": 1415186,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202603.csv.gz",
+      "sha256": "e16d4b98e2c6bd9b59fbc3ae3c44be50b5609c82d1a6053dc6eba05b6021d374",
+      "bytes": 1647491,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202604.csv.gz",
+      "sha256": "bc590cb81af3c591389241f7d30e6f967269255361ec5792487ab6da75899abb",
+      "bytes": 1626032,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202605.csv.gz",
+      "sha256": "bf39584ff33cfdb32189ad9ae659bb8311533a67bda2ff97be49651d0555f1aa",
+      "bytes": 1780069,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202606.csv.gz",
+      "sha256": "57b3860adc780facde60a31d2e2b0b628f1ada52d4e1f7c20e2a5b9f4f04eb02",
+      "bytes": 1866270,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202607.csv.gz",
+      "sha256": "3c0b7497d29f239ea41a56127bda20a4c4605120efa08cfb179809dbba7963be",
+      "bytes": 2080346,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202608.csv.gz",
+      "sha256": "0583a8948bd243f46d59e6fca71de5d05940903149a42155260dd7bf8e59cb90",
+      "bytes": 2166050,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202609.csv.gz",
+      "sha256": "3ecf02068006b329d51c5e3209457778f30fa15c4e716d32afcd06336fbd010d",
+      "bytes": 2161445,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202610.csv.gz",
+      "sha256": "5edf900bd06a55bb1ee9644d3e47ba86815fb17033c7920af0f9c009b88854bb",
+      "bytes": 2210388,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202611.csv.gz",
+      "sha256": "bab41fe2c2d0113b79915ce7c4ebac7d8ad72ee03a766f61c44f1d9f5d89aa87",
+      "bytes": 2148176,
+      "linhas": null
+    },
+    {
+      "caminho": "dados_publicos/sngpc_industrializados/202612.csv.gz",
+      "sha256": "8fc303f05df76efe5c6cb2c36b13c3c44f9185f510cd3145fa6c4f2b9bd998b7",
+      "bytes": 755314,
+      "linhas": null
+    }
+  ],
+  "bloqueios": []
+}

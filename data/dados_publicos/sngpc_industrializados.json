@@ -1,63 +1,68 @@
 {
-  "obtido_em": "2026-11-24T02:13:49Z",
-  "run_id": "45310587332",
+  "obtido_em": "2026-12-17T18:20:04Z",
+  "run_id": "50123893125",
   "nota": "Vendas registradas no SNGPC, como a Anvisa publica. Contagem menor que 5 aparece como '<5'. As linhas ficam só no repositório privado.",
   "tipo": "industrializados",
   "meses": [
     {
       "mes": "202601",
-      "linhas_no_arquivo": 7433618,
-      "linhas_que_citam": 319382
+      "linhas_no_arquivo": 7502801,
+      "linhas_que_citam": 321636
     },
     {
       "mes": "202602",
-      "linhas_no_arquivo": 7190613,
-      "linhas_que_citam": 299553
+      "linhas_no_arquivo": 7191388,
+      "linhas_que_citam": 299555
     },
     {
       "mes": "202603",
-      "linhas_no_arquivo": 8295238,
-      "linhas_que_citam": 351149
+      "linhas_no_arquivo": 8297181,
+      "linhas_que_citam": 351151
     },
     {
       "mes": "202604",
-      "linhas_no_arquivo": 8205683,
-      "linhas_que_citam": 348159
+      "linhas_no_arquivo": 8208383,
+      "linhas_que_citam": 348167
     },
     {
       "mes": "202605",
-      "linhas_no_arquivo": 8559975,
-      "linhas_que_citam": 383217
+      "linhas_no_arquivo": 8564269,
+      "linhas_que_citam": 383230
     },
     {
       "mes": "202606",
-      "linhas_no_arquivo": 8593673,
-      "linhas_que_citam": 398307
+      "linhas_no_arquivo": 8600601,
+      "linhas_que_citam": 398364
     },
     {
       "mes": "202607",
-      "linhas_no_arquivo": 8910944,
-      "linhas_que_citam": 447023
+      "linhas_no_arquivo": 8922187,
+      "linhas_que_citam": 447117
     },
     {
       "mes": "202608",
-      "linhas_no_arquivo": 8556090,
-      "linhas_que_citam": 463306
+      "linhas_no_arquivo": 8574473,
+      "linhas_que_citam": 463593
     },
     {
       "mes": "202609",
-      "linhas_no_arquivo": 8412857,
-      "linhas_que_citam": 461749
+      "linhas_no_arquivo": 8455495,
+      "linhas_que_citam": 462441
     },
     {
       "mes": "202610",
-      "linhas_no_arquivo": 8405109,
-      "linhas_que_citam": 464236
+      "linhas_no_arquivo": 8568499,
+      "linhas_que_citam": 468127
     },
     {
       "mes": "202611",
-      "linhas_no_arquivo": 4732685,
-      "linhas_que_citam": 285044
+      "linhas_no_arquivo": 7939685,
+      "linhas_que_citam": 453245
+    },
+    {
+      "mes": "202612",
+      "linhas_no_arquivo": 2655901,
+      "linhas_que_citam": 152864
     }
   ],
   "colunas": [
@@ -81,32 +86,32 @@
     {
       "mes": "2026-01",
       "substancia": "dulaglutida",
-      "linhas": 2570,
-      "quantidade": 5331.0
+      "linhas": 2593,
+      "quantidade": 5376.0
     },
     {
       "mes": "2026-01",
       "substancia": "liraglutida",
-      "linhas": 26187,
-      "quantidade": 53941.0
+      "linhas": 26426,
+      "quantidade": 54546.0
     },
     {
       "mes": "2026-01",
       "substancia": "lixisenatida",
-      "linhas": 774,
-      "quantidade": 1503.0
+      "linhas": 785,
+      "quantidade": 1524.0
     },
     {
       "mes": "2026-01",
       "substancia": "semaglutida",
-      "linhas": 156759,
-      "quantidade": 334175.0
+      "linhas": 157773,
+      "quantidade": 336893.0
     },
     {
       "mes": "2026-01",
       "substancia": "tirzepatida",
-      "linhas": 133092,
-      "quantidade": 369155.0
+      "linhas": 134059,
+      "quantidade": 372974.0
     },
     {
       "mes": "2026-02",
@@ -117,8 +122,8 @@
     {
       "mes": "2026-02",
       "substancia": "liraglutida",
-      "linhas": 23292,
-      "quantidade": 48331.0
+      "linhas": 23293,
+      "quantidade": 48332.0
     },
     {
       "mes": "2026-02",
@@ -135,8 +140,8 @@
     {
       "mes": "2026-02",
       "substancia": "tirzepatida",
-      "linhas": 131561,
-      "quantidade": 361595.0
+      "linhas": 131562,
+      "quantidade": 361596.0
     },
     {
       "mes": "2026-03",
@@ -159,14 +164,14 @@
     {
       "mes": "2026-03",
       "substancia": "semaglutida",
-      "linhas": 175319,
-      "quantidade": 395628.0
+      "linhas": 175320,
+      "quantidade": 395632.0
     },
     {
       "mes": "2026-03",
       "substancia": "tirzepatida",
-      "linhas": 146897,
-      "quantidade": 414989.0
+      "linhas": 146898,
+      "quantidade": 414991.0
     },
     {
       "mes": "2026-04",
@@ -189,14 +194,14 @@
     {
       "mes": "2026-04",
       "substancia": "semaglutida",
-      "linhas": 172835,
-      "quantidade": 366078.0
+      "linhas": 172839,
+      "quantidade": 366084.0
     },
     {
       "mes": "2026-04",
       "substancia": "tirzepatida",
-      "linhas": 147103,
-      "quantidade": 389556.0
+      "linhas": 147107,
+      "quantidade": 389562.0
     },
     {
       "mes": "2026-05",
@@ -219,26 +224,26 @@
     {
       "mes": "2026-05",
       "substancia": "semaglutida",
-      "linhas": 196356,
-      "quantidade": 444792.0
+      "linhas": 196363,
+      "quantidade": 444806.0
     },
     {
       "mes": "2026-05",
       "substancia": "tirzepatida",
-      "linhas": 156357,
-      "quantidade": 418049.0
+      "linhas": 156363,
+      "quantidade": 418060.0
     },
     {
       "mes": "2026-06",
       "substancia": "dulaglutida",
       "linhas": 1837,
-      "quantidade": 3588.0
+      "quantidade": 3589.0
     },
     {
       "mes": "2026-06",
       "substancia": "liraglutida",
-      "linhas": 27081,
-      "quantidade": 57780.0
+      "linhas": 27090,
+      "quantidade": 57796.0
     },
     {
       "mes": "2026-06",
@@ -249,14 +254,14 @@
     {
       "mes": "2026-06",
       "substancia": "semaglutida",
-      "linhas": 202035,
-      "quantidade": 448726.0
+      "linhas": 202063,
+      "quantidade": 448772.0
     },
     {
       "mes": "2026-06",
       "substancia": "tirzepatida",
-      "linhas": 166678,
-      "quantidade": 465837.0
+      "linhas": 166698,
+      "quantidade": 465879.0
     },
     {
       "mes": "2026-07",
@@ -267,56 +272,56 @@
     {
       "mes": "2026-07",
       "substancia": "liraglutida",
-      "linhas": 29417,
-      "quantidade": 63322.0
+      "linhas": 29419,
+      "quantidade": 63332.0
     },
     {
       "mes": "2026-07",
       "substancia": "lixisenatida",
-      "linhas": 719,
-      "quantidade": 1450.0
+      "linhas": 720,
+      "quantidade": 1454.0
     },
     {
       "mes": "2026-07",
       "substancia": "semaglutida",
-      "linhas": 240667,
-      "quantidade": 605743.0
+      "linhas": 240713,
+      "quantidade": 605879.0
     },
     {
       "mes": "2026-07",
       "substancia": "tirzepatida",
-      "linhas": 174509,
-      "quantidade": 488109.0
+      "linhas": 174554,
+      "quantidade": 488215.0
     },
     {
       "mes": "2026-08",
       "substancia": "dulaglutida",
-      "linhas": 1622,
-      "quantidade": 3318.0
+      "linhas": 1623,
+      "quantidade": 3320.0
     },
     {
       "mes": "2026-08",
       "substancia": "liraglutida",
-      "linhas": 29005,
-      "quantidade": 60929.0
+      "linhas": 29015,
+      "quantidade": 60948.0
     },
     {
       "mes": "2026-08",
       "substancia": "lixisenatida",
-      "linhas": 660,
-      "quantidade": 1319.0
+      "linhas": 663,
+      "quantidade": 1327.0
     },
     {
       "mes": "2026-08",
       "substancia": "semaglutida",
-      "linhas": 258166,
-      "quantidade": 683724.0
+      "linhas": 258328,
+      "quantidade": 684188.0
     },
     {
       "mes": "2026-08",
       "substancia": "tirzepatida",
-      "linhas": 173853,
-      "quantidade": 490414.0
+      "linhas": 173964,
+      "quantidade": 490640.0
     },
     {
       "mes": "2026-09",
@@ -327,196 +332,226 @@
     {
       "mes": "2026-09",
       "substancia": "liraglutida",
-      "linhas": 28327,
-      "quantidade": 58198.0
+      "linhas": 28372,
+      "quantidade": 58334.0
     },
     {
       "mes": "2026-09",
       "substancia": "lixisenatida",
-      "linhas": 627,
-      "quantidade": 1258.0
+      "linhas": 630,
+      "quantidade": 1264.0
     },
     {
       "mes": "2026-09",
       "substancia": "semaglutida",
-      "linhas": 261567,
-      "quantidade": 754789.0
+      "linhas": 261977,
+      "quantidade": 756380.0
     },
     {
       "mes": "2026-09",
       "substancia": "tirzepatida",
-      "linhas": 169795,
-      "quantidade": 469250.0
+      "linhas": 170029,
+      "quantidade": 470145.0
     },
     {
       "mes": "2026-10",
       "substancia": "dulaglutida",
-      "linhas": 1307,
-      "quantidade": 2702.0
+      "linhas": 1315,
+      "quantidade": 2717.0
     },
     {
       "mes": "2026-10",
       "substancia": "liraglutida",
-      "linhas": 27623,
-      "quantidade": 58032.0
+      "linhas": 27838,
+      "quantidade": 58591.0
     },
     {
       "mes": "2026-10",
       "substancia": "lixisenatida",
-      "linhas": 640,
-      "quantidade": 1260.0
+      "linhas": 643,
+      "quantidade": 1264.0
     },
     {
       "mes": "2026-10",
       "substancia": "semaglutida",
-      "linhas": 265703,
-      "quantidade": 821398.0
+      "linhas": 267978,
+      "quantidade": 830418.0
     },
     {
       "mes": "2026-10",
       "substancia": "tirzepatida",
-      "linhas": 168963,
-      "quantidade": 470132.0
+      "linhas": 170353,
+      "quantidade": 474471.0
     },
     {
       "mes": "2026-11",
       "substancia": "dulaglutida",
-      "linhas": 680,
-      "quantidade": 1281.0
+      "linhas": 1123,
+      "quantidade": 2278.0
     },
     {
       "mes": "2026-11",
       "substancia": "liraglutida",
-      "linhas": 15688,
-      "quantidade": 28580.0
+      "linhas": 25477,
+      "quantidade": 52166.0
     },
     {
       "mes": "2026-11",
       "substancia": "lixisenatida",
-      "linhas": 378,
-      "quantidade": 685.0
+      "linhas": 572,
+      "quantidade": 1176.0
     },
     {
       "mes": "2026-11",
       "substancia": "semaglutida",
-      "linhas": 164782,
-      "quantidade": 468399.0
+      "linhas": 259788,
+      "quantidade": 885528.0
     },
     {
       "mes": "2026-11",
       "substancia": "tirzepatida",
-      "linhas": 103516,
-      "quantidade": 245449.0
+      "linhas": 166285,
+      "quantidade": 500753.0
+    },
+    {
+      "mes": "2026-12",
+      "substancia": "dulaglutida",
+      "linhas": 337,
+      "quantidade": 607.0
+    },
+    {
+      "mes": "2026-12",
+      "substancia": "liraglutida",
+      "linhas": 8051,
+      "quantidade": 13551.0
+    },
+    {
+      "mes": "2026-12",
+      "substancia": "lixisenatida",
+      "linhas": 184,
+      "quantidade": 347.0
+    },
+    {
+      "mes": "2026-12",
+      "substancia": "semaglutida",
+      "linhas": 91746,
+      "quantidade": 233951.0
+    },
+    {
+      "mes": "2026-12",
+      "substancia": "tirzepatida",
+      "linhas": 52546,
+      "quantidade": 119261.0
     }
   ],
   "quantidade_por_uf": [
     {
       "uf": "SP",
-      "quantidade": 3692974.0
+      "quantidade": 4065222.0
     },
     {
       "uf": "MG",
-      "quantidade": 1212552.0
+      "quantidade": 1328456.0
     },
     {
       "uf": "RJ",
-      "quantidade": 1098668.0
+      "quantidade": 1206178.0
     },
     {
       "uf": "RS",
-      "quantidade": 769956.0
+      "quantidade": 867262.0
     },
     {
       "uf": "PR",
-      "quantidade": 555315.0
+      "quantidade": 610979.0
     },
     {
       "uf": "SC",
-      "quantidade": 528866.0
+      "quantidade": 583369.0
     },
     {
       "uf": "BA",
-      "quantidade": 370235.0
+      "quantidade": 407823.0
     },
     {
       "uf": "DF",
-      "quantidade": 359361.0
+      "quantidade": 392154.0
     },
     {
       "uf": "GO",
-      "quantidade": 314103.0
+      "quantidade": 341300.0
     },
     {
       "uf": "PE",
-      "quantidade": 298584.0
+      "quantidade": 329455.0
     },
     {
       "uf": "CE",
-      "quantidade": 280973.0
+      "quantidade": 309214.0
     },
     {
       "uf": "ES",
-      "quantidade": 268325.0
+      "quantidade": 292280.0
     },
     {
       "uf": "PA",
-      "quantidade": 161829.0
+      "quantidade": 176252.0
     },
     {
       "uf": "RN",
-      "quantidade": 135520.0
+      "quantidade": 149719.0
     },
     {
       "uf": "PB",
-      "quantidade": 128086.0
+      "quantidade": 141198.0
     },
     {
       "uf": "MT",
-      "quantidade": 110977.0
+      "quantidade": 121058.0
     },
     {
       "uf": "MA",
-      "quantidade": 88156.0
+      "quantidade": 96246.0
     },
     {
       "uf": "SE",
-      "quantidade": 87156.0
+      "quantidade": 95389.0
     },
     {
       "uf": "MS",
-      "quantidade": 79917.0
+      "quantidade": 87511.0
     },
     {
       "uf": "AL",
-      "quantidade": 76027.0
+      "quantidade": 83765.0
     },
     {
       "uf": "PI",
-      "quantidade": 72562.0
+      "quantidade": 79458.0
     },
     {
       "uf": "TO",
-      "quantidade": 41462.0
+      "quantidade": 44875.0
     },
     {
       "uf": "RO",
-      "quantidade": 38430.0
+      "quantidade": 42542.0
     },
     {
       "uf": "AM",
-      "quantidade": 38084.0
+      "quantidade": 42091.0
     },
     {
       "uf": "AP",
-      "quantidade": 19880.0
+      "quantidade": 21906.0
     },
     {
       "uf": "AC",
-      "quantidade": 14813.0
+      "quantidade": 16285.0
     },
     {
       "uf": "RR",
-      "quantidade": 10809.0
+      "quantidade": 11755.0
     },
     {
       "uf": "",
@@ -526,177 +561,177 @@
   "por_sexo": [
     {
       "valor": "2",
-      "n": 2445276
+      "n": 2632251
     },
     {
       "valor": "1",
-      "n": 1662016
+      "n": 1795656
     },
     {
       "valor": "não informado",
-      "n": 113833
+      "n": 121583
     }
   ],
   "por_idade": [
     {
       "valor": "45.",
-      "n": 124525
+      "n": 133882
     },
     {
       "valor": "40.",
-      "n": 116521
+      "n": 125100
     },
     {
       "valor": "não informado",
-      "n": 113833
+      "n": 121583
     },
     {
       "valor": "50.",
-      "n": 106198
+      "n": 114438
     },
     {
       "valor": "46.",
-      "n": 101112
+      "n": 108995
     },
     {
       "valor": "35.",
-      "n": 100988
+      "n": 108235
     },
     {
       "valor": "42.",
-      "n": 98847
+      "n": 106136
     },
     {
       "valor": "44.",
-      "n": 96494
+      "n": 103869
     },
     {
       "valor": "36.",
-      "n": 95796
+      "n": 102952
     },
     {
       "valor": "38.",
-      "n": 94036
-    },
-    {
-      "valor": "39.",
-      "n": 93854
+      "n": 101141
     },
     {
       "valor": "48.",
-      "n": 93828
+      "n": 101109
+    },
+    {
+      "valor": "39.",
+      "n": 100956
     },
     {
       "valor": "43.",
-      "n": 93772
+      "n": 100823
     },
     {
       "valor": "41.",
-      "n": 92394
+      "n": 99494
     },
     {
       "valor": "47.",
-      "n": 91429
+      "n": 98492
     },
     {
       "valor": "30.",
-      "n": 89446
+      "n": 96065
     },
     {
       "valor": "49.",
-      "n": 86953
+      "n": 94071
     },
     {
       "valor": "55.",
-      "n": 86554
+      "n": 93594
     },
     {
       "valor": "52.",
-      "n": 85468
+      "n": 92318
     },
     {
       "valor": "56.",
-      "n": 84795
+      "n": 91618
     },
     {
       "valor": "37.",
-      "n": 84774
+      "n": 90983
     },
     {
       "valor": "51.",
-      "n": 81436
+      "n": 87925
     },
     {
       "valor": "60.",
-      "n": 80653
+      "n": 86984
     },
     {
       "valor": "53.",
-      "n": 77400
+      "n": 83464
     },
     {
       "valor": "54.",
-      "n": 76846
+      "n": 82982
     },
     {
       "valor": "32.",
-      "n": 74010
+      "n": 79451
     },
     {
       "valor": "58.",
-      "n": 71791
+      "n": 77569
     },
     {
       "valor": "34.",
-      "n": 71615
+      "n": 76909
     },
     {
       "valor": "33.",
-      "n": 70877
+      "n": 76206
     },
     {
       "valor": "57.",
-      "n": 68456
+      "n": 73922
     },
     {
       "valor": "62.",
-      "n": 67708
+      "n": 73111
     },
     {
       "valor": "59.",
-      "n": 67528
+      "n": 73006
     },
     {
       "valor": "61.",
-      "n": 65507
+      "n": 70879
     },
     {
       "valor": "65.",
-      "n": 65174
+      "n": 70321
     },
     {
       "valor": "31.",
-      "n": 63575
+      "n": 68378
     },
     {
       "valor": "63.",
-      "n": 62667
+      "n": 67774
     },
     {
       "valor": "29.",
-      "n": 60114
+      "n": 64549
     },
     {
       "valor": "28.",
-      "n": 58258
+      "n": 62541
     },
     {
       "valor": "64.",
-      "n": 55820
+      "n": 60421
     },
     {
       "valor": "66.",
-      "n": 54493
+      "n": 59030
     }
   ],
   "colunas_usadas": {

@@ -1,63 +1,68 @@
 {
-  "obtido_em": "2026-11-24T02:31:03Z",
-  "run_id": "45310587332",
+  "obtido_em": "2026-12-17T18:37:48Z",
+  "run_id": "50123893125",
   "nota": "Vendas registradas no SNGPC, como a Anvisa publica. Contagem menor que 5 aparece como '<5'. As linhas ficam só no repositório privado.",
   "tipo": "manipulados",
   "meses": [
     {
       "mes": "202601",
-      "linhas_no_arquivo": 404312,
+      "linhas_no_arquivo": 404326,
       "linhas_que_citam": 9440
     },
     {
       "mes": "202602",
-      "linhas_no_arquivo": 400610,
+      "linhas_no_arquivo": 400912,
       "linhas_que_citam": 9437
     },
     {
       "mes": "202603",
-      "linhas_no_arquivo": 442846,
+      "linhas_no_arquivo": 443185,
       "linhas_que_citam": 6850
     },
     {
       "mes": "202604",
-      "linhas_no_arquivo": 429121,
-      "linhas_que_citam": 8185
+      "linhas_no_arquivo": 429537,
+      "linhas_que_citam": 8186
     },
     {
       "mes": "202605",
-      "linhas_no_arquivo": 434238,
+      "linhas_no_arquivo": 434641,
       "linhas_que_citam": 10329
     },
     {
       "mes": "202606",
-      "linhas_no_arquivo": 438266,
+      "linhas_no_arquivo": 438989,
       "linhas_que_citam": 13490
     },
     {
       "mes": "202607",
-      "linhas_no_arquivo": 455368,
+      "linhas_no_arquivo": 456142,
       "linhas_que_citam": 8668
     },
     {
       "mes": "202608",
-      "linhas_no_arquivo": 439776,
-      "linhas_que_citam": 9096
+      "linhas_no_arquivo": 442769,
+      "linhas_que_citam": 9740
     },
     {
       "mes": "202609",
-      "linhas_no_arquivo": 430291,
-      "linhas_que_citam": 7813
+      "linhas_no_arquivo": 437371,
+      "linhas_que_citam": 9789
     },
     {
       "mes": "202610",
-      "linhas_no_arquivo": 413241,
-      "linhas_que_citam": 6360
+      "linhas_no_arquivo": 433498,
+      "linhas_que_citam": 7198
     },
     {
       "mes": "202611",
-      "linhas_no_arquivo": 172414,
-      "linhas_que_citam": 1388
+      "linhas_no_arquivo": 370269,
+      "linhas_que_citam": 4638
+    },
+    {
+      "mes": "202612",
+      "linhas_no_arquivo": 92343,
+      "linhas_que_citam": 747
     }
   ],
   "colunas": [
@@ -119,8 +124,8 @@
     {
       "mes": "2026-04",
       "substancia": "semaglutida",
-      "linhas": 725,
-      "quantidade": 15014.0
+      "linhas": 726,
+      "quantidade": 15044.0
     },
     {
       "mes": "2026-04",
@@ -173,8 +178,8 @@
     {
       "mes": "2026-08",
       "substancia": "tirzepatida",
-      "linhas": 8628,
-      "quantidade": 291701.4
+      "linhas": 9272,
+      "quantidade": 295571.4
     },
     {
       "mes": "2026-09",
@@ -185,62 +190,74 @@
     {
       "mes": "2026-09",
       "substancia": "tirzepatida",
-      "linhas": 7477,
-      "quantidade": 474016.4
+      "linhas": 9453,
+      "quantidade": 481275.4
     },
     {
       "mes": "2026-10",
-      "substancia": "semaglutida",
-      "linhas": 132,
-      "quantidade": 847.0
-    },
-    {
-      "mes": "2026-10",
-      "substancia": "tirzepatida",
-      "linhas": 6228,
-      "quantidade": 360308.4
-    },
-    {
-      "mes": "2026-11",
       "substancia": "semaglutida",
       "linhas": 133,
-      "quantidade": 910.0
+      "quantidade": 877.0
+    },
+    {
+      "mes": "2026-10",
+      "substancia": "tirzepatida",
+      "linhas": 7065,
+      "quantidade": 376260.2
+    },
+    {
+      "mes": "2026-11",
+      "substancia": "semaglutida",
+      "linhas": 345,
+      "quantidade": 2202.0
     },
     {
       "mes": "2026-11",
       "substancia": "tirzepatida",
-      "linhas": 1255,
-      "quantidade": 88880.2
+      "linhas": 4293,
+      "quantidade": 346019.5
+    },
+    {
+      "mes": "2026-12",
+      "substancia": "semaglutida",
+      "linhas": 21,
+      "quantidade": 200.0
+    },
+    {
+      "mes": "2026-12",
+      "substancia": "tirzepatida",
+      "linhas": 726,
+      "quantidade": 32369.0
     }
   ],
   "quantidade_por_uf": [
     {
       "uf": "SP",
-      "quantidade": 1604841.36
+      "quantidade": 1779738.36
     },
     {
       "uf": "MG",
-      "quantidade": 669530.0
+      "quantidade": 775728.0
     },
     {
       "uf": "PR",
-      "quantidade": 119531.0
+      "quantidade": 139630.1
     },
     {
       "uf": "GO",
-      "quantidade": 86342.0
+      "quantidade": 90304.0
     },
     {
       "uf": "SC",
-      "quantidade": 72184.0
+      "quantidade": 83313.0
     },
     {
       "uf": "RJ",
-      "quantidade": 32091.0
+      "quantidade": 32857.0
     },
     {
       "uf": "TO",
-      "quantidade": 17454.0
+      "quantidade": 18364.0
     },
     {
       "uf": "DF",
@@ -248,19 +265,19 @@
     },
     {
       "uf": "BA",
-      "quantidade": 930.0
+      "quantidade": 1020.0
     },
     {
       "uf": "RS",
       "quantidade": 360.0
     },
     {
-      "uf": "RO",
-      "quantidade": 155.0
+      "uf": "PI",
+      "quantidade": 180.0
     },
     {
-      "uf": "PI",
-      "quantidade": 90.0
+      "uf": "RO",
+      "quantidade": 155.0
     },
     {
       "uf": "SE",
@@ -290,177 +307,177 @@
   "por_sexo": [
     {
       "valor": "2",
-      "n": 53244
+      "n": 57727
     },
     {
       "valor": "1",
-      "n": 33507
+      "n": 35968
     },
     {
       "valor": "não informado",
-      "n": 4305
+      "n": 4817
     }
   ],
   "por_idade": [
     {
       "valor": "não informado",
-      "n": 4305
+      "n": 4817
     },
     {
       "valor": "36",
-      "n": 2770
+      "n": 3002
     },
     {
       "valor": "38",
-      "n": 2661
+      "n": 2848
     },
     {
       "valor": "42",
-      "n": 2538
+      "n": 2727
     },
     {
       "valor": "40",
-      "n": 2442
+      "n": 2638
     },
     {
       "valor": "39",
-      "n": 2415
+      "n": 2612
     },
     {
       "valor": "37",
-      "n": 2409
+      "n": 2610
     },
     {
       "valor": "45",
-      "n": 2386
+      "n": 2572
     },
     {
       "valor": "41",
-      "n": 2378
+      "n": 2557
     },
     {
       "valor": "35",
-      "n": 2242
+      "n": 2422
     },
     {
       "valor": "47",
-      "n": 2235
-    },
-    {
-      "valor": "44",
-      "n": 2212
+      "n": 2407
     },
     {
       "valor": "46",
-      "n": 2197
+      "n": 2379
+    },
+    {
+      "valor": "44",
+      "n": 2374
     },
     {
       "valor": "26",
-      "n": 2177
+      "n": 2322
     },
     {
       "valor": "43",
-      "n": 2158
+      "n": 2316
     },
     {
       "valor": "27",
-      "n": 2090
+      "n": 2230
     },
     {
       "valor": "30",
-      "n": 2066
+      "n": 2218
     },
     {
       "valor": "31",
-      "n": 1983
+      "n": 2158
     },
     {
       "valor": "48",
-      "n": 1951
+      "n": 2109
     },
     {
       "valor": "33",
-      "n": 1937
+      "n": 2091
     },
     {
       "valor": "34",
-      "n": 1909
+      "n": 2075
     },
     {
       "valor": "28",
-      "n": 1843
+      "n": 2027
     },
     {
       "valor": "32",
-      "n": 1796
+      "n": 1954
     },
     {
       "valor": "29",
-      "n": 1731
+      "n": 1868
     },
     {
       "valor": "49",
-      "n": 1713
+      "n": 1868
     },
     {
       "valor": "50",
-      "n": 1667
+      "n": 1797
     },
     {
       "valor": "51",
-      "n": 1595
+      "n": 1718
     },
     {
       "valor": "55",
-      "n": 1593
+      "n": 1699
     },
     {
       "valor": "56",
-      "n": 1416
-    },
-    {
-      "valor": "52",
-      "n": 1397
+      "n": 1542
     },
     {
       "valor": "25",
-      "n": 1379
+      "n": 1523
+    },
+    {
+      "valor": "52",
+      "n": 1516
     },
     {
       "valor": "53",
-      "n": 1304
+      "n": 1388
     },
     {
       "valor": "54",
-      "n": 1212
+      "n": 1319
     },
     {
       "valor": "57",
-      "n": 1185
+      "n": 1279
     },
     {
       "valor": "0",
-      "n": 1174
+      "n": 1275
     },
     {
       "valor": "58",
-      "n": 1167
+      "n": 1242
     },
     {
       "valor": "60",
-      "n": 1082
+      "n": 1179
     },
     {
       "valor": "61",
-      "n": 1031
+      "n": 1116
     },
     {
       "valor": "59",
-      "n": 989
+      "n": 1069
     },
     {
       "valor": "62",
-      "n": 971
+      "n": 1051
     }
   ],
   "colunas_usadas": {

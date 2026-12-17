@@ -1,16 +1,16 @@
 {
-  "obtido_em": "2026-11-24T05:34:54Z",
-  "run_id": "45331564217",
+  "obtido_em": "2026-12-17T18:17:25Z",
+  "run_id": "50123893125",
   "periodo": {
     "inicio": "2022-05-13",
-    "fim": "2026-11-24"
+    "fim": "2026-12-17"
   },
   "nota": "Proposições apresentadas no período cuja ementa ou indexação cita os termos.",
   "arquivos": [
     {
       "ano": 2022,
       "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2022.csv",
-      "linhas_no_arquivo": 31467,
+      "linhas_no_arquivo": 31542,
       "linhas_que_citam": 0,
       "colunas": [
         "id",
@@ -49,7 +49,7 @@
     {
       "ano": 2023,
       "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2023.csv",
-      "linhas_no_arquivo": 67082,
+      "linhas_no_arquivo": 67274,
       "linhas_que_citam": 2,
       "colunas": [
         "id",
@@ -88,7 +88,7 @@
     {
       "ano": 2024,
       "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2024.csv",
-      "linhas_no_arquivo": 66804,
+      "linhas_no_arquivo": 67058,
       "linhas_que_citam": 4,
       "colunas": [
         "id",
@@ -127,7 +127,7 @@
     {
       "ano": 2025,
       "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2025.csv",
-      "linhas_no_arquivo": 113410,
+      "linhas_no_arquivo": 113652,
       "linhas_que_citam": 20,
       "colunas": [
         "id",
@@ -166,8 +166,8 @@
     {
       "ano": 2026,
       "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2026.csv",
-      "linhas_no_arquivo": 59666,
-      "linhas_que_citam": 34,
+      "linhas_no_arquivo": 65730,
+      "linhas_que_citam": 35,
       "colunas": [
         "id",
         "uri",
@@ -208,12 +208,24 @@
     "PL": 18,
     "REQ": 9,
     "SBT": 4,
-    "RIC": 12,
+    "RIC": 13,
     "SIT": 1,
     "não informado": 1,
     "PDL": 3
   },
   "proposicoes": [
+    {
+      "id": "2661247",
+      "tipo": "RIC",
+      "numero": "3114",
+      "ano": "2026",
+      "apresentada_em": "2026-12-02",
+      "ementa": "Requer informações ao Ministério da Saúde sobre a avaliação de incorporação de medicamentos GLP-1 no Sistema Único de Saúde.",
+      "termos": [
+        "glp-1"
+      ],
+      "link": "https://www.camara.leg.br/propostas-legislativas/2661247"
+    },
     {
       "id": "2646115",
       "tipo": "INC",

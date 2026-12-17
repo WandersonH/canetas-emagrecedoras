@@ -1,0 +1,36 @@
+{
+  "frente": "dados_publicos",
+  "etapa": "gratis",
+  "run_id": "50123893125",
+  "iniciado_em": "2026-12-17T18:17:49Z",
+  "terminado_em": "2026-12-17T18:18:06Z",
+  "consulta": {
+    "subfrente": "registro",
+    "fonte": "https://dados.anvisa.gov.br/dados/",
+    "arquivos": [
+      "DADOS_ABERTOS_MEDICAMENTOS.csv"
+    ],
+    "filtro": "linha que cita substância ou marca de data/config/termos.json"
+  },
+  "universo": {
+    "valor": 230353,
+    "fonte": "linhas dos arquivos da Anvisa, contadas na leitura"
+  },
+  "lido": 230353,
+  "amostra": {
+    "n": 246,
+    "como": "linhas que citam substância ou marca"
+  },
+  "parou_por": "arquivo_inteiro",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/dados_publicos/registro.json",
+      "sha256": "ab575d497d9285a7634ee83254b8520b0ef2dba1efeae2047e9058fa3ad4b262",
+      "bytes": 162491,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [],
+  "bloqueios": []
+}

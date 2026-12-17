@@ -1,6 +1,6 @@
 {
   "nota": "Gerado por scripts/build_estado.py a partir dos manifestos. Campo null é dado ausente.",
-  "manifestos_lidos": 61,
+  "manifestos_lidos": 68,
   "frentes": [
     {
       "id": "youtube",
@@ -82,14 +82,14 @@
       "nome": "Dados públicos oficiais",
       "via": "arquivos e páginas de órgãos públicos",
       "paga": false,
-      "coletas": 14,
-      "universo": 338429,
-      "universo_fonte": "proposições dos arquivos anuais da Câmara, contadas na leitura",
-      "lido": 338429,
-      "amostra": 60,
-      "amostra_como": "proposições do período que citam os termos",
+      "coletas": 20,
+      "universo": 4783982,
+      "universo_fonte": "linhas dos arquivos mensais do SNGPC (manipulados) publicados a partir de 202205, contadas na leitura",
+      "lido": 4783982,
+      "amostra": 98512,
+      "amostra_como": "linhas que citam substância ou marca",
       "cobertura": "parcial",
-      "ultima_coleta": "2026-11-24T05:35:16Z",
+      "ultima_coleta": "2026-12-17T18:41:15Z",
       "runs": [
         "45306221540",
         "45306221540",
@@ -104,7 +104,13 @@
         "45313800629",
         "45313922869",
         "45317038053",
-        "45331564217"
+        "45331564217",
+        "50123893125",
+        "50123893125",
+        "50123893125",
+        "50123893125",
+        "50123893125",
+        "50123893125"
       ]
     },
     {

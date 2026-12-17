@@ -1,6 +1,6 @@
 {
-  "obtido_em": "2026-11-24T01:37:00Z",
-  "run_id": "45306221540",
+  "obtido_em": "2026-12-17T18:18:06Z",
+  "run_id": "50123893125",
   "nota": "Dados de empresas e produtos, como a Anvisa publica. Filtro por substância e marca.",
   "arquivos": [
     {
@@ -94,51 +94,11 @@
           "n": 30
         },
         {
-          "valor": "Mounjaro",
-          "n": 30
-        },
-        {
           "valor": "liraglutida",
           "n": 18
         },
         {
-          "valor": "Rybelsus",
-          "n": 12
-        },
-        {
-          "valor": "Lirux",
-          "n": 5
-        },
-        {
-          "valor": "Wegovy",
-          "n": 5
-        },
-        {
-          "valor": "Ozivy",
-          "n": "<5"
-        },
-        {
-          "valor": "Ozempic",
-          "n": "<5"
-        },
-        {
-          "valor": "Extensior",
-          "n": "<5"
-        },
-        {
-          "valor": "Olire",
-          "n": "<5"
-        },
-        {
-          "valor": "Liraclick",
-          "n": "<5"
-        },
-        {
-          "valor": "Saxenda",
-          "n": "<5"
-        },
-        {
-          "valor": "Xultophy",
+          "valor": "liraglutida com insulina",
           "n": "<5"
         },
         {
@@ -146,39 +106,11 @@
           "n": "<5"
         },
         {
-          "valor": "Trulicity",
-          "n": "<5"
-        },
-        {
           "valor": "lixisenatida",
           "n": "<5"
         },
         {
-          "valor": "Soliqua",
-          "n": "<5"
-        },
-        {
-          "valor": "Orsema",
-          "n": "<5"
-        },
-        {
-          "valor": "Owozy",
-          "n": "<5"
-        },
-        {
-          "valor": "Seemasun",
-          "n": "<5"
-        },
-        {
-          "valor": "Zempneo",
-          "n": "<5"
-        },
-        {
-          "valor": "Semavy",
-          "n": "<5"
-        },
-        {
-          "valor": "Victoza",
+          "valor": "lixisenatida com insulina",
           "n": "<5"
         }
       ],
@@ -286,8 +218,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "dulaglutida",
-            "Trulicity"
+            "dulaglutida"
           ]
         },
         {
@@ -366,8 +297,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "dulaglutida",
-            "Trulicity"
+            "dulaglutida"
           ]
         },
         {
@@ -446,8 +376,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Lirux"
+            "liraglutida"
           ]
         },
         {
@@ -526,8 +455,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Lirux"
+            "liraglutida"
           ]
         },
         {
@@ -606,8 +534,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Lirux"
+            "liraglutida"
           ]
         },
         {
@@ -686,8 +613,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Lirux"
+            "liraglutida"
           ]
         },
         {
@@ -766,8 +692,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Lirux"
+            "liraglutida"
           ]
         },
         {
@@ -846,8 +771,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Olire"
+            "liraglutida"
           ]
         },
         {
@@ -926,8 +850,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Olire"
+            "liraglutida"
           ]
         },
         {
@@ -1006,8 +929,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Olire"
+            "liraglutida"
           ]
         },
         {
@@ -1086,8 +1008,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Liraclick"
+            "liraglutida"
           ]
         },
         {
@@ -1166,8 +1087,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Liraclick"
+            "liraglutida"
           ]
         },
         {
@@ -1246,8 +1166,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Liraclick"
+            "liraglutida"
           ]
         },
         {
@@ -1326,8 +1245,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Victoza"
+            "liraglutida"
           ]
         },
         {
@@ -1406,8 +1324,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Saxenda"
+            "liraglutida"
           ]
         },
         {
@@ -1486,8 +1403,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Saxenda"
+            "liraglutida"
           ]
         },
         {
@@ -1566,8 +1482,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "liraglutida",
-            "Saxenda"
+            "liraglutida"
           ]
         },
         {
@@ -1647,7 +1562,7 @@
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
             "liraglutida",
-            "Xultophy"
+            "liraglutida com insulina"
           ]
         },
         {
@@ -1727,7 +1642,7 @@
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
             "liraglutida",
-            "Xultophy"
+            "liraglutida com insulina"
           ]
         },
         {
@@ -1807,7 +1722,7 @@
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
             "liraglutida",
-            "Xultophy"
+            "liraglutida com insulina"
           ]
         },
         {
@@ -1887,7 +1802,7 @@
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
             "lixisenatida",
-            "Soliqua"
+            "lixisenatida com insulina"
           ]
         },
         {
@@ -1967,7 +1882,7 @@
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
             "lixisenatida",
-            "Soliqua"
+            "lixisenatida com insulina"
           ]
         },
         {
@@ -2046,8 +1961,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozivy"
+            "semaglutida"
           ]
         },
         {
@@ -2126,8 +2040,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozivy"
+            "semaglutida"
           ]
         },
         {
@@ -2206,8 +2119,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozivy"
+            "semaglutida"
           ]
         },
         {
@@ -2286,8 +2198,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozivy"
+            "semaglutida"
           ]
         },
         {
@@ -2682,8 +2593,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozempic"
+            "semaglutida"
           ]
         },
         {
@@ -2762,8 +2672,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozempic"
+            "semaglutida"
           ]
         },
         {
@@ -2842,8 +2751,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozempic"
+            "semaglutida"
           ]
         },
         {
@@ -2922,8 +2830,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Ozempic"
+            "semaglutida"
           ]
         },
         {
@@ -3002,8 +2909,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3082,8 +2988,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3162,8 +3067,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3242,8 +3146,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3322,8 +3225,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3402,8 +3304,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3482,8 +3383,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3562,8 +3462,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3642,8 +3541,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3722,8 +3620,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3802,8 +3699,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3882,8 +3778,7 @@
           "TARJA": "- (*) ",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Rybelsus"
+            "semaglutida"
           ]
         },
         {
@@ -3962,8 +3857,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Wegovy"
+            "semaglutida"
           ]
         },
         {
@@ -4042,8 +3936,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Wegovy"
+            "semaglutida"
           ]
         },
         {
@@ -4122,8 +4015,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Wegovy"
+            "semaglutida"
           ]
         },
         {
@@ -4202,8 +4094,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Wegovy"
+            "semaglutida"
           ]
         },
         {
@@ -4282,8 +4173,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Wegovy"
+            "semaglutida"
           ]
         },
         {
@@ -4757,8 +4647,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Extensior"
+            "semaglutida"
           ]
         },
         {
@@ -4837,8 +4726,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Extensior"
+            "semaglutida"
           ]
         },
         {
@@ -4917,8 +4805,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Extensior"
+            "semaglutida"
           ]
         },
         {
@@ -4997,8 +4884,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Extensior"
+            "semaglutida"
           ]
         },
         {
@@ -5077,8 +4963,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Orsema"
+            "semaglutida"
           ]
         },
         {
@@ -5157,8 +5042,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Orsema"
+            "semaglutida"
           ]
         },
         {
@@ -5237,8 +5121,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Owozy"
+            "semaglutida"
           ]
         },
         {
@@ -5317,8 +5200,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Owozy"
+            "semaglutida"
           ]
         },
         {
@@ -5397,8 +5279,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Seemasun"
+            "semaglutida"
           ]
         },
         {
@@ -5477,8 +5358,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Seemasun"
+            "semaglutida"
           ]
         },
         {
@@ -5557,8 +5437,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Zempneo"
+            "semaglutida"
           ]
         },
         {
@@ -5637,8 +5516,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Zempneo"
+            "semaglutida"
           ]
         },
         {
@@ -5717,8 +5595,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Semavy"
+            "semaglutida"
           ]
         },
         {
@@ -5797,8 +5674,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "semaglutida",
-            "Semavy"
+            "semaglutida"
           ]
         },
         {
@@ -5877,8 +5753,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -5957,8 +5832,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6037,8 +5911,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6117,8 +5990,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6197,8 +6069,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6277,8 +6148,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6357,8 +6227,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6437,8 +6306,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6517,8 +6385,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6597,8 +6464,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6677,8 +6543,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6757,8 +6622,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6837,8 +6701,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6917,8 +6780,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -6997,8 +6859,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7077,8 +6938,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7157,8 +7017,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7237,8 +7096,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7317,8 +7175,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7397,8 +7254,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7477,8 +7333,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7557,8 +7412,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7637,8 +7491,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7717,8 +7570,7 @@
           "TARJA": "Tarja Vermelha",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7797,8 +7649,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7877,8 +7728,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -7957,8 +7807,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -8037,8 +7886,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -8117,8 +7965,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         },
         {
@@ -8197,8 +8044,7 @@
           "TARJA": "Tarja Vermelha sob restrição",
           "DESTINAÇÃO COMERCIAL": "",
           "_substancias": [
-            "tirzepatida",
-            "Mounjaro"
+            "tirzepatida"
           ]
         }
       ]
@@ -8240,31 +8086,15 @@
           "n": 6
         },
         {
-          "valor": "Trulicity",
-          "n": 6
-        },
-        {
           "valor": "dulaglutida",
           "n": 6
         },
         {
-          "valor": "Soliqua",
+          "valor": "lixisenatida com insulina",
           "n": "<5"
         },
         {
-          "valor": "Xultophy",
-          "n": "<5"
-        },
-        {
-          "valor": "Saxenda",
-          "n": "<5"
-        },
-        {
-          "valor": "Victoza",
-          "n": "<5"
-        },
-        {
-          "valor": "Ozempic",
+          "valor": "liraglutida com insulina",
           "n": "<5"
         },
         {
@@ -8322,7 +8152,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "390,42",
           "_substancias": [
-            "Victoza",
             "liraglutida"
           ]
         },
@@ -8344,7 +8173,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "153,07",
           "_substancias": [
-            "Victoza",
             "liraglutida"
           ]
         },
@@ -8408,7 +8236,7 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "892,57",
           "_substancias": [
-            "Xultophy",
+            "liraglutida com insulina",
             "liraglutida"
           ]
         },
@@ -8577,7 +8405,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "111,17",
           "_substancias": [
-            "Trulicity",
             "dulaglutida"
           ]
         },
@@ -8599,7 +8426,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "222,35",
           "_substancias": [
-            "Trulicity",
             "dulaglutida"
           ]
         },
@@ -8621,7 +8447,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "444,72",
           "_substancias": [
-            "Trulicity",
             "dulaglutida"
           ]
         },
@@ -8643,7 +8468,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "91,10",
           "_substancias": [
-            "Trulicity",
             "dulaglutida"
           ]
         },
@@ -8665,7 +8489,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "182,21",
           "_substancias": [
-            "Trulicity",
             "dulaglutida"
           ]
         },
@@ -8687,7 +8510,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "364,39",
           "_substancias": [
-            "Trulicity",
             "dulaglutida"
           ]
         },
@@ -8709,7 +8531,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "195,21",
           "_substancias": [
-            "Saxenda",
             "liraglutida"
           ]
         },
@@ -8731,7 +8552,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "585,64",
           "_substancias": [
-            "Saxenda",
             "liraglutida"
           ]
         },
@@ -8753,7 +8573,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "976,07",
           "_substancias": [
-            "Saxenda",
             "liraglutida"
           ]
         },
@@ -8775,7 +8594,7 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "134,71",
           "_substancias": [
-            "Soliqua",
+            "lixisenatida com insulina",
             "lixisenatida"
           ]
         },
@@ -8797,7 +8616,7 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "643,89",
           "_substancias": [
-            "Soliqua",
+            "lixisenatida com insulina",
             "lixisenatida"
           ]
         },
@@ -8819,7 +8638,7 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "134,71",
           "_substancias": [
-            "Soliqua",
+            "lixisenatida com insulina",
             "lixisenatida"
           ]
         },
@@ -8841,7 +8660,7 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "534,70",
           "_substancias": [
-            "Soliqua",
+            "lixisenatida com insulina",
             "lixisenatida"
           ]
         },
@@ -8905,7 +8724,7 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "178,51",
           "_substancias": [
-            "Xultophy",
+            "liraglutida com insulina",
             "liraglutida"
           ]
         },
@@ -8927,7 +8746,7 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "535,55",
           "_substancias": [
-            "Xultophy",
+            "liraglutida com insulina",
             "liraglutida"
           ]
         },
@@ -8949,7 +8768,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "719,32",
           "_substancias": [
-            "Ozempic",
             "semaglutida"
           ]
         },
@@ -8971,7 +8789,6 @@
           "NU_PF0_INTEIRO": "",
           "NU_PF18_INTEIRO": "719,32",
           "_substancias": [
-            "Ozempic",
             "semaglutida"
           ]
         }

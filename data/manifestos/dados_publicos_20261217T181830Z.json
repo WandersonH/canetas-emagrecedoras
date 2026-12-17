@@ -1,0 +1,57 @@
+{
+  "frente": "dados_publicos",
+  "etapa": "gratis",
+  "run_id": "50123893125",
+  "iniciado_em": "2026-12-17T18:18:30Z",
+  "terminado_em": "2026-12-17T18:20:04Z",
+  "consulta": {
+    "subfrente": "vigimed",
+    "fonte": "https://dados.anvisa.gov.br/dados/",
+    "arquivos": [
+      "VigiMed_Medicamentos.csv",
+      "VigiMed_Notificacoes.csv",
+      "VigiMed_Reacoes.csv"
+    ],
+    "filtro": "notificação com medicamento que cita substância ou marca"
+  },
+  "universo": {
+    "valor": 737803,
+    "fonte": "linhas de VigiMed_Medicamentos.csv (um medicamento por linha), contadas na leitura"
+  },
+  "lido": 737803,
+  "amostra": {
+    "n": 4766,
+    "como": "notificações com ao menos um medicamento que cita substância ou marca"
+  },
+  "parou_por": "arquivo_inteiro",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/dados_publicos/vigimed.json",
+      "sha256": "18d61dd3e766b579b512d25c8e64276781b715310d57807e4553fcf96705b6ea",
+      "bytes": 12263,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [
+    {
+      "caminho": "dados_publicos/vigimed/medicamentos.csv",
+      "sha256": "9c49f150616f0f1ae10d386732c3ed3bc7d678bb6666a3318a11313d462e43e7",
+      "bytes": 1691825,
+      "linhas": 6878
+    },
+    {
+      "caminho": "dados_publicos/vigimed/notificacoes.csv",
+      "sha256": "16e85790d5d85b56caa15f0c32f5805821f800d8c9c0ebfd241c6b4c80e006f0",
+      "bytes": 2760979,
+      "linhas": 4757
+    },
+    {
+      "caminho": "dados_publicos/vigimed/reacoes.csv",
+      "sha256": "3bb7ce1135dd1775464d9f26c8d559c55ca4e928575c7554120bd1d496d6c422",
+      "bytes": 4426892,
+      "linhas": 17633
+    }
+  ],
+  "bloqueios": []
+}
