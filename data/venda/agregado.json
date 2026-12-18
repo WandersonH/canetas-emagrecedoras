@@ -1,13 +1,13 @@
 {
-  "obtido_em": "2026-12-17T18:53:23Z",
-  "run_id": "50129340792",
+  "obtido_em": "2026-12-18T08:53:38Z",
+  "run_id": "50259814519",
   "periodo": {
     "inicio": "2022-05-13",
-    "fim": "2026-12-17"
+    "fim": "2026-12-18"
   },
   "nota": "Triagem automática por palavras e sinais de venda (data/config/venda_irregular.json). São candidatos: a revisão de contexto de cada um está pendente. Link de venda, endereço de loja e perfil de vendedor ficam fora desta página.",
   "textos_examinados_por_fonte": {
-    "youtube": 14981,
+    "youtube": 15529,
     "tiktok": 443,
     "instagram": 492,
     "x": 3384,
@@ -19,8 +19,8 @@
     "transcricao_tiktok": 268,
     "transcricao_kwai": 67
   },
-  "textos_examinados": 44894,
-  "candidatos": 704,
+  "textos_examinados": 45442,
+  "candidatos": 713,
   "por_tipo_e_fonte": [
     {
       "tipo": "manipulado",
@@ -55,7 +55,7 @@
     {
       "tipo": "manipulado",
       "fonte": "youtube",
-      "n": 58
+      "n": 59
     },
     {
       "tipo": "menção a golpe ou falsificação",
@@ -95,7 +95,7 @@
     {
       "tipo": "menção a golpe ou falsificação",
       "fonte": "youtube",
-      "n": 227
+      "n": 230
     },
     {
       "tipo": "oferta sem receita",
@@ -165,7 +165,7 @@
     {
       "tipo": "produto sem registro",
       "fonte": "youtube",
-      "n": 247
+      "n": 254
     }
   ],
   "por_tipo_e_mes": [
@@ -282,7 +282,17 @@
     {
       "tipo": "manipulado",
       "mes": "2026-12",
-      "n": 4
+      "n": 5
+    },
+    {
+      "tipo": "menção a golpe ou falsificação",
+      "mes": "2024-03",
+      "n": 1
+    },
+    {
+      "tipo": "menção a golpe ou falsificação",
+      "mes": "2024-04",
+      "n": 1
     },
     {
       "tipo": "menção a golpe ou falsificação",
@@ -427,7 +437,7 @@
     {
       "tipo": "menção a golpe ou falsificação",
       "mes": "2026-12",
-      "n": 35
+      "n": 36
     },
     {
       "tipo": "oferta sem receita",
@@ -512,6 +522,11 @@
     {
       "tipo": "produto sem registro",
       "mes": "2023-02",
+      "n": 1
+    },
+    {
+      "tipo": "produto sem registro",
+      "mes": "2024-04",
       "n": 1
     },
     {
@@ -627,44 +642,44 @@
     {
       "tipo": "produto sem registro",
       "mes": "2026-12",
-      "n": 6
+      "n": 12
     }
   ],
   "sinais": [
     {
       "grupo": "oferta",
       "sinal": "link",
-      "n": 325
+      "n": 332
     },
     {
       "grupo": "produto_sem_registro",
       "sinal": "paraguai",
-      "n": 236
+      "n": 237
     },
     {
       "grupo": "oferta",
       "sinal": "whatsapp",
-      "n": 188
+      "n": 190
     },
     {
       "grupo": "produto_sem_registro",
       "sinal": "retatrutida",
-      "n": 167
+      "n": 174
     },
     {
       "grupo": "golpe",
       "sinal": "falsificados",
-      "n": 79
+      "n": 80
     },
     {
       "grupo": "golpe",
       "sinal": "falsificadas",
-      "n": 73
+      "n": 74
     },
     {
       "grupo": "oferta",
       "sinal": "link de WhatsApp",
-      "n": 65
+      "n": 67
     },
     {
       "grupo": "golpe",
@@ -679,12 +694,12 @@
     {
       "grupo": "golpe",
       "sinal": "golpe",
-      "n": 55
+      "n": 56
     },
     {
       "grupo": "oferta",
       "sinal": "preço em reais",
-      "n": 54
+      "n": 55
     },
     {
       "grupo": "golpe",
@@ -713,12 +728,12 @@
     },
     {
       "grupo": "oferta",
-      "sinal": "vendo",
-      "n": 31
+      "sinal": "pix",
+      "n": 32
     },
     {
       "grupo": "oferta",
-      "sinal": "pix",
+      "sinal": "vendo",
       "n": 31
     },
     {
@@ -728,12 +743,12 @@
     },
     {
       "grupo": "manipulado",
-      "sinal": "manipulacao",
-      "n": 26
+      "sinal": "manipulados",
+      "n": 27
     },
     {
       "grupo": "manipulado",
-      "sinal": "manipulados",
+      "sinal": "manipulacao",
       "n": 26
     },
     {
@@ -807,6 +822,11 @@
       "n": 12
     },
     {
+      "grupo": "oferta",
+      "sinal": "link na bio",
+      "n": 12
+    },
+    {
       "grupo": "golpe",
       "sinal": "fraude",
       "n": 12
@@ -814,11 +834,6 @@
     {
       "grupo": "oferta",
       "sinal": "whats",
-      "n": 11
-    },
-    {
-      "grupo": "oferta",
-      "sinal": "link na bio",
       "n": 11
     },
     {
@@ -839,7 +854,7 @@
     {
       "grupo": "oferta",
       "sinal": "vendemos",
-      "n": 9
+      "n": 10
     },
     {
       "grupo": "oferta",
@@ -892,6 +907,11 @@
       "n": 3
     },
     {
+      "grupo": "golpe",
+      "sinal": "fraudes",
+      "n": 3
+    },
+    {
       "grupo": "produto_sem_registro",
       "sinal": "t.g.",
       "n": 3
@@ -900,11 +920,6 @@
       "grupo": "produto_sem_registro",
       "sinal": "synedica",
       "n": 3
-    },
-    {
-      "grupo": "golpe",
-      "sinal": "fraudes",
-      "n": 2
     },
     {
       "grupo": "oferta",
@@ -923,17 +938,17 @@
     },
     {
       "grupo": "oferta",
+      "sinal": "entregamos",
+      "n": 2
+    },
+    {
+      "grupo": "oferta",
       "sinal": "chama no zap",
       "n": 1
     },
     {
       "grupo": "oferta",
       "sinal": "entrego",
-      "n": 1
-    },
-    {
-      "grupo": "oferta",
-      "sinal": "entregamos",
       "n": 1
     },
     {

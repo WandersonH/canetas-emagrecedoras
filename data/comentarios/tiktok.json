@@ -380,11 +380,11 @@
       "n": 17
     },
     {
-      "forma": "caneta",
+      "forma": "to",
       "n": 16
     },
     {
-      "forma": "to",
+      "forma": "caneta",
       "n": 16
     },
     {
@@ -396,10 +396,6 @@
       "n": 12
     },
     {
-      "forma": "querer",
-      "n": 11
-    },
-    {
       "forma": "anvisa",
       "n": 11
     },
@@ -408,15 +404,19 @@
       "n": 11
     },
     {
+      "forma": "querer",
+      "n": 11
+    },
+    {
       "forma": "paraguai",
       "n": 11
     },
     {
-      "forma": "morar",
+      "forma": "dose",
       "n": 10
     },
     {
-      "forma": "dose",
+      "forma": "morar",
       "n": 10
     },
     {
@@ -424,11 +424,11 @@
       "n": 9
     },
     {
-      "forma": "medico",
+      "forma": "conseguir",
       "n": 9
     },
     {
-      "forma": "conseguir",
+      "forma": "medico",
       "n": 9
     },
     {
@@ -436,11 +436,11 @@
       "n": 9
     },
     {
-      "forma": "emagrecer",
+      "forma": "coisa",
       "n": 8
     },
     {
-      "forma": "coisa",
+      "forma": "emagrecer",
       "n": 8
     },
     {
@@ -448,15 +448,11 @@
       "n": 8
     },
     {
-      "forma": "dar",
+      "forma": "usar",
       "n": 7
     },
     {
-      "forma": "falar",
-      "n": 7
-    },
-    {
-      "forma": "governo",
+      "forma": "sentir",
       "n": 7
     },
     {
@@ -464,15 +460,11 @@
       "n": 7
     },
     {
+      "forma": "governo",
+      "n": 7
+    },
+    {
       "forma": "ne",
-      "n": 7
-    },
-    {
-      "forma": "usar",
-      "n": 7
-    },
-    {
-      "forma": "sentir",
       "n": 7
     },
     {
@@ -484,31 +476,15 @@
       "n": 7
     },
     {
-      "forma": "deixar",
-      "n": 6
+      "forma": "falar",
+      "n": 7
     },
     {
-      "forma": "farmacia",
-      "n": 6
-    },
-    {
-      "forma": "ozempic",
-      "n": 6
-    },
-    {
-      "forma": "imposto",
-      "n": 6
+      "forma": "dar",
+      "n": 7
     },
     {
       "forma": "passar",
-      "n": 6
-    },
-    {
-      "forma": "levar",
-      "n": 6
-    },
-    {
-      "forma": "preco",
       "n": 6
     },
     {
@@ -516,56 +492,32 @@
       "n": 6
     },
     {
+      "forma": "farmacia",
+      "n": 6
+    },
+    {
+      "forma": "levar",
+      "n": 6
+    },
+    {
+      "forma": "ozempic",
+      "n": 6
+    },
+    {
       "forma": "tg",
       "n": 6
     },
     {
-      "forma": "corpo",
-      "n": 5
+      "forma": "preco",
+      "n": 6
     },
     {
-      "forma": "causar",
-      "n": 5
+      "forma": "deixar",
+      "n": 6
     },
     {
-      "forma": "caro",
-      "n": 5
-    },
-    {
-      "forma": "nie",
-      "n": 5
-    },
-    {
-      "forma": "forma",
-      "n": 5
-    },
-    {
-      "forma": "melhor",
-      "n": 5
-    },
-    {
-      "forma": "proibir",
-      "n": 5
-    },
-    {
-      "forma": "visao",
-      "n": 5
-    },
-    {
-      "forma": "saude",
-      "n": 5
-    },
-    {
-      "forma": "precisar",
-      "n": 5
-    },
-    {
-      "forma": "medicamento",
-      "n": 5
-    },
-    {
-      "forma": "perder",
-      "n": 5
+      "forma": "imposto",
+      "n": 6
     },
     {
       "forma": "parar",
@@ -580,11 +532,59 @@
       "n": 5
     },
     {
-      "forma": "vc",
+      "forma": "visao",
       "n": 5
     },
     {
       "forma": "ver",
+      "n": 5
+    },
+    {
+      "forma": "nie",
+      "n": 5
+    },
+    {
+      "forma": "perder",
+      "n": 5
+    },
+    {
+      "forma": "medicamento",
+      "n": 5
+    },
+    {
+      "forma": "forma",
+      "n": 5
+    },
+    {
+      "forma": "causar",
+      "n": 5
+    },
+    {
+      "forma": "proibir",
+      "n": 5
+    },
+    {
+      "forma": "saude",
+      "n": 5
+    },
+    {
+      "forma": "melhor",
+      "n": 5
+    },
+    {
+      "forma": "corpo",
+      "n": 5
+    },
+    {
+      "forma": "precisar",
+      "n": 5
+    },
+    {
+      "forma": "caro",
+      "n": 5
+    },
+    {
+      "forma": "vc",
       "n": 5
     }
   ],
@@ -1082,8 +1082,8 @@
         "tipo": "palavra",
         "n": 7,
         "grupo": 4,
-        "x": 2.6351,
-        "y": 0.2047,
+        "x": 2.15,
+        "y": 0.2803,
         "seg": [
           56,
           67,
@@ -1100,8 +1100,8 @@
         "tipo": "palavra",
         "n": 7,
         "grupo": 4,
-        "x": 2.15,
-        "y": 0.2803,
+        "x": 2.6351,
+        "y": 0.2047,
         "seg": [
           73,
           106,
@@ -1316,8 +1316,8 @@
         "tipo": "palavra",
         "n": 7,
         "grupo": 6,
-        "x": 3.2701,
-        "y": 0.2047,
+        "x": 2.7851,
+        "y": 0.2803,
         "seg": [
           129,
           136,
@@ -1334,8 +1334,8 @@
         "tipo": "palavra",
         "n": 6,
         "grupo": 6,
-        "x": 2.7851,
-        "y": 0.2803,
+        "x": 3.2701,
+        "y": 0.2047,
         "seg": [
           129,
           136,

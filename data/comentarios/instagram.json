@@ -193,11 +193,11 @@
   },
   "nuvem": [
     {
-      "forma": "protocolo",
+      "forma": "listar",
       "n": 19
     },
     {
-      "forma": "listar",
+      "forma": "protocolo",
       "n": 19
     },
     {
@@ -225,15 +225,15 @@
       "n": 11
     },
     {
+      "forma": "so",
+      "n": 8
+    },
+    {
       "forma": "querer",
       "n": 8
     },
     {
       "forma": "estar",
-      "n": 8
-    },
-    {
-      "forma": "so",
       "n": 8
     },
     {
@@ -249,11 +249,11 @@
       "n": 7
     },
     {
-      "forma": "caneta",
+      "forma": "ficar",
       "n": 6
     },
     {
-      "forma": "ficar",
+      "forma": "caneta",
       "n": 6
     },
     {
@@ -265,15 +265,7 @@
       "n": 5
     },
     {
-      "forma": "agua",
-      "n": 5
-    },
-    {
       "forma": "prometer",
-      "n": 5
-    },
-    {
-      "forma": "passar",
       "n": 5
     },
     {
@@ -282,6 +274,14 @@
     },
     {
       "forma": "dormir",
+      "n": 5
+    },
+    {
+      "forma": "agua",
+      "n": 5
+    },
+    {
+      "forma": "passar",
       "n": 5
     }
   ],
@@ -460,13 +460,13 @@
   "mencoes": {
     "nos": [
       {
-        "id": "A24918",
-        "rotulo": "A24918",
+        "id": "A24985",
+        "rotulo": "A24985",
         "tipo": "comentarista",
         "n": 0,
         "grupo": 1,
-        "x": 2.9059,
-        "y": 0.319
+        "x": 2.15,
+        "y": 0.4369
       },
       {
         "id": "M0001",
@@ -474,8 +474,8 @@
         "tipo": "marcada",
         "n": 1,
         "grupo": 1,
-        "x": 2.15,
-        "y": 0.4369
+        "x": 2.9059,
+        "y": 0.319
       },
       {
         "id": "C01468",
@@ -505,8 +505,8 @@
         "y": 1.2217
       },
       {
-        "id": "A24857",
-        "rotulo": "A24857",
+        "id": "A24924",
+        "rotulo": "A24924",
         "tipo": "comentarista",
         "n": 0,
         "grupo": 2,
@@ -514,8 +514,8 @@
         "y": 0.319
       },
       {
-        "id": "A5038",
-        "rotulo": "A5038",
+        "id": "A5105",
+        "rotulo": "A5105",
         "tipo": "comentarista",
         "n": 1,
         "grupo": 2,
@@ -624,7 +624,7 @@
     ],
     "arestas": [
       [
-        "A24918",
+        "A24985",
         "M0001",
         1
       ],
@@ -694,8 +694,8 @@
         1
       ],
       [
-        "A24857",
-        "A5038",
+        "A24924",
+        "A5105",
         1
       ]
     ],

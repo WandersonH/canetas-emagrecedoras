@@ -101,8 +101,8 @@
       "pct_segunda": 20.8,
       "pct_terceira": 16.27,
       "ei_duas_maiores": -1.0,
-      "gc_modularidade_q": 0.6802,
-      "gc_comunidades_1pct_ou_mais": 7,
+      "gc_modularidade_q": 0.681,
+      "gc_comunidades_1pct_ou_mais": 8,
       "gc_polarizacao_ei_2_maiores": -1.0
     },
     {
@@ -120,16 +120,16 @@
       "reciprocidade": null,
       "diametro_maior_componente": 6,
       "caminho_medio_maior_componente": 2.798,
-      "modularidade_q": 0.428,
-      "comunidades": 101,
+      "modularidade_q": 0.4218,
+      "comunidades": 100,
       "comunidades_1pct_ou_mais": 7,
-      "pct_maior": 21.68,
-      "pct_segunda": 12.94,
+      "pct_maior": 19.74,
+      "pct_segunda": 15.53,
       "pct_terceira": 10.36,
-      "ei_duas_maiores": -0.6816,
-      "gc_modularidade_q": 0.4214,
-      "gc_comunidades_1pct_ou_mais": 8,
-      "gc_polarizacao_ei_2_maiores": -0.4975
+      "ei_duas_maiores": -0.5183,
+      "gc_modularidade_q": 0.4129,
+      "gc_comunidades_1pct_ou_mais": 9,
+      "gc_polarizacao_ei_2_maiores": -0.6714
     },
     {
       "rede": "comentarios_youtube_mencoes",
@@ -172,94 +172,94 @@
       "reciprocidade": null,
       "diametro_maior_componente": 3,
       "caminho_medio_maior_componente": 1.593,
-      "modularidade_q": 0.0939,
+      "modularidade_q": 0.0921,
       "comunidades": 4,
       "comunidades_1pct_ou_mais": 4,
-      "pct_maior": 35.42,
-      "pct_segunda": 27.46,
-      "pct_terceira": 23.9,
-      "ei_duas_maiores": -0.2544,
-      "gc_modularidade_q": 0.0939,
+      "pct_maior": 38.64,
+      "pct_segunda": 24.24,
+      "pct_terceira": 22.37,
+      "ei_duas_maiores": -0.226,
+      "gc_modularidade_q": 0.0921,
       "gc_comunidades_1pct_ou_mais": 4,
-      "gc_polarizacao_ei_2_maiores": -0.2544
+      "gc_polarizacao_ei_2_maiores": -0.226
     },
     {
       "rede": "fontes_termos",
       "dirigida": false,
-      "nos": 8086,
-      "arestas": 12289,
-      "densidade": 0.000376,
+      "nos": 8136,
+      "arestas": 12368,
+      "densidade": 0.000374,
       "grau_medio": 3.04,
-      "grau_ponderado_medio": 6.232,
+      "grau_ponderado_medio": 6.23,
       "componentes": 2,
       "pct_nos_maior_componente": 99.94,
       "clustering_medio": 0.0,
-      "assortatividade_grau": -0.7711,
+      "assortatividade_grau": -0.7699,
       "reciprocidade": null,
       "diametro_maior_componente": null,
       "caminho_medio_maior_componente": null,
-      "modularidade_q": 0.4529,
+      "modularidade_q": 0.4521,
       "comunidades": 11,
       "comunidades_1pct_ou_mais": 9,
-      "pct_maior": 23.46,
-      "pct_segunda": 13.08,
-      "pct_terceira": 12.44,
-      "ei_duas_maiores": -0.7137,
-      "gc_modularidade_q": 0.4525,
+      "pct_maior": 23.41,
+      "pct_segunda": 13.2,
+      "pct_terceira": 12.5,
+      "ei_duas_maiores": -0.7157,
+      "gc_modularidade_q": 0.4517,
       "gc_comunidades_1pct_ou_mais": 9,
-      "gc_polarizacao_ei_2_maiores": -0.7137
+      "gc_polarizacao_ei_2_maiores": -0.7157
     },
     {
       "rede": "hashtags",
       "dirigida": false,
-      "nos": 565,
-      "arestas": 13955,
-      "densidade": 0.087586,
-      "grau_medio": 49.398,
-      "grau_ponderado_medio": 227.575,
+      "nos": 568,
+      "arestas": 14021,
+      "densidade": 0.087072,
+      "grau_medio": 49.37,
+      "grau_ponderado_medio": 227.303,
       "componentes": 1,
       "pct_nos_maior_componente": 100.0,
-      "clustering_medio": 0.6621,
-      "assortatividade_grau": -0.3108,
+      "clustering_medio": 0.6613,
+      "assortatividade_grau": -0.3102,
       "reciprocidade": null,
       "diametro_maior_componente": 4,
       "caminho_medio_maior_componente": 1.945,
-      "modularidade_q": 0.1579,
-      "comunidades": 6,
+      "modularidade_q": 0.1552,
+      "comunidades": 5,
       "comunidades_1pct_ou_mais": 5,
-      "pct_maior": 29.03,
-      "pct_segunda": 24.78,
-      "pct_terceira": 15.93,
-      "ei_duas_maiores": -0.4878,
-      "gc_modularidade_q": 0.1579,
+      "pct_maior": 38.2,
+      "pct_segunda": 22.18,
+      "pct_terceira": 22.01,
+      "ei_duas_maiores": -0.5446,
+      "gc_modularidade_q": 0.1552,
       "gc_comunidades_1pct_ou_mais": 5,
-      "gc_polarizacao_ei_2_maiores": -0.4878
+      "gc_polarizacao_ei_2_maiores": -0.5446
     },
     {
       "rede": "palavras",
       "dirigida": false,
-      "nos": 2020,
-      "arestas": 69734,
-      "densidade": 0.034197,
-      "grau_medio": 69.044,
-      "grau_ponderado_medio": 500.869,
-      "componentes": 18,
-      "pct_nos_maior_componente": 99.16,
-      "clustering_medio": 0.7453,
-      "assortatividade_grau": -0.3369,
+      "nos": 2018,
+      "arestas": 69676,
+      "densidade": 0.034236,
+      "grau_medio": 69.055,
+      "grau_ponderado_medio": 504.738,
+      "componentes": 17,
+      "pct_nos_maior_componente": 99.21,
+      "clustering_medio": 0.7436,
+      "assortatividade_grau": -0.336,
       "reciprocidade": null,
       "diametro_maior_componente": 5,
       "caminho_medio_maior_componente": 2.171,
-      "modularidade_q": 0.247,
-      "comunidades": 25,
+      "modularidade_q": 0.2521,
+      "comunidades": 24,
       "comunidades_1pct_ou_mais": 7,
-      "pct_maior": 33.32,
-      "pct_segunda": 30.45,
-      "pct_terceira": 19.65,
-      "ei_duas_maiores": -0.4433,
-      "gc_modularidade_q": 0.2426,
-      "gc_comunidades_1pct_ou_mais": 7,
-      "gc_polarizacao_ei_2_maiores": -0.4914
+      "pct_maior": 31.91,
+      "pct_segunda": 27.21,
+      "pct_terceira": 18.43,
+      "ei_duas_maiores": -0.4753,
+      "gc_modularidade_q": 0.2521,
+      "gc_comunidades_1pct_ou_mais": 6,
+      "gc_polarizacao_ei_2_maiores": -0.4222
     },
     {
       "rede": "similitude",
@@ -268,23 +268,23 @@
       "arestas": 99,
       "densidade": 0.02,
       "grau_medio": 1.98,
-      "grau_ponderado_medio": 243.84,
+      "grau_ponderado_medio": 244.36,
       "componentes": 1,
       "pct_nos_maior_componente": 100.0,
       "clustering_medio": 0.0,
-      "assortatividade_grau": -0.4592,
+      "assortatividade_grau": -0.4384,
       "reciprocidade": null,
-      "diametro_maior_componente": 10,
-      "caminho_medio_maior_componente": 4.373,
-      "modularidade_q": 0.7083,
-      "comunidades": 6,
-      "comunidades_1pct_ou_mais": 6,
-      "pct_maior": 32.0,
-      "pct_segunda": 21.0,
+      "diametro_maior_componente": 12,
+      "caminho_medio_maior_componente": 4.481,
+      "modularidade_q": 0.6867,
+      "comunidades": 7,
+      "comunidades_1pct_ou_mais": 7,
+      "pct_maior": 35.0,
+      "pct_segunda": 20.0,
       "pct_terceira": 15.0,
       "ei_duas_maiores": -1.0,
-      "gc_modularidade_q": 0.7083,
-      "gc_comunidades_1pct_ou_mais": 6,
+      "gc_modularidade_q": 0.6867,
+      "gc_comunidades_1pct_ou_mais": 7,
       "gc_polarizacao_ei_2_maiores": -1.0
     }
   ],
@@ -296,7 +296,7 @@
       "nos": 14,
       "pct_nos": 77.78,
       "pct_peso_interno": 86.67,
-      "nos_de_maior_grau": "M0002 | C01537 | C01482 | C01484 | C01483"
+      "nos_de_maior_grau": "M0002 | C01482 | C01510 | C01491 | C01553"
     },
     {
       "caso": "redes",
@@ -305,7 +305,7 @@
       "nos": 2,
       "pct_nos": 11.11,
       "pct_peso_interno": 6.67,
-      "nos_de_maior_grau": "M0001 | A24918"
+      "nos_de_maior_grau": "A24985 | M0001"
     },
     {
       "caso": "redes",
@@ -314,7 +314,7 @@
       "nos": 2,
       "pct_nos": 11.11,
       "pct_peso_interno": 6.67,
-      "nos_de_maior_grau": "A5038 | A24857"
+      "nos_de_maior_grau": "A5105 | A24924"
     },
     {
       "caso": "redes",
@@ -350,7 +350,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "querer"
+      "nos_de_maior_grau": "listar"
     },
     {
       "caso": "redes",
@@ -359,7 +359,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "protocolo"
+      "nos_de_maior_grau": "semana"
     },
     {
       "caso": "redes",
@@ -368,7 +368,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "estar"
+      "nos_de_maior_grau": "suplemento"
     },
     {
       "caso": "redes",
@@ -377,7 +377,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "passar"
+      "nos_de_maior_grau": "ficar"
     },
     {
       "caso": "redes",
@@ -386,7 +386,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "listar"
+      "nos_de_maior_grau": "receita"
     },
     {
       "caso": "redes",
@@ -395,7 +395,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "ficar"
+      "nos_de_maior_grau": "protocolo"
     },
     {
       "caso": "redes",
@@ -404,7 +404,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "semana"
+      "nos_de_maior_grau": "so"
     },
     {
       "caso": "redes",
@@ -413,7 +413,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "precisar"
+      "nos_de_maior_grau": "querer"
     },
     {
       "caso": "redes",
@@ -431,7 +431,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "lula"
+      "nos_de_maior_grau": "comer"
     },
     {
       "caso": "redes",
@@ -440,7 +440,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "so"
+      "nos_de_maior_grau": "estar"
     },
     {
       "caso": "redes",
@@ -449,7 +449,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "suplemento"
+      "nos_de_maior_grau": "bom"
     },
     {
       "caso": "redes",
@@ -458,7 +458,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "receita"
+      "nos_de_maior_grau": "precisar"
     },
     {
       "caso": "redes",
@@ -467,7 +467,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "bom"
+      "nos_de_maior_grau": "lula"
     },
     {
       "caso": "redes",
@@ -485,7 +485,7 @@
       "nos": 1,
       "pct_nos": 4.35,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "comer"
+      "nos_de_maior_grau": "passar"
     },
     {
       "caso": "redes",
@@ -521,7 +521,7 @@
       "nos": 3,
       "pct_nos": 5.17,
       "pct_peso_interno": 3.43,
-      "nos_de_maior_grau": "mes | usar | caneta"
+      "nos_de_maior_grau": "mes | caneta | usar"
     },
     {
       "caso": "redes",
@@ -539,7 +539,7 @@
       "nos": 2,
       "pct_nos": 3.45,
       "pct_peso_interno": 1.71,
-      "nos_de_maior_grau": "falar | dar"
+      "nos_de_maior_grau": "governo | imposto"
     },
     {
       "caso": "redes",
@@ -548,7 +548,7 @@
       "nos": 2,
       "pct_nos": 3.45,
       "pct_peso_interno": 1.71,
-      "nos_de_maior_grau": "imposto | governo"
+      "nos_de_maior_grau": "falar | dar"
     },
     {
       "caso": "redes",
@@ -557,7 +557,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "deixar"
+      "nos_de_maior_grau": "vir"
     },
     {
       "caso": "redes",
@@ -566,7 +566,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "morar"
+      "nos_de_maior_grau": "uso"
     },
     {
       "caso": "redes",
@@ -575,7 +575,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "emagrecer"
+      "nos_de_maior_grau": "dinheiro"
     },
     {
       "caso": "redes",
@@ -584,7 +584,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "causar"
+      "nos_de_maior_grau": "visao"
     },
     {
       "caso": "redes",
@@ -593,7 +593,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "caro"
+      "nos_de_maior_grau": "ver"
     },
     {
       "caso": "redes",
@@ -602,7 +602,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "ozempic"
+      "nos_de_maior_grau": "levar"
     },
     {
       "caso": "redes",
@@ -611,7 +611,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "forma"
+      "nos_de_maior_grau": "perder"
     },
     {
       "caso": "redes",
@@ -620,7 +620,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "melhor"
+      "nos_de_maior_grau": "emagrecer"
     },
     {
       "caso": "redes",
@@ -629,7 +629,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "proibir"
+      "nos_de_maior_grau": "ne"
     },
     {
       "caso": "redes",
@@ -638,7 +638,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "visao"
+      "nos_de_maior_grau": "ozempic"
     },
     {
       "caso": "redes",
@@ -647,7 +647,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "saude"
+      "nos_de_maior_grau": "morar"
     },
     {
       "caso": "redes",
@@ -656,7 +656,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "levar"
+      "nos_de_maior_grau": "tg"
     },
     {
       "caso": "redes",
@@ -665,7 +665,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "perder"
+      "nos_de_maior_grau": "forma"
     },
     {
       "caso": "redes",
@@ -674,7 +674,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "vir"
+      "nos_de_maior_grau": "deixar"
     },
     {
       "caso": "redes",
@@ -683,7 +683,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "dinheiro"
+      "nos_de_maior_grau": "causar"
     },
     {
       "caso": "redes",
@@ -692,7 +692,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "uso"
+      "nos_de_maior_grau": "proibir"
     },
     {
       "caso": "redes",
@@ -701,7 +701,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "tg"
+      "nos_de_maior_grau": "saude"
     },
     {
       "caso": "redes",
@@ -710,7 +710,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "ne"
+      "nos_de_maior_grau": "melhor"
     },
     {
       "caso": "redes",
@@ -719,7 +719,7 @@
       "nos": 1,
       "pct_nos": 1.72,
       "pct_peso_interno": 0.0,
-      "nos_de_maior_grau": "ver"
+      "nos_de_maior_grau": "caro"
     },
     {
       "caso": "redes",
@@ -737,7 +737,7 @@
       "nos": 274,
       "pct_nos": 29.53,
       "pct_peso_interno": 27.3,
-      "nos_de_maior_grau": "A5898 | A25215 | A25251 | A25168 | A25222"
+      "nos_de_maior_grau": "A5965 | A25282 | A25318 | A25235 | A25289"
     },
     {
       "caso": "redes",
@@ -746,7 +746,7 @@
       "nos": 193,
       "pct_nos": 20.8,
       "pct_peso_interno": 22.49,
-      "nos_de_maior_grau": "A5916 | A24972 | A24943 | A24967 | A25011"
+      "nos_de_maior_grau": "A5983 | A25039 | A25010 | A25034 | A25078"
     },
     {
       "caso": "redes",
@@ -755,7 +755,7 @@
       "nos": 151,
       "pct_nos": 16.27,
       "pct_peso_interno": 20.42,
-      "nos_de_maior_grau": "A5779 | A25512 | A25514 | A25511 | A25476"
+      "nos_de_maior_grau": "A5846 | A25579 | A25581 | A25578 | A25543"
     },
     {
       "caso": "redes",
@@ -764,7 +764,7 @@
       "nos": 115,
       "pct_nos": 12.39,
       "pct_peso_interno": 8.2,
-      "nos_de_maior_grau": "A7032 | A5324 | A25105 | A25062 | A25590"
+      "nos_de_maior_grau": "A7099 | A5391 | A25172 | A25149 | A25657"
     },
     {
       "caso": "redes",
@@ -773,7 +773,7 @@
       "nos": 93,
       "pct_nos": 10.02,
       "pct_peso_interno": 6.56,
-      "nos_de_maior_grau": "A5699 | A25390 | A25416 | A25426 | A25468"
+      "nos_de_maior_grau": "A5766 | A25457 | A25483 | A25535 | A25493"
     },
     {
       "caso": "redes",
@@ -782,25 +782,25 @@
       "nos": 78,
       "pct_nos": 8.41,
       "pct_peso_interno": 12.22,
-      "nos_de_maior_grau": "A6281 | A25584 | A25586 | A25623 | M0121"
+      "nos_de_maior_grau": "A6348 | A25651 | A25653 | A25690 | M0121"
     },
     {
       "caso": "redes",
       "rede": "comentarios_x_palavras",
       "comunidade": 1,
-      "nos": 67,
-      "pct_nos": 21.68,
-      "pct_peso_interno": 15.0,
-      "nos_de_maior_grau": "estar | vc | risada | pq | ficar"
+      "nos": 61,
+      "pct_nos": 19.74,
+      "pct_peso_interno": 11.3,
+      "nos_de_maior_grau": "estar | risada | brasil | ficar | achar"
     },
     {
       "caso": "redes",
       "rede": "comentarios_x_palavras",
       "comunidade": 2,
-      "nos": 40,
-      "pct_nos": 12.94,
-      "pct_peso_interno": 10.38,
-      "nos_de_maior_grau": "brasil | querer | sus | bolsonaro | familia"
+      "nos": 48,
+      "pct_nos": 15.53,
+      "pct_peso_interno": 11.03,
+      "nos_de_maior_grau": "vc | pq | saber | ano | emagrecer"
     },
     {
       "caso": "redes",
@@ -809,43 +809,43 @@
       "nos": 32,
       "pct_nos": 10.36,
       "pct_peso_interno": 12.32,
-      "nos_de_maior_grau": "so | cocaina | falar | usar | rico"
+      "nos_de_maior_grau": "so | cocaina | falar | usar | dar"
     },
     {
       "caso": "redes",
       "rede": "comentarios_x_palavras",
       "comunidade": 4,
-      "nos": 27,
-      "pct_nos": 8.74,
-      "pct_peso_interno": 5.14,
-      "nos_de_maior_grau": "saber | ano | emagrecer | ozempic | dia"
+      "nos": 28,
+      "pct_nos": 9.06,
+      "pct_peso_interno": 7.33,
+      "nos_de_maior_grau": "querer | sus | bolsonaro | familia | flavio"
     },
     {
       "caso": "redes",
       "rede": "comentarios_x_palavras",
       "comunidade": 5,
-      "nos": 17,
-      "pct_nos": 5.5,
-      "pct_peso_interno": 13.61,
-      "nos_de_maior_grau": "lula | campanha | direito | bastidor | confiavel"
+      "nos": 22,
+      "pct_nos": 7.12,
+      "pct_peso_interno": 3.45,
+      "nos_de_maior_grau": "danilo | dinheiro | politico | caso | cobrar"
     },
     {
       "caso": "redes",
       "rede": "comentarios_x_palavras",
       "comunidade": 6,
-      "nos": 14,
-      "pct_nos": 4.53,
-      "pct_peso_interno": 1.91,
-      "nos_de_maior_grau": "dinheiro | deixar | caso | pais | ovo"
+      "nos": 17,
+      "pct_nos": 5.5,
+      "pct_peso_interno": 13.61,
+      "nos_de_maior_grau": "lula | campanha | direito | fonte | confiavel"
     },
     {
       "caso": "redes",
       "rede": "comentarios_x_palavras",
       "comunidade": 7,
-      "nos": 13,
-      "pct_nos": 4.21,
-      "pct_peso_interno": 2.19,
-      "nos_de_maior_grau": "danilo | politico | cobrar | concordar | gentili"
+      "nos": 4,
+      "pct_nos": 1.29,
+      "pct_peso_interno": 0.65,
+      "nos_de_maior_grau": "sentir | agulha | doer | pequeno"
     },
     {
       "caso": "redes",
@@ -863,7 +863,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A7407 | M0002"
+      "nos_de_maior_grau": "A7474 | M0002"
     },
     {
       "caso": "redes",
@@ -872,7 +872,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0003 | A10557"
+      "nos_de_maior_grau": "M0003 | A10624"
     },
     {
       "caso": "redes",
@@ -881,7 +881,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0004 | A1726"
+      "nos_de_maior_grau": "A1726 | M0004"
     },
     {
       "caso": "redes",
@@ -899,7 +899,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A18962 | M0006"
+      "nos_de_maior_grau": "A19029 | M0006"
     },
     {
       "caso": "redes",
@@ -908,7 +908,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A7932 | M0007"
+      "nos_de_maior_grau": "A7999 | M0007"
     },
     {
       "caso": "redes",
@@ -926,7 +926,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0009 | A19059"
+      "nos_de_maior_grau": "M0009 | A19126"
     },
     {
       "caso": "redes",
@@ -935,7 +935,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A20174 | M0010"
+      "nos_de_maior_grau": "M0010 | A20241"
     },
     {
       "caso": "redes",
@@ -944,7 +944,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A1074 | M0011"
+      "nos_de_maior_grau": "M0011 | A1074"
     },
     {
       "caso": "redes",
@@ -953,7 +953,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 9.09,
-      "nos_de_maior_grau": "A11868 | M0012"
+      "nos_de_maior_grau": "M0012 | A11935"
     },
     {
       "caso": "redes",
@@ -962,7 +962,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A15723 | M0013"
+      "nos_de_maior_grau": "M0013 | A15790"
     },
     {
       "caso": "redes",
@@ -971,7 +971,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A17413 | M0014"
+      "nos_de_maior_grau": "A17480 | M0014"
     },
     {
       "caso": "redes",
@@ -980,7 +980,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0015 | A24440"
+      "nos_de_maior_grau": "M0015 | A24507"
     },
     {
       "caso": "redes",
@@ -989,7 +989,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0016 | A9295"
+      "nos_de_maior_grau": "M0016 | A9362"
     },
     {
       "caso": "redes",
@@ -998,7 +998,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0017 | A19499"
+      "nos_de_maior_grau": "M0017 | A19566"
     },
     {
       "caso": "redes",
@@ -1007,7 +1007,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0018 | A7716"
+      "nos_de_maior_grau": "A7783 | M0018"
     },
     {
       "caso": "redes",
@@ -1016,7 +1016,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "C00980 | M0019"
+      "nos_de_maior_grau": "M0019 | C00980"
     },
     {
       "caso": "redes",
@@ -1025,7 +1025,7 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "A3711 | M0020"
+      "nos_de_maior_grau": "M0020 | A3723"
     },
     {
       "caso": "redes",
@@ -1034,86 +1034,86 @@
       "nos": 2,
       "pct_nos": 4.76,
       "pct_peso_interno": 4.55,
-      "nos_de_maior_grau": "M0021 | A16798"
+      "nos_de_maior_grau": "A16865 | M0021"
     },
     {
       "caso": "redes",
       "rede": "comentarios_youtube_palavras",
       "comunidade": 1,
-      "nos": 209,
-      "pct_nos": 35.42,
-      "pct_peso_interno": 11.6,
-      "nos_de_maior_grau": "so | ficar | medico | querer | passar"
+      "nos": 228,
+      "pct_nos": 38.64,
+      "pct_peso_interno": 14.31,
+      "nos_de_maior_grau": "so | ficar | medico | querer | caneta"
     },
     {
       "caso": "redes",
       "rede": "comentarios_youtube_palavras",
       "comunidade": 2,
-      "nos": 162,
-      "pct_nos": 27.46,
-      "pct_peso_interno": 15.15,
+      "nos": 143,
+      "pct_nos": 24.24,
+      "pct_peso_interno": 14.41,
       "nos_de_maior_grau": "estar | tomar | perder | kg | mes"
     },
     {
       "caso": "redes",
       "rede": "comentarios_youtube_palavras",
       "comunidade": 3,
-      "nos": 141,
-      "pct_nos": 23.9,
-      "pct_peso_interno": 8.8,
-      "nos_de_maior_grau": "peso | ano | vida | tratamento | uso"
+      "nos": 132,
+      "pct_nos": 22.37,
+      "pct_peso_interno": 6.69,
+      "nos_de_maior_grau": "comer | ano | vida | conseguir | emagrecer"
     },
     {
       "caso": "redes",
       "rede": "comentarios_youtube_palavras",
       "comunidade": 4,
-      "nos": 78,
-      "pct_nos": 13.22,
-      "pct_peso_interno": 2.17,
+      "nos": 87,
+      "pct_nos": 14.75,
+      "pct_peso_interno": 2.37,
       "nos_de_maior_grau": "dar | video | bom | melhor | vc"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 1,
-      "nos": 1897,
-      "pct_nos": 23.46,
-      "pct_peso_interno": 18.36,
+      "nos": 1905,
+      "pct_nos": 23.41,
+      "pct_peso_interno": 18.04,
       "nos_de_maior_grau": "Mounjaro | Ozempic | CNN Brasil | O GLOBO | VEJA"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 2,
-      "nos": 1058,
-      "pct_nos": 13.08,
-      "pct_peso_interno": 6.86,
-      "nos_de_maior_grau": "caneta emagrecedora | Metrópoles | NeoFeed | Rádio Itatiaia | GZH"
+      "nos": 1074,
+      "pct_nos": 13.2,
+      "pct_peso_interno": 7.11,
+      "nos_de_maior_grau": "caneta emagrecedora | Metrópoles | youtube A0179 | Rádio Itatiaia | NeoFeed"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 3,
-      "nos": 1006,
-      "pct_nos": 12.44,
-      "pct_peso_interno": 8.51,
+      "nos": 1017,
+      "pct_nos": 12.5,
+      "pct_peso_interno": 8.52,
       "nos_de_maior_grau": "tirzepatida | G1 | tirzepatida manipulada | ICTQ – Instituto de Ciência, Tecnologia e Qualidade | Campo Grande News"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 4,
-      "nos": 812,
-      "pct_nos": 10.04,
-      "pct_peso_interno": 4.42,
+      "nos": 814,
+      "pct_nos": 10.0,
+      "pct_peso_interno": 4.38,
       "nos_de_maior_grau": "caneta para emagrecer | youtube A0259 | youtube A0816 | youtube A0602 | Rádio Centro Oeste"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 5,
-      "nos": 788,
-      "pct_nos": 9.75,
+      "nos": 791,
+      "pct_nos": 9.72,
       "pct_peso_interno": 4.28,
       "nos_de_maior_grau": "caneta do Paraguai | Mounjaro sem receita | Ozempic sem receita | youtube A0167 | youtube A0282"
     },
@@ -1121,163 +1121,163 @@
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 6,
-      "nos": 767,
-      "pct_nos": 9.49,
-      "pct_peso_interno": 4.82,
-      "nos_de_maior_grau": "Saxenda | liraglutida | x A5324 | youtube A0056 | youtube A0288"
+      "nos": 769,
+      "pct_nos": 9.45,
+      "pct_peso_interno": 4.73,
+      "nos_de_maior_grau": "Saxenda | liraglutida | x A5391 | youtube A0056 | youtube A0288"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 7,
-      "nos": 653,
-      "pct_nos": 8.08,
-      "pct_peso_interno": 5.37,
-      "nos_de_maior_grau": "semaglutida | Assine Abril | Agência Brasil | Afya | Home | Panorama Farmacêutico"
+      "nos": 656,
+      "pct_nos": 8.06,
+      "pct_peso_interno": 5.47,
+      "nos_de_maior_grau": "semaglutida | Assine Abril | Estadão | Agência Brasil | Poder360"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 8,
-      "nos": 546,
+      "nos": 549,
       "pct_nos": 6.75,
-      "pct_peso_interno": 3.85,
-      "nos_de_maior_grau": "Wegovy | InfoMoney | Valor Econômico | BBC | x A4605"
+      "pct_peso_interno": 3.73,
+      "nos_de_maior_grau": "Wegovy | Valor Econômico | BBC | x A4672 | x A5163"
     },
     {
       "caso": "redes",
       "rede": "fontes_termos",
       "comunidade": 9,
-      "nos": 507,
-      "pct_nos": 6.27,
-      "pct_peso_interno": 3.83,
+      "nos": 509,
+      "pct_nos": 6.26,
+      "pct_peso_interno": 3.89,
       "nos_de_maior_grau": "retatrutida | youtube A0254 | youtube A0874 | youtube A0223 | youtube A0448"
     },
     {
       "caso": "redes",
       "rede": "hashtags",
       "comunidade": 1,
-      "nos": 164,
-      "pct_nos": 29.03,
-      "pct_peso_interno": 10.25,
-      "nos_de_maior_grau": "#shorts | #saude | #canetaemagrecedora | #saúde | #canetasemagrecedoras"
+      "nos": 217,
+      "pct_nos": 38.2,
+      "pct_peso_interno": 28.18,
+      "nos_de_maior_grau": "#emagrecimento | #mounjaro | #tirzepatida | #shorts | #obesidade"
     },
     {
       "caso": "redes",
       "rede": "hashtags",
       "comunidade": 2,
-      "nos": 140,
-      "pct_nos": 24.78,
-      "pct_peso_interno": 7.53,
-      "nos_de_maior_grau": "#dieta | #retatrutida | #emagrecer | #nutrição | #fitness"
+      "nos": 126,
+      "pct_nos": 22.18,
+      "pct_peso_interno": 5.0,
+      "nos_de_maior_grau": "#saúde | #canetasemagrecedoras | #anvisa | #medicamentos | #viral"
     },
     {
       "caso": "redes",
       "rede": "hashtags",
       "comunidade": 3,
-      "nos": 90,
-      "pct_nos": 15.93,
-      "pct_peso_interno": 8.92,
-      "nos_de_maior_grau": "#emagrecimento | #mounjaro | #tirzepatida | #emagrecimentosaudavel | #perderpeso"
+      "nos": 125,
+      "pct_nos": 22.01,
+      "pct_peso_interno": 7.26,
+      "nos_de_maior_grau": "#dieta | #emagrecer | #emagrecimentosaudavel | #bemestar | #nutrição"
     },
     {
       "caso": "redes",
       "rede": "hashtags",
       "comunidade": 4,
-      "nos": 87,
-      "pct_nos": 15.4,
-      "pct_peso_interno": 6.43,
+      "nos": 91,
+      "pct_nos": 16.02,
+      "pct_peso_interno": 6.72,
       "nos_de_maior_grau": "#ozempic | #semaglutida | #glp1 | #wegovy | #saxenda"
     },
     {
       "caso": "redes",
       "rede": "hashtags",
       "comunidade": 5,
-      "nos": 82,
-      "pct_nos": 14.51,
-      "pct_peso_interno": 3.59,
-      "nos_de_maior_grau": "#obesidade | #perdadepeso | #endocrinologia | #diabetes | #metabolismo"
+      "nos": 9,
+      "pct_nos": 1.58,
+      "pct_peso_interno": 0.49,
+      "nos_de_maior_grau": "#antesedepois | #reeducaçãoalimentar | #compulsãoalimentar | #foodnoise | #tirzepatideweightloss"
     },
     {
       "caso": "redes",
       "rede": "palavras",
       "comunidade": 1,
-      "nos": 673,
-      "pct_nos": 33.32,
-      "pct_peso_interno": 15.01,
+      "nos": 644,
+      "pct_nos": 31.91,
+      "pct_peso_interno": 14.28,
       "nos_de_maior_grau": "caneta | mounjaro | medicamento | tirzepatida | ozempic"
     },
     {
       "caso": "redes",
       "rede": "palavras",
       "comunidade": 2,
-      "nos": 615,
-      "pct_nos": 30.45,
-      "pct_peso_interno": 19.57,
-      "nos_de_maior_grau": "peso | estar | perder | emagrecer | efeito"
+      "nos": 549,
+      "pct_nos": 27.21,
+      "pct_peso_interno": 15.99,
+      "nos_de_maior_grau": "peso | estar | perder | emagrecer | tomar"
     },
     {
       "caso": "redes",
       "rede": "palavras",
       "comunidade": 3,
-      "nos": 397,
-      "pct_nos": 19.65,
-      "pct_peso_interno": 8.97,
+      "nos": 372,
+      "pct_nos": 18.43,
+      "pct_peso_interno": 8.68,
       "nos_de_maior_grau": "medico | video | tratamento | saude | emagrecimento"
     },
     {
       "caso": "redes",
       "rede": "palavras",
       "comunidade": 4,
-      "nos": 154,
-      "pct_nos": 7.62,
-      "pct_peso_interno": 6.39,
-      "nos_de_maior_grau": "paciente | vida | instagram | consulta | informacao"
+      "nos": 202,
+      "pct_nos": 10.01,
+      "pct_peso_interno": 4.39,
+      "nos_de_maior_grau": "canal | paciente | vida | instagram | deixar"
     },
     {
       "caso": "redes",
       "rede": "palavras",
       "comunidade": 5,
-      "nos": 77,
-      "pct_nos": 3.81,
-      "pct_peso_interno": 0.66,
-      "nos_de_maior_grau": "glp | controlo | reduzir | saciedade | metabolico"
+      "nos": 96,
+      "pct_nos": 4.76,
+      "pct_peso_interno": 0.96,
+      "nos_de_maior_grau": "glp | controlo | reduzir | metabolico | saciedade"
     },
     {
       "caso": "redes",
       "rede": "palavras",
       "comunidade": 6,
-      "nos": 54,
-      "pct_nos": 2.67,
-      "pct_peso_interno": 0.26,
-      "nos_de_maior_grau": "po | sie | nie | ze | und"
+      "nos": 90,
+      "pct_nos": 4.46,
+      "pct_peso_interno": 3.95,
+      "nos_de_maior_grau": "doenca | consulta | informacao | atuar | crm"
     },
     {
       "caso": "redes",
       "rede": "palavras",
       "comunidade": 7,
-      "nos": 29,
-      "pct_nos": 1.44,
-      "pct_peso_interno": 0.25,
-      "nos_de_maior_grau": "cientifico | fonte | referencia | et | al"
+      "nos": 47,
+      "pct_nos": 2.33,
+      "pct_peso_interno": 0.27,
+      "nos_de_maior_grau": "po | sie | nie | ze | und"
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "comunidade": 1,
-      "nos": 32,
-      "pct_nos": 32.0,
-      "pct_peso_interno": 35.08,
-      "nos_de_maior_grau": "caneta | emagrecedora | emagrecedoras | anvisa | emagrecer"
+      "nos": 35,
+      "pct_nos": 35.0,
+      "pct_peso_interno": 35.37,
+      "nos_de_maior_grau": "caneta | emagrecedora | emagrecedoras | emagrecer | medicamento"
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "comunidade": 2,
-      "nos": 21,
-      "pct_nos": 21.0,
-      "pct_peso_interno": 13.73,
-      "nos_de_maior_grau": "estar | dose | tomar | semana | sentir"
+      "nos": 20,
+      "pct_nos": 20.0,
+      "pct_peso_interno": 13.41,
+      "nos_de_maior_grau": "estar | dose | tomar | sentir | semana"
     },
     {
       "caso": "corpus",
@@ -1285,17 +1285,17 @@
       "comunidade": 3,
       "nos": 15,
       "pct_nos": 15.0,
-      "pct_peso_interno": 9.25,
-      "nos_de_maior_grau": "video | canal | inscrever | explicar | instagram"
+      "pct_peso_interno": 8.94,
+      "nos_de_maior_grau": "video | canal | inscrever | instagram | explicar"
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "comunidade": 4,
-      "nos": 12,
-      "pct_nos": 12.0,
-      "pct_peso_interno": 11.28,
-      "nos_de_maior_grau": "medico | tratamento | obesidade | saude | acompanhamento"
+      "nos": 11,
+      "pct_nos": 11.0,
+      "pct_peso_interno": 9.85,
+      "nos_de_maior_grau": "medico | tratamento | obesidade | acompanhamento | diabetes"
     },
     {
       "caso": "corpus",
@@ -1303,17 +1303,26 @@
       "comunidade": 5,
       "nos": 10,
       "pct_nos": 10.0,
-      "pct_peso_interno": 10.88,
-      "nos_de_maior_grau": "peso | perder | kg | perda | mes"
+      "pct_peso_interno": 10.85,
+      "nos_de_maior_grau": "peso | perder | kg | perda | estudo"
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "comunidade": 6,
-      "nos": 10,
-      "pct_nos": 10.0,
-      "pct_peso_interno": 12.25,
-      "nos_de_maior_grau": "mounjaro | ozempic | efeito | tirzepatida | colateral"
+      "nos": 7,
+      "pct_nos": 7.0,
+      "pct_peso_interno": 10.7,
+      "nos_de_maior_grau": "mounjaro | ozempic | efeito | colateral | wegovy"
+    },
+    {
+      "caso": "corpus",
+      "rede": "similitude",
+      "comunidade": 7,
+      "nos": 2,
+      "pct_nos": 2.0,
+      "pct_peso_interno": 1.57,
+      "nos_de_maior_grau": "anvisa | aprovar"
     }
   ],
   "centralidades": [
@@ -1331,7 +1340,7 @@
       "rede": "comentarios_instagram_mencoes",
       "medida": "grau ponderado",
       "posicao": 2,
-      "no": "A24918",
+      "no": "A24985",
       "valor": 1.0,
       "comunidade": 2
     },
@@ -1376,7 +1385,7 @@
       "rede": "comentarios_instagram_mencoes",
       "medida": "PageRank",
       "posicao": 2,
-      "no": "A24918",
+      "no": "A24985",
       "valor": 0.055556,
       "comunidade": 2
     },
@@ -1394,7 +1403,7 @@
       "rede": "comentarios_instagram_mencoes",
       "medida": "PageRank",
       "posicao": 4,
-      "no": "A24857",
+      "no": "A24924",
       "valor": 0.055556,
       "comunidade": 3
     },
@@ -1403,7 +1412,7 @@
       "rede": "comentarios_instagram_mencoes",
       "medida": "PageRank",
       "posicao": 5,
-      "no": "A5038",
+      "no": "A5105",
       "valor": 0.055556,
       "comunidade": 3
     },
@@ -1421,7 +1430,7 @@
       "rede": "comentarios_instagram_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 2,
-      "no": "A24918",
+      "no": "A24985",
       "valor": 0.0,
       "comunidade": 2
     },
@@ -1520,15 +1529,6 @@
       "rede": "comentarios_instagram_palavras",
       "medida": "grau ponderado",
       "posicao": 3,
-      "no": "caneta",
-      "valor": 6.0,
-      "comunidade": 2
-    },
-    {
-      "caso": "redes",
-      "rede": "comentarios_instagram_palavras",
-      "medida": "grau ponderado",
-      "posicao": 4,
       "no": "risada",
       "valor": 6.0,
       "comunidade": 1
@@ -1537,10 +1537,19 @@
       "caso": "redes",
       "rede": "comentarios_instagram_palavras",
       "medida": "grau ponderado",
-      "posicao": 5,
-      "no": "emagrecer",
-      "valor": 3.0,
+      "posicao": 4,
+      "no": "caneta",
+      "valor": 6.0,
       "comunidade": 2
+    },
+    {
+      "caso": "redes",
+      "rede": "comentarios_instagram_palavras",
+      "medida": "grau ponderado",
+      "posicao": 5,
+      "no": "tomar",
+      "valor": 3.0,
+      "comunidade": 3
     },
     {
       "caso": "redes",
@@ -1574,7 +1583,7 @@
       "rede": "comentarios_instagram_palavras",
       "medida": "PageRank",
       "posicao": 4,
-      "no": "agua",
+      "no": "tomar",
       "valor": 0.106382,
       "comunidade": 3
     },
@@ -1583,7 +1592,7 @@
       "rede": "comentarios_instagram_palavras",
       "medida": "PageRank",
       "posicao": 5,
-      "no": "tomar",
+      "no": "agua",
       "valor": 0.106382,
       "comunidade": 3
     },
@@ -1610,7 +1619,7 @@
       "rede": "comentarios_instagram_palavras",
       "medida": "intermediação (betweenness)",
       "posicao": 3,
-      "no": "querer",
+      "no": "listar",
       "valor": 0.0,
       "comunidade": 4
     },
@@ -1619,16 +1628,16 @@
       "rede": "comentarios_instagram_palavras",
       "medida": "intermediação (betweenness)",
       "posicao": 4,
-      "no": "emagrecer",
+      "no": "risada",
       "valor": 0.0,
-      "comunidade": 2
+      "comunidade": 1
     },
     {
       "caso": "redes",
       "rede": "comentarios_instagram_palavras",
       "medida": "intermediação (betweenness)",
       "posicao": 5,
-      "no": "protocolo",
+      "no": "semana",
       "valor": 0.0,
       "comunidade": 5
     },
@@ -1862,7 +1871,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "grau ponderado",
       "posicao": 1,
-      "no": "A5898",
+      "no": "A5965",
       "valor": 316.0,
       "comunidade": 1
     },
@@ -1871,7 +1880,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "grau ponderado",
       "posicao": 2,
-      "no": "A5916",
+      "no": "A5983",
       "valor": 192.0,
       "comunidade": 2
     },
@@ -1880,7 +1889,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "grau ponderado",
       "posicao": 3,
-      "no": "A5779",
+      "no": "A5846",
       "valor": 184.0,
       "comunidade": 3
     },
@@ -1889,7 +1898,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "grau ponderado",
       "posicao": 4,
-      "no": "A7032",
+      "no": "A7099",
       "valor": 109.0,
       "comunidade": 4
     },
@@ -1898,7 +1907,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "grau ponderado",
       "posicao": 5,
-      "no": "A5699",
+      "no": "A5766",
       "valor": 99.0,
       "comunidade": 5
     },
@@ -1907,7 +1916,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "PageRank",
       "posicao": 1,
-      "no": "A5898",
+      "no": "A5965",
       "valor": 0.083375,
       "comunidade": 1
     },
@@ -1916,7 +1925,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "PageRank",
       "posicao": 2,
-      "no": "A5916",
+      "no": "A5983",
       "valor": 0.045724,
       "comunidade": 2
     },
@@ -1925,7 +1934,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "PageRank",
       "posicao": 3,
-      "no": "A7032",
+      "no": "A7099",
       "valor": 0.039594,
       "comunidade": 4
     },
@@ -1934,7 +1943,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "PageRank",
       "posicao": 4,
-      "no": "A5779",
+      "no": "A5846",
       "valor": 0.037263,
       "comunidade": 3
     },
@@ -1943,7 +1952,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "PageRank",
       "posicao": 5,
-      "no": "A5699",
+      "no": "A5766",
       "valor": 0.036557,
       "comunidade": 5
     },
@@ -1952,7 +1961,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 1,
-      "no": "A5898",
+      "no": "A5965",
       "valor": 0.090967,
       "comunidade": 1
     },
@@ -1961,7 +1970,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 2,
-      "no": "A5324",
+      "no": "A5391",
       "valor": 0.063055,
       "comunidade": 4
     },
@@ -1970,7 +1979,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 3,
-      "no": "A7032",
+      "no": "A7099",
       "valor": 0.053748,
       "comunidade": 4
     },
@@ -1979,7 +1988,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 4,
-      "no": "A5699",
+      "no": "A5766",
       "valor": 0.051054,
       "comunidade": 5
     },
@@ -1988,7 +1997,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 5,
-      "no": "A5916",
+      "no": "A5983",
       "valor": 0.046775,
       "comunidade": 2
     },
@@ -1997,7 +2006,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "autovetor (eigenvector)",
       "posicao": 1,
-      "no": "A6281",
+      "no": "A6348",
       "valor": 0.46856,
       "comunidade": 6
     },
@@ -2006,7 +2015,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "autovetor (eigenvector)",
       "posicao": 2,
-      "no": "A25584",
+      "no": "A25651",
       "valor": 0.428051,
       "comunidade": 6
     },
@@ -2015,7 +2024,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "autovetor (eigenvector)",
       "posicao": 3,
-      "no": "A25586",
+      "no": "A25653",
       "valor": 0.399143,
       "comunidade": 6
     },
@@ -2024,7 +2033,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "autovetor (eigenvector)",
       "posicao": 4,
-      "no": "A25623",
+      "no": "A25690",
       "valor": 0.285975,
       "comunidade": 6
     },
@@ -2033,7 +2042,7 @@
       "rede": "comentarios_x_mencoes",
       "medida": "autovetor (eigenvector)",
       "posicao": 5,
-      "no": "A25616",
+      "no": "A25683",
       "valor": 0.275376,
       "comunidade": 6
     },
@@ -2062,7 +2071,7 @@
       "posicao": 3,
       "no": "vc",
       "valor": 229.0,
-      "comunidade": 1
+      "comunidade": 2
     },
     {
       "caso": "redes",
@@ -2080,7 +2089,7 @@
       "posicao": 5,
       "no": "brasil",
       "valor": 153.0,
-      "comunidade": 2
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2107,7 +2116,7 @@
       "posicao": 3,
       "no": "vc",
       "valor": 0.02909,
-      "comunidade": 1
+      "comunidade": 2
     },
     {
       "caso": "redes",
@@ -2125,7 +2134,7 @@
       "posicao": 5,
       "no": "brasil",
       "valor": 0.021669,
-      "comunidade": 2
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2152,7 +2161,7 @@
       "posicao": 3,
       "no": "vc",
       "valor": 0.046351,
-      "comunidade": 1
+      "comunidade": 2
     },
     {
       "caso": "redes",
@@ -2161,7 +2170,7 @@
       "posicao": 4,
       "no": "brasil",
       "valor": 0.045338,
-      "comunidade": 2
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2197,7 +2206,7 @@
       "posicao": 3,
       "no": "vc",
       "valor": 0.297965,
-      "comunidade": 1
+      "comunidade": 2
     },
     {
       "caso": "redes",
@@ -2222,7 +2231,7 @@
       "rede": "comentarios_youtube_mencoes",
       "medida": "grau ponderado",
       "posicao": 1,
-      "no": "A11868",
+      "no": "A11935",
       "valor": 2.0,
       "comunidade": 12
     },
@@ -2258,7 +2267,7 @@
       "rede": "comentarios_youtube_mencoes",
       "medida": "grau ponderado",
       "posicao": 5,
-      "no": "A7407",
+      "no": "A7474",
       "valor": 1.0,
       "comunidade": 2
     },
@@ -2285,7 +2294,7 @@
       "rede": "comentarios_youtube_mencoes",
       "medida": "PageRank",
       "posicao": 3,
-      "no": "A7407",
+      "no": "A7474",
       "valor": 0.02381,
       "comunidade": 2
     },
@@ -2303,7 +2312,7 @@
       "rede": "comentarios_youtube_mencoes",
       "medida": "PageRank",
       "posicao": 5,
-      "no": "A10557",
+      "no": "A10624",
       "valor": 0.02381,
       "comunidade": 3
     },
@@ -2330,7 +2339,7 @@
       "rede": "comentarios_youtube_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 3,
-      "no": "A7407",
+      "no": "A7474",
       "valor": 0.0,
       "comunidade": 2
     },
@@ -2348,7 +2357,7 @@
       "rede": "comentarios_youtube_mencoes",
       "medida": "intermediação (betweenness)",
       "posicao": 5,
-      "no": "A10557",
+      "no": "A10624",
       "valor": 0.0,
       "comunidade": 3
     },
@@ -2538,7 +2547,7 @@
       "medida": "grau ponderado",
       "posicao": 1,
       "no": "Mounjaro",
-      "valor": 3717.0,
+      "valor": 3745.0,
       "comunidade": 1
     },
     {
@@ -2547,7 +2556,7 @@
       "medida": "grau ponderado",
       "posicao": 2,
       "no": "Ozempic",
-      "valor": 3403.0,
+      "valor": 3413.0,
       "comunidade": 1
     },
     {
@@ -2556,7 +2565,7 @@
       "medida": "grau ponderado",
       "posicao": 3,
       "no": "caneta emagrecedora",
-      "valor": 3242.0,
+      "valor": 3276.0,
       "comunidade": 2
     },
     {
@@ -2565,7 +2574,7 @@
       "medida": "grau ponderado",
       "posicao": 4,
       "no": "tirzepatida",
-      "valor": 3214.0,
+      "valor": 3236.0,
       "comunidade": 3
     },
     {
@@ -2574,7 +2583,7 @@
       "medida": "grau ponderado",
       "posicao": 5,
       "no": "semaglutida",
-      "valor": 2822.0,
+      "valor": 2843.0,
       "comunidade": 7
     },
     {
@@ -2583,7 +2592,7 @@
       "medida": "PageRank",
       "posicao": 1,
       "no": "Mounjaro",
-      "valor": 0.063439,
+      "valor": 0.063642,
       "comunidade": 1
     },
     {
@@ -2592,7 +2601,7 @@
       "medida": "PageRank",
       "posicao": 2,
       "no": "caneta emagrecedora",
-      "valor": 0.061279,
+      "valor": 0.061613,
       "comunidade": 2
     },
     {
@@ -2601,7 +2610,7 @@
       "medida": "PageRank",
       "posicao": 3,
       "no": "Ozempic",
-      "valor": 0.058909,
+      "valor": 0.058777,
       "comunidade": 1
     },
     {
@@ -2610,7 +2619,7 @@
       "medida": "PageRank",
       "posicao": 4,
       "no": "tirzepatida",
-      "valor": 0.05344,
+      "valor": 0.053486,
       "comunidade": 3
     },
     {
@@ -2619,7 +2628,7 @@
       "medida": "PageRank",
       "posicao": 5,
       "no": "semaglutida",
-      "valor": 0.044979,
+      "valor": 0.045078,
       "comunidade": 7
     },
     {
@@ -2628,7 +2637,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 1,
       "no": "caneta emagrecedora",
-      "valor": 0.250427,
+      "valor": 0.27162,
       "comunidade": 2
     },
     {
@@ -2637,7 +2646,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 2,
       "no": "Ozempic",
-      "valor": 0.232642,
+      "valor": 0.232921,
       "comunidade": 1
     },
     {
@@ -2646,7 +2655,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 3,
       "no": "Mounjaro",
-      "valor": 0.212752,
+      "valor": 0.219134,
       "comunidade": 1
     },
     {
@@ -2655,7 +2664,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 4,
       "no": "tirzepatida",
-      "valor": 0.204203,
+      "valor": 0.201604,
       "comunidade": 3
     },
     {
@@ -2664,7 +2673,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 5,
       "no": "caneta para emagrecer",
-      "valor": 0.185681,
+      "valor": 0.174007,
       "comunidade": 4
     },
     {
@@ -2673,7 +2682,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 1,
       "no": "Mounjaro",
-      "valor": 0.397832,
+      "valor": 0.397895,
       "comunidade": 1
     },
     {
@@ -2682,7 +2691,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 2,
       "no": "Ozempic",
-      "valor": 0.342083,
+      "valor": 0.343503,
       "comunidade": 1
     },
     {
@@ -2691,7 +2700,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 3,
       "no": "G1",
-      "valor": 0.337572,
+      "valor": 0.33155,
       "comunidade": 3
     },
     {
@@ -2700,7 +2709,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 4,
       "no": "tirzepatida",
-      "valor": 0.279812,
+      "valor": 0.275072,
       "comunidade": 3
     },
     {
@@ -2709,7 +2718,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 5,
       "no": "CNN Brasil",
-      "valor": 0.275317,
+      "valor": 0.274642,
       "comunidade": 1
     },
     {
@@ -2718,8 +2727,8 @@
       "medida": "grau ponderado",
       "posicao": 1,
       "no": "#emagrecimento",
-      "valor": 9247.0,
-      "comunidade": 3
+      "valor": 9290.0,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2727,8 +2736,8 @@
       "medida": "grau ponderado",
       "posicao": 2,
       "no": "#mounjaro",
-      "valor": 8421.0,
-      "comunidade": 3
+      "valor": 8455.0,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2736,7 +2745,7 @@
       "medida": "grau ponderado",
       "posicao": 3,
       "no": "#ozempic",
-      "valor": 6661.0,
+      "valor": 6676.0,
       "comunidade": 4
     },
     {
@@ -2745,8 +2754,8 @@
       "medida": "grau ponderado",
       "posicao": 4,
       "no": "#tirzepatida",
-      "valor": 5523.0,
-      "comunidade": 3
+      "valor": 5543.0,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2754,7 +2763,7 @@
       "medida": "grau ponderado",
       "posicao": 5,
       "no": "#shorts",
-      "valor": 4262.0,
+      "valor": 4308.0,
       "comunidade": 1
     },
     {
@@ -2763,8 +2772,8 @@
       "medida": "PageRank",
       "posicao": 1,
       "no": "#emagrecimento",
-      "valor": 0.059594,
-      "comunidade": 3
+      "valor": 0.059589,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2772,8 +2781,8 @@
       "medida": "PageRank",
       "posicao": 2,
       "no": "#mounjaro",
-      "valor": 0.054786,
-      "comunidade": 3
+      "valor": 0.054798,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2781,7 +2790,7 @@
       "medida": "PageRank",
       "posicao": 3,
       "no": "#ozempic",
-      "valor": 0.043596,
+      "valor": 0.043486,
       "comunidade": 4
     },
     {
@@ -2790,8 +2799,8 @@
       "medida": "PageRank",
       "posicao": 4,
       "no": "#tirzepatida",
-      "valor": 0.03575,
-      "comunidade": 3
+      "valor": 0.03571,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2799,7 +2808,7 @@
       "medida": "PageRank",
       "posicao": 5,
       "no": "#shorts",
-      "valor": 0.029163,
+      "valor": 0.029333,
       "comunidade": 1
     },
     {
@@ -2807,18 +2816,18 @@
       "rede": "hashtags",
       "medida": "intermediação (betweenness)",
       "posicao": 1,
-      "no": "#ozempic",
-      "valor": 0.098993,
-      "comunidade": 4
+      "no": "#mounjaro",
+      "valor": 0.100078,
+      "comunidade": 1
     },
     {
       "caso": "redes",
       "rede": "hashtags",
       "medida": "intermediação (betweenness)",
       "posicao": 2,
-      "no": "#mounjaro",
-      "valor": 0.098583,
-      "comunidade": 3
+      "no": "#ozempic",
+      "valor": 0.098329,
+      "comunidade": 4
     },
     {
       "caso": "redes",
@@ -2826,8 +2835,8 @@
       "medida": "intermediação (betweenness)",
       "posicao": 3,
       "no": "#emagrecimento",
-      "valor": 0.084661,
-      "comunidade": 3
+      "valor": 0.084768,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2835,7 +2844,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 4,
       "no": "#shorts",
-      "valor": 0.084023,
+      "valor": 0.08409,
       "comunidade": 1
     },
     {
@@ -2844,8 +2853,8 @@
       "medida": "intermediação (betweenness)",
       "posicao": 5,
       "no": "#tirzepatida",
-      "valor": 0.056909,
-      "comunidade": 3
+      "valor": 0.056586,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2853,8 +2862,8 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 1,
       "no": "#emagrecimento",
-      "valor": 0.449755,
-      "comunidade": 3
+      "valor": 0.450023,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2862,8 +2871,8 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 2,
       "no": "#mounjaro",
-      "valor": 0.445259,
-      "comunidade": 3
+      "valor": 0.445161,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2871,7 +2880,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 3,
       "no": "#ozempic",
-      "valor": 0.349609,
+      "valor": 0.349041,
       "comunidade": 4
     },
     {
@@ -2880,8 +2889,8 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 4,
       "no": "#tirzepatida",
-      "valor": 0.327815,
-      "comunidade": 3
+      "valor": 0.327784,
+      "comunidade": 1
     },
     {
       "caso": "redes",
@@ -2889,7 +2898,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 5,
       "no": "#shorts",
-      "valor": 0.230243,
+      "valor": 0.23139,
       "comunidade": 1
     },
     {
@@ -2898,7 +2907,7 @@
       "medida": "grau ponderado",
       "posicao": 1,
       "no": "caneta",
-      "valor": 20729.0,
+      "valor": 20489.0,
       "comunidade": 1
     },
     {
@@ -2907,7 +2916,7 @@
       "medida": "grau ponderado",
       "posicao": 2,
       "no": "mounjaro",
-      "valor": 14419.0,
+      "valor": 14463.0,
       "comunidade": 1
     },
     {
@@ -2916,7 +2925,7 @@
       "medida": "grau ponderado",
       "posicao": 3,
       "no": "medico",
-      "valor": 14089.0,
+      "valor": 14358.0,
       "comunidade": 3
     },
     {
@@ -2925,7 +2934,7 @@
       "medida": "grau ponderado",
       "posicao": 4,
       "no": "medicamento",
-      "valor": 13331.0,
+      "valor": 13423.0,
       "comunidade": 1
     },
     {
@@ -2934,7 +2943,7 @@
       "medida": "grau ponderado",
       "posicao": 5,
       "no": "video",
-      "valor": 12326.0,
+      "valor": 12328.0,
       "comunidade": 3
     },
     {
@@ -2943,7 +2952,7 @@
       "medida": "PageRank",
       "posicao": 1,
       "no": "caneta",
-      "valor": 0.019913,
+      "valor": 0.019696,
       "comunidade": 1
     },
     {
@@ -2952,7 +2961,7 @@
       "medida": "PageRank",
       "posicao": 2,
       "no": "mounjaro",
-      "valor": 0.013459,
+      "valor": 0.013719,
       "comunidade": 1
     },
     {
@@ -2961,7 +2970,7 @@
       "medida": "PageRank",
       "posicao": 3,
       "no": "medico",
-      "valor": 0.012235,
+      "valor": 0.012354,
       "comunidade": 3
     },
     {
@@ -2970,7 +2979,7 @@
       "medida": "PageRank",
       "posicao": 4,
       "no": "medicamento",
-      "valor": 0.012212,
+      "valor": 0.012209,
       "comunidade": 1
     },
     {
@@ -2979,7 +2988,7 @@
       "medida": "PageRank",
       "posicao": 5,
       "no": "video",
-      "valor": 0.010854,
+      "valor": 0.010923,
       "comunidade": 3
     },
     {
@@ -2988,7 +2997,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 1,
       "no": "caneta",
-      "valor": 0.10589,
+      "valor": 0.102337,
       "comunidade": 1
     },
     {
@@ -2997,7 +3006,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 2,
       "no": "mounjaro",
-      "valor": 0.062697,
+      "valor": 0.070795,
       "comunidade": 1
     },
     {
@@ -3006,7 +3015,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 3,
       "no": "medico",
-      "valor": 0.046744,
+      "valor": 0.048044,
       "comunidade": 3
     },
     {
@@ -3015,7 +3024,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 4,
       "no": "medicamento",
-      "valor": 0.041482,
+      "valor": 0.042729,
       "comunidade": 1
     },
     {
@@ -3024,7 +3033,7 @@
       "medida": "intermediação (betweenness)",
       "posicao": 5,
       "no": "ozempic",
-      "valor": 0.038743,
+      "valor": 0.039093,
       "comunidade": 1
     },
     {
@@ -3033,7 +3042,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 1,
       "no": "caneta",
-      "valor": 0.292839,
+      "valor": 0.291147,
       "comunidade": 1
     },
     {
@@ -3042,7 +3051,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 2,
       "no": "mounjaro",
-      "valor": 0.222263,
+      "valor": 0.221365,
       "comunidade": 1
     },
     {
@@ -3051,7 +3060,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 3,
       "no": "medicamento",
-      "valor": 0.191184,
+      "valor": 0.193553,
       "comunidade": 1
     },
     {
@@ -3060,7 +3069,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 4,
       "no": "medico",
-      "valor": 0.184624,
+      "valor": 0.184987,
       "comunidade": 3
     },
     {
@@ -3069,7 +3078,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 5,
       "no": "peso",
-      "valor": 0.184506,
+      "valor": 0.18397,
       "comunidade": 2
     },
     {
@@ -3078,7 +3087,7 @@
       "medida": "grau ponderado",
       "posicao": 1,
       "no": "caneta",
-      "valor": 4348.0,
+      "valor": 4751.0,
       "comunidade": 1
     },
     {
@@ -3087,7 +3096,7 @@
       "medida": "grau ponderado",
       "posicao": 2,
       "no": "estar",
-      "valor": 1653.0,
+      "valor": 1582.0,
       "comunidade": 2
     },
     {
@@ -3095,27 +3104,27 @@
       "rede": "similitude",
       "medida": "grau ponderado",
       "posicao": 3,
-      "no": "mounjaro",
-      "valor": 1391.0,
-      "comunidade": 6
-    },
-    {
-      "caso": "corpus",
-      "rede": "similitude",
-      "medida": "grau ponderado",
-      "posicao": 4,
       "no": "medico",
-      "valor": 1154.0,
+      "valor": 1067.0,
       "comunidade": 4
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "medida": "grau ponderado",
+      "posicao": 4,
+      "no": "mounjaro",
+      "valor": 956.0,
+      "comunidade": 6
+    },
+    {
+      "caso": "corpus",
+      "rede": "similitude",
+      "medida": "grau ponderado",
       "posicao": 5,
-      "no": "peso",
-      "valor": 984.0,
-      "comunidade": 5
+      "no": "video",
+      "valor": 955.0,
+      "comunidade": 3
     },
     {
       "caso": "corpus",
@@ -3123,7 +3132,7 @@
       "medida": "PageRank",
       "posicao": 1,
       "no": "caneta",
-      "valor": 0.143252,
+      "valor": 0.157664,
       "comunidade": 1
     },
     {
@@ -3132,7 +3141,7 @@
       "medida": "PageRank",
       "posicao": 2,
       "no": "estar",
-      "valor": 0.082535,
+      "valor": 0.076451,
       "comunidade": 2
     },
     {
@@ -3141,7 +3150,7 @@
       "medida": "PageRank",
       "posicao": 3,
       "no": "video",
-      "valor": 0.045551,
+      "valor": 0.048212,
       "comunidade": 3
     },
     {
@@ -3149,44 +3158,44 @@
       "rede": "similitude",
       "medida": "PageRank",
       "posicao": 4,
-      "no": "mounjaro",
-      "valor": 0.044456,
-      "comunidade": 6
+      "no": "medico",
+      "valor": 0.040359,
+      "comunidade": 4
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "medida": "PageRank",
       "posicao": 5,
-      "no": "medico",
-      "valor": 0.042131,
-      "comunidade": 4
-    },
-    {
-      "caso": "corpus",
-      "rede": "similitude",
-      "medida": "intermediação (betweenness)",
-      "posicao": 1,
       "no": "mounjaro",
-      "valor": 0.686456,
+      "valor": 0.03022,
       "comunidade": 6
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "medida": "intermediação (betweenness)",
-      "posicao": 2,
+      "posicao": 1,
       "no": "caneta",
-      "valor": 0.668316,
+      "valor": 0.849928,
       "comunidade": 1
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "medida": "intermediação (betweenness)",
-      "posicao": 3,
+      "posicao": 2,
       "no": "peso",
-      "valor": 0.449392,
+      "valor": 0.440115,
+      "comunidade": 5
+    },
+    {
+      "caso": "corpus",
+      "rede": "similitude",
+      "medida": "intermediação (betweenness)",
+      "posicao": 3,
+      "no": "perder",
+      "valor": 0.38858,
       "comunidade": 5
     },
     {
@@ -3194,18 +3203,18 @@
       "rede": "similitude",
       "medida": "intermediação (betweenness)",
       "posicao": 4,
-      "no": "perder",
-      "valor": 0.399711,
-      "comunidade": 5
+      "no": "estar",
+      "valor": 0.347763,
+      "comunidade": 2
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "medida": "intermediação (betweenness)",
       "posicao": 5,
-      "no": "estar",
-      "valor": 0.364255,
-      "comunidade": 2
+      "no": "ozempic",
+      "valor": 0.341785,
+      "comunidade": 6
     },
     {
       "caso": "corpus",
@@ -3213,7 +3222,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 1,
       "no": "caneta",
-      "valor": 0.696629,
+      "valor": 0.698071,
       "comunidade": 1
     },
     {
@@ -3222,7 +3231,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 2,
       "no": "emagrecedora",
-      "valor": 0.352809,
+      "valor": 0.342219,
       "comunidade": 1
     },
     {
@@ -3231,7 +3240,7 @@
       "medida": "autovetor (eigenvector)",
       "posicao": 3,
       "no": "emagrecedoras",
-      "valor": 0.333738,
+      "valor": 0.313926,
       "comunidade": 1
     },
     {
@@ -3239,18 +3248,18 @@
       "rede": "similitude",
       "medida": "autovetor (eigenvector)",
       "posicao": 4,
-      "no": "mounjaro",
-      "valor": 0.194983,
-      "comunidade": 6
+      "no": "emagrecer",
+      "valor": 0.181854,
+      "comunidade": 1
     },
     {
       "caso": "corpus",
       "rede": "similitude",
       "medida": "autovetor (eigenvector)",
       "posicao": 5,
-      "no": "emagrecer",
-      "valor": 0.175723,
-      "comunidade": 1
+      "no": "ozempic",
+      "valor": 0.171195,
+      "comunidade": 6
     }
   ]
 }

@@ -1,115 +1,116 @@
 caso,rede,comunidade,nos,pct_nos,pct_peso_interno,nos_de_maior_grau
-redes,comentarios_instagram_mencoes,1,14,77.78,86.67,M0002 | C01537 | C01482 | C01484 | C01483
-redes,comentarios_instagram_mencoes,2,2,11.11,6.67,M0001 | A24918
-redes,comentarios_instagram_mencoes,3,2,11.11,6.67,A5038 | A24857
+redes,comentarios_instagram_mencoes,1,14,77.78,86.67,M0002 | C01482 | C01510 | C01491 | C01553
+redes,comentarios_instagram_mencoes,2,2,11.11,6.67,A24985 | M0001
+redes,comentarios_instagram_mencoes,3,2,11.11,6.67,A5105 | A24924
 redes,comentarios_instagram_palavras,1,3,13.04,52.63,prometer | picanha | risada
 redes,comentarios_instagram_palavras,2,2,8.7,15.79,caneta | emagrecer
 redes,comentarios_instagram_palavras,3,2,8.7,15.79,agua | tomar
-redes,comentarios_instagram_palavras,4,1,4.35,0.0,querer
-redes,comentarios_instagram_palavras,5,1,4.35,0.0,protocolo
-redes,comentarios_instagram_palavras,6,1,4.35,0.0,estar
-redes,comentarios_instagram_palavras,7,1,4.35,0.0,passar
-redes,comentarios_instagram_palavras,8,1,4.35,0.0,listar
-redes,comentarios_instagram_palavras,9,1,4.35,0.0,ficar
-redes,comentarios_instagram_palavras,10,1,4.35,0.0,semana
-redes,comentarios_instagram_palavras,11,1,4.35,0.0,precisar
+redes,comentarios_instagram_palavras,4,1,4.35,0.0,listar
+redes,comentarios_instagram_palavras,5,1,4.35,0.0,semana
+redes,comentarios_instagram_palavras,6,1,4.35,0.0,suplemento
+redes,comentarios_instagram_palavras,7,1,4.35,0.0,ficar
+redes,comentarios_instagram_palavras,8,1,4.35,0.0,receita
+redes,comentarios_instagram_palavras,9,1,4.35,0.0,protocolo
+redes,comentarios_instagram_palavras,10,1,4.35,0.0,so
+redes,comentarios_instagram_palavras,11,1,4.35,0.0,querer
 redes,comentarios_instagram_palavras,12,1,4.35,0.0,fibra
-redes,comentarios_instagram_palavras,13,1,4.35,0.0,lula
-redes,comentarios_instagram_palavras,14,1,4.35,0.0,so
-redes,comentarios_instagram_palavras,15,1,4.35,0.0,suplemento
-redes,comentarios_instagram_palavras,16,1,4.35,0.0,receita
-redes,comentarios_instagram_palavras,17,1,4.35,0.0,bom
+redes,comentarios_instagram_palavras,13,1,4.35,0.0,comer
+redes,comentarios_instagram_palavras,14,1,4.35,0.0,estar
+redes,comentarios_instagram_palavras,15,1,4.35,0.0,bom
+redes,comentarios_instagram_palavras,16,1,4.35,0.0,precisar
+redes,comentarios_instagram_palavras,17,1,4.35,0.0,lula
 redes,comentarios_instagram_palavras,18,1,4.35,0.0,dormir
-redes,comentarios_instagram_palavras,19,1,4.35,0.0,comer
+redes,comentarios_instagram_palavras,19,1,4.35,0.0,passar
 redes,comentarios_tiktok_palavras,1,14,24.14,32.57,so | gente | comprar | saber | medico
 redes,comentarios_tiktok_palavras,2,11,18.97,36.0,tomar | estar | dose | dor | chifre
 redes,comentarios_tiktok_palavras,3,4,6.9,5.14,paraguai | querer | brasil | anvisa
-redes,comentarios_tiktok_palavras,4,3,5.17,3.43,mes | usar | caneta
+redes,comentarios_tiktok_palavras,4,3,5.17,3.43,mes | caneta | usar
 redes,comentarios_tiktok_palavras,5,2,3.45,1.71,to | nie
-redes,comentarios_tiktok_palavras,6,2,3.45,1.71,falar | dar
-redes,comentarios_tiktok_palavras,7,2,3.45,1.71,imposto | governo
-redes,comentarios_tiktok_palavras,8,1,1.72,0.0,deixar
-redes,comentarios_tiktok_palavras,9,1,1.72,0.0,morar
-redes,comentarios_tiktok_palavras,10,1,1.72,0.0,emagrecer
-redes,comentarios_tiktok_palavras,11,1,1.72,0.0,causar
-redes,comentarios_tiktok_palavras,12,1,1.72,0.0,caro
-redes,comentarios_tiktok_palavras,13,1,1.72,0.0,ozempic
-redes,comentarios_tiktok_palavras,14,1,1.72,0.0,forma
-redes,comentarios_tiktok_palavras,15,1,1.72,0.0,melhor
-redes,comentarios_tiktok_palavras,16,1,1.72,0.0,proibir
-redes,comentarios_tiktok_palavras,17,1,1.72,0.0,visao
-redes,comentarios_tiktok_palavras,18,1,1.72,0.0,saude
-redes,comentarios_tiktok_palavras,19,1,1.72,0.0,levar
-redes,comentarios_tiktok_palavras,20,1,1.72,0.0,perder
-redes,comentarios_tiktok_palavras,21,1,1.72,0.0,vir
-redes,comentarios_tiktok_palavras,22,1,1.72,0.0,dinheiro
-redes,comentarios_tiktok_palavras,23,1,1.72,0.0,uso
-redes,comentarios_tiktok_palavras,24,1,1.72,0.0,tg
-redes,comentarios_tiktok_palavras,25,1,1.72,0.0,ne
-redes,comentarios_tiktok_palavras,26,1,1.72,0.0,ver
+redes,comentarios_tiktok_palavras,6,2,3.45,1.71,governo | imposto
+redes,comentarios_tiktok_palavras,7,2,3.45,1.71,falar | dar
+redes,comentarios_tiktok_palavras,8,1,1.72,0.0,vir
+redes,comentarios_tiktok_palavras,9,1,1.72,0.0,uso
+redes,comentarios_tiktok_palavras,10,1,1.72,0.0,dinheiro
+redes,comentarios_tiktok_palavras,11,1,1.72,0.0,visao
+redes,comentarios_tiktok_palavras,12,1,1.72,0.0,ver
+redes,comentarios_tiktok_palavras,13,1,1.72,0.0,levar
+redes,comentarios_tiktok_palavras,14,1,1.72,0.0,perder
+redes,comentarios_tiktok_palavras,15,1,1.72,0.0,emagrecer
+redes,comentarios_tiktok_palavras,16,1,1.72,0.0,ne
+redes,comentarios_tiktok_palavras,17,1,1.72,0.0,ozempic
+redes,comentarios_tiktok_palavras,18,1,1.72,0.0,morar
+redes,comentarios_tiktok_palavras,19,1,1.72,0.0,tg
+redes,comentarios_tiktok_palavras,20,1,1.72,0.0,forma
+redes,comentarios_tiktok_palavras,21,1,1.72,0.0,deixar
+redes,comentarios_tiktok_palavras,22,1,1.72,0.0,causar
+redes,comentarios_tiktok_palavras,23,1,1.72,0.0,proibir
+redes,comentarios_tiktok_palavras,24,1,1.72,0.0,saude
+redes,comentarios_tiktok_palavras,25,1,1.72,0.0,melhor
+redes,comentarios_tiktok_palavras,26,1,1.72,0.0,caro
 redes,comentarios_tiktok_palavras,27,1,1.72,0.0,voltar
-redes,comentarios_x_mencoes,1,274,29.53,27.3,A5898 | A25215 | A25251 | A25168 | A25222
-redes,comentarios_x_mencoes,2,193,20.8,22.49,A5916 | A24972 | A24943 | A24967 | A25011
-redes,comentarios_x_mencoes,3,151,16.27,20.42,A5779 | A25512 | A25514 | A25511 | A25476
-redes,comentarios_x_mencoes,4,115,12.39,8.2,A7032 | A5324 | A25105 | A25062 | A25590
-redes,comentarios_x_mencoes,5,93,10.02,6.56,A5699 | A25390 | A25416 | A25426 | A25468
-redes,comentarios_x_mencoes,6,78,8.41,12.22,A6281 | A25584 | A25586 | A25623 | M0121
-redes,comentarios_x_palavras,1,67,21.68,15.0,estar | vc | risada | pq | ficar
-redes,comentarios_x_palavras,2,40,12.94,10.38,brasil | querer | sus | bolsonaro | familia
-redes,comentarios_x_palavras,3,32,10.36,12.32,so | cocaina | falar | usar | rico
-redes,comentarios_x_palavras,4,27,8.74,5.14,saber | ano | emagrecer | ozempic | dia
-redes,comentarios_x_palavras,5,17,5.5,13.61,lula | campanha | direito | bastidor | confiavel
-redes,comentarios_x_palavras,6,14,4.53,1.91,dinheiro | deixar | caso | pais | ovo
-redes,comentarios_x_palavras,7,13,4.21,2.19,danilo | politico | cobrar | concordar | gentili
+redes,comentarios_x_mencoes,1,274,29.53,27.3,A5965 | A25282 | A25318 | A25235 | A25289
+redes,comentarios_x_mencoes,2,193,20.8,22.49,A5983 | A25039 | A25010 | A25034 | A25078
+redes,comentarios_x_mencoes,3,151,16.27,20.42,A5846 | A25579 | A25581 | A25578 | A25543
+redes,comentarios_x_mencoes,4,115,12.39,8.2,A7099 | A5391 | A25172 | A25149 | A25657
+redes,comentarios_x_mencoes,5,93,10.02,6.56,A5766 | A25457 | A25483 | A25535 | A25493
+redes,comentarios_x_mencoes,6,78,8.41,12.22,A6348 | A25651 | A25653 | A25690 | M0121
+redes,comentarios_x_palavras,1,61,19.74,11.3,estar | risada | brasil | ficar | achar
+redes,comentarios_x_palavras,2,48,15.53,11.03,vc | pq | saber | ano | emagrecer
+redes,comentarios_x_palavras,3,32,10.36,12.32,so | cocaina | falar | usar | dar
+redes,comentarios_x_palavras,4,28,9.06,7.33,querer | sus | bolsonaro | familia | flavio
+redes,comentarios_x_palavras,5,22,7.12,3.45,danilo | dinheiro | politico | caso | cobrar
+redes,comentarios_x_palavras,6,17,5.5,13.61,lula | campanha | direito | fonte | confiavel
+redes,comentarios_x_palavras,7,4,1.29,0.65,sentir | agulha | doer | pequeno
 redes,comentarios_youtube_mencoes,1,2,4.76,4.55,M0001 | C00045
-redes,comentarios_youtube_mencoes,2,2,4.76,4.55,A7407 | M0002
-redes,comentarios_youtube_mencoes,3,2,4.76,4.55,M0003 | A10557
-redes,comentarios_youtube_mencoes,4,2,4.76,4.55,M0004 | A1726
+redes,comentarios_youtube_mencoes,2,2,4.76,4.55,A7474 | M0002
+redes,comentarios_youtube_mencoes,3,2,4.76,4.55,M0003 | A10624
+redes,comentarios_youtube_mencoes,4,2,4.76,4.55,A1726 | M0004
 redes,comentarios_youtube_mencoes,5,2,4.76,4.55,A2092 | M0005
-redes,comentarios_youtube_mencoes,6,2,4.76,4.55,A18962 | M0006
-redes,comentarios_youtube_mencoes,7,2,4.76,4.55,A7932 | M0007
+redes,comentarios_youtube_mencoes,6,2,4.76,4.55,A19029 | M0006
+redes,comentarios_youtube_mencoes,7,2,4.76,4.55,A7999 | M0007
 redes,comentarios_youtube_mencoes,8,2,4.76,4.55,C00311 | M0008
-redes,comentarios_youtube_mencoes,9,2,4.76,4.55,M0009 | A19059
-redes,comentarios_youtube_mencoes,10,2,4.76,4.55,A20174 | M0010
-redes,comentarios_youtube_mencoes,11,2,4.76,4.55,A1074 | M0011
-redes,comentarios_youtube_mencoes,12,2,4.76,9.09,A11868 | M0012
-redes,comentarios_youtube_mencoes,13,2,4.76,4.55,A15723 | M0013
-redes,comentarios_youtube_mencoes,14,2,4.76,4.55,A17413 | M0014
-redes,comentarios_youtube_mencoes,15,2,4.76,4.55,M0015 | A24440
-redes,comentarios_youtube_mencoes,16,2,4.76,4.55,M0016 | A9295
-redes,comentarios_youtube_mencoes,17,2,4.76,4.55,M0017 | A19499
-redes,comentarios_youtube_mencoes,18,2,4.76,4.55,M0018 | A7716
-redes,comentarios_youtube_mencoes,19,2,4.76,4.55,C00980 | M0019
-redes,comentarios_youtube_mencoes,20,2,4.76,4.55,A3711 | M0020
-redes,comentarios_youtube_mencoes,21,2,4.76,4.55,M0021 | A16798
-redes,comentarios_youtube_palavras,1,209,35.42,11.6,so | ficar | medico | querer | passar
-redes,comentarios_youtube_palavras,2,162,27.46,15.15,estar | tomar | perder | kg | mes
-redes,comentarios_youtube_palavras,3,141,23.9,8.8,peso | ano | vida | tratamento | uso
-redes,comentarios_youtube_palavras,4,78,13.22,2.17,dar | video | bom | melhor | vc
-redes,fontes_termos,1,1897,23.46,18.36,Mounjaro | Ozempic | CNN Brasil | O GLOBO | VEJA
-redes,fontes_termos,2,1058,13.08,6.86,caneta emagrecedora | Metrópoles | NeoFeed | Rádio Itatiaia | GZH
-redes,fontes_termos,3,1006,12.44,8.51,"tirzepatida | G1 | tirzepatida manipulada | ICTQ – Instituto de Ciência, Tecnologia e Qualidade | Campo Grande News"
-redes,fontes_termos,4,812,10.04,4.42,caneta para emagrecer | youtube A0259 | youtube A0816 | youtube A0602 | Rádio Centro Oeste
-redes,fontes_termos,5,788,9.75,4.28,caneta do Paraguai | Mounjaro sem receita | Ozempic sem receita | youtube A0167 | youtube A0282
-redes,fontes_termos,6,767,9.49,4.82,Saxenda | liraglutida | x A5324 | youtube A0056 | youtube A0288
-redes,fontes_termos,7,653,8.08,5.37,semaglutida | Assine Abril | Agência Brasil | Afya | Home | Panorama Farmacêutico
-redes,fontes_termos,8,546,6.75,3.85,Wegovy | InfoMoney | Valor Econômico | BBC | x A4605
-redes,fontes_termos,9,507,6.27,3.83,retatrutida | youtube A0254 | youtube A0874 | youtube A0223 | youtube A0448
-redes,hashtags,1,164,29.03,10.25,#shorts | #saude | #canetaemagrecedora | #saúde | #canetasemagrecedoras
-redes,hashtags,2,140,24.78,7.53,#dieta | #retatrutida | #emagrecer | #nutrição | #fitness
-redes,hashtags,3,90,15.93,8.92,#emagrecimento | #mounjaro | #tirzepatida | #emagrecimentosaudavel | #perderpeso
-redes,hashtags,4,87,15.4,6.43,#ozempic | #semaglutida | #glp1 | #wegovy | #saxenda
-redes,hashtags,5,82,14.51,3.59,#obesidade | #perdadepeso | #endocrinologia | #diabetes | #metabolismo
-redes,palavras,1,673,33.32,15.01,caneta | mounjaro | medicamento | tirzepatida | ozempic
-redes,palavras,2,615,30.45,19.57,peso | estar | perder | emagrecer | efeito
-redes,palavras,3,397,19.65,8.97,medico | video | tratamento | saude | emagrecimento
-redes,palavras,4,154,7.62,6.39,paciente | vida | instagram | consulta | informacao
-redes,palavras,5,77,3.81,0.66,glp | controlo | reduzir | saciedade | metabolico
-redes,palavras,6,54,2.67,0.26,po | sie | nie | ze | und
-redes,palavras,7,29,1.44,0.25,cientifico | fonte | referencia | et | al
-corpus,similitude,1,32,32.0,35.08,caneta | emagrecedora | emagrecedoras | anvisa | emagrecer
-corpus,similitude,2,21,21.0,13.73,estar | dose | tomar | semana | sentir
-corpus,similitude,3,15,15.0,9.25,video | canal | inscrever | explicar | instagram
-corpus,similitude,4,12,12.0,11.28,medico | tratamento | obesidade | saude | acompanhamento
-corpus,similitude,5,10,10.0,10.88,peso | perder | kg | perda | mes
-corpus,similitude,6,10,10.0,12.25,mounjaro | ozempic | efeito | tirzepatida | colateral
+redes,comentarios_youtube_mencoes,9,2,4.76,4.55,M0009 | A19126
+redes,comentarios_youtube_mencoes,10,2,4.76,4.55,M0010 | A20241
+redes,comentarios_youtube_mencoes,11,2,4.76,4.55,M0011 | A1074
+redes,comentarios_youtube_mencoes,12,2,4.76,9.09,M0012 | A11935
+redes,comentarios_youtube_mencoes,13,2,4.76,4.55,M0013 | A15790
+redes,comentarios_youtube_mencoes,14,2,4.76,4.55,A17480 | M0014
+redes,comentarios_youtube_mencoes,15,2,4.76,4.55,M0015 | A24507
+redes,comentarios_youtube_mencoes,16,2,4.76,4.55,M0016 | A9362
+redes,comentarios_youtube_mencoes,17,2,4.76,4.55,M0017 | A19566
+redes,comentarios_youtube_mencoes,18,2,4.76,4.55,A7783 | M0018
+redes,comentarios_youtube_mencoes,19,2,4.76,4.55,M0019 | C00980
+redes,comentarios_youtube_mencoes,20,2,4.76,4.55,M0020 | A3723
+redes,comentarios_youtube_mencoes,21,2,4.76,4.55,A16865 | M0021
+redes,comentarios_youtube_palavras,1,228,38.64,14.31,so | ficar | medico | querer | caneta
+redes,comentarios_youtube_palavras,2,143,24.24,14.41,estar | tomar | perder | kg | mes
+redes,comentarios_youtube_palavras,3,132,22.37,6.69,comer | ano | vida | conseguir | emagrecer
+redes,comentarios_youtube_palavras,4,87,14.75,2.37,dar | video | bom | melhor | vc
+redes,fontes_termos,1,1905,23.41,18.04,Mounjaro | Ozempic | CNN Brasil | O GLOBO | VEJA
+redes,fontes_termos,2,1074,13.2,7.11,caneta emagrecedora | Metrópoles | youtube A0179 | Rádio Itatiaia | NeoFeed
+redes,fontes_termos,3,1017,12.5,8.52,"tirzepatida | G1 | tirzepatida manipulada | ICTQ – Instituto de Ciência, Tecnologia e Qualidade | Campo Grande News"
+redes,fontes_termos,4,814,10.0,4.38,caneta para emagrecer | youtube A0259 | youtube A0816 | youtube A0602 | Rádio Centro Oeste
+redes,fontes_termos,5,791,9.72,4.28,caneta do Paraguai | Mounjaro sem receita | Ozempic sem receita | youtube A0167 | youtube A0282
+redes,fontes_termos,6,769,9.45,4.73,Saxenda | liraglutida | x A5391 | youtube A0056 | youtube A0288
+redes,fontes_termos,7,656,8.06,5.47,semaglutida | Assine Abril | Estadão | Agência Brasil | Poder360
+redes,fontes_termos,8,549,6.75,3.73,Wegovy | Valor Econômico | BBC | x A4672 | x A5163
+redes,fontes_termos,9,509,6.26,3.89,retatrutida | youtube A0254 | youtube A0874 | youtube A0223 | youtube A0448
+redes,hashtags,1,217,38.2,28.18,#emagrecimento | #mounjaro | #tirzepatida | #shorts | #obesidade
+redes,hashtags,2,126,22.18,5.0,#saúde | #canetasemagrecedoras | #anvisa | #medicamentos | #viral
+redes,hashtags,3,125,22.01,7.26,#dieta | #emagrecer | #emagrecimentosaudavel | #bemestar | #nutrição
+redes,hashtags,4,91,16.02,6.72,#ozempic | #semaglutida | #glp1 | #wegovy | #saxenda
+redes,hashtags,5,9,1.58,0.49,#antesedepois | #reeducaçãoalimentar | #compulsãoalimentar | #foodnoise | #tirzepatideweightloss
+redes,palavras,1,644,31.91,14.28,caneta | mounjaro | medicamento | tirzepatida | ozempic
+redes,palavras,2,549,27.21,15.99,peso | estar | perder | emagrecer | tomar
+redes,palavras,3,372,18.43,8.68,medico | video | tratamento | saude | emagrecimento
+redes,palavras,4,202,10.01,4.39,canal | paciente | vida | instagram | deixar
+redes,palavras,5,96,4.76,0.96,glp | controlo | reduzir | metabolico | saciedade
+redes,palavras,6,90,4.46,3.95,doenca | consulta | informacao | atuar | crm
+redes,palavras,7,47,2.33,0.27,po | sie | nie | ze | und
+corpus,similitude,1,35,35.0,35.37,caneta | emagrecedora | emagrecedoras | emagrecer | medicamento
+corpus,similitude,2,20,20.0,13.41,estar | dose | tomar | sentir | semana
+corpus,similitude,3,15,15.0,8.94,video | canal | inscrever | instagram | explicar
+corpus,similitude,4,11,11.0,9.85,medico | tratamento | obesidade | acompanhamento | diabetes
+corpus,similitude,5,10,10.0,10.85,peso | perder | kg | perda | estudo
+corpus,similitude,6,7,7.0,10.7,mounjaro | ozempic | efeito | colateral | wegovy
+corpus,similitude,7,2,2.0,1.57,anvisa | aprovar
