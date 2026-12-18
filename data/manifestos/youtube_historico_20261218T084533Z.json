@@ -1,0 +1,52 @@
+{
+  "frente": "youtube_historico",
+  "etapa": "gratis",
+  "run_id": "50259575776",
+  "iniciado_em": "2026-12-18T08:45:33Z",
+  "terminado_em": "2026-12-18T08:45:50Z",
+  "consulta": {
+    "termos": [
+      "semaglutida",
+      "tirzepatida",
+      "liraglutida",
+      "Ozempic",
+      "Wegovy",
+      "Mounjaro",
+      "Saxenda",
+      "caneta emagrecedora",
+      "caneta para emagrecer",
+      "caneta do Paraguai",
+      "tirzepatida manipulada",
+      "semaglutida manipulada",
+      "Ozempic sem receita",
+      "Mounjaro sem receita",
+      "retatrutida"
+    ],
+    "inicio": "2022-05-13",
+    "fim": "2026-12-18",
+    "paginas_por_mes": 1,
+    "ordem": "date",
+    "feitos_neste_run": 23
+  },
+  "universo": {
+    "valor": null,
+    "fonte": "estimativa do YouTube por termo e mês em data/youtube/historico.json; os termos se sobrepõem"
+  },
+  "lido": 15394,
+  "amostra": {
+    "n": 12900,
+    "como": "vídeos distintos, até 50 por termo e mês, ordem por data"
+  },
+  "parou_por": "limite",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/youtube/historico.json",
+      "sha256": "a05b2f4b1c3cc174deccf4b45d8ab88d94e6d7a3b4cac4b1d1e297002f56b29a",
+      "bytes": 133054,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [],
+  "bloqueios": []
+}
