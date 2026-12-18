@@ -1,36 +1,36 @@
 {
   "periodo": {
     "inicio": "2022-05-13",
-    "fim": "2026-12-17"
+    "fim": "2026-12-18"
   },
   "por_termo": [
     {
       "termo": "semaglutida",
-      "universo_estimado": 295392,
+      "universo_estimado": 296225,
       "lido": 250,
-      "distintos": 249,
+      "distintos": 250,
       "paginas": 5,
       "parou_por": "limite",
       "por_mes": {
-        "2026-11": 70,
+        "2026-11": 71,
         "2026-12": 179
       }
     },
     {
       "termo": "tirzepatida",
-      "universo_estimado": 238593,
+      "universo_estimado": 239706,
       "lido": 250,
-      "distintos": 248,
+      "distintos": 244,
       "paginas": 5,
       "parou_por": "limite",
       "por_mes": {
-        "2026-11": 96,
+        "2026-11": 92,
         "2026-12": 152
       }
     },
     {
       "termo": "liraglutida",
-      "universo_estimado": 24897,
+      "universo_estimado": 24931,
       "lido": 250,
       "distintos": 250,
       "paginas": 5,
@@ -74,50 +74,50 @@
     },
     {
       "termo": "Ozempic",
-      "universo_estimado": 973422,
+      "universo_estimado": 974959,
+      "lido": 250,
+      "distintos": 250,
+      "paginas": 5,
+      "parou_por": "limite",
+      "por_mes": {
+        "2026-11": 42,
+        "2026-12": 208
+      }
+    },
+    {
+      "termo": "Wegovy",
+      "universo_estimado": 200276,
+      "lido": 250,
+      "distintos": 248,
+      "paginas": 5,
+      "parou_por": "limite",
+      "por_mes": {
+        "2026-10": 44,
+        "2026-11": 89,
+        "2026-12": 115
+      }
+    },
+    {
+      "termo": "Mounjaro",
+      "universo_estimado": 549597,
+      "lido": 250,
+      "distintos": 245,
+      "paginas": 5,
+      "parou_por": "limite",
+      "por_mes": {
+        "2026-11": 71,
+        "2026-12": 174
+      }
+    },
+    {
+      "termo": "Saxenda",
+      "universo_estimado": 54313,
       "lido": 250,
       "distintos": 249,
       "paginas": 5,
       "parou_por": "limite",
       "por_mes": {
-        "2026-11": 39,
-        "2026-12": 210
-      }
-    },
-    {
-      "termo": "Wegovy",
-      "universo_estimado": 199912,
-      "lido": 250,
-      "distintos": 250,
-      "paginas": 5,
-      "parou_por": "limite",
-      "por_mes": {
-        "2026-10": 42,
-        "2026-11": 88,
-        "2026-12": 120
-      }
-    },
-    {
-      "termo": "Mounjaro",
-      "universo_estimado": 548149,
-      "lido": 250,
-      "distintos": 250,
-      "paginas": 5,
-      "parou_por": "limite",
-      "por_mes": {
-        "2026-11": 73,
-        "2026-12": 177
-      }
-    },
-    {
-      "termo": "Saxenda",
-      "universo_estimado": 54294,
-      "lido": 250,
-      "distintos": 250,
-      "paginas": 5,
-      "parou_por": "limite",
-      "por_mes": {
-        "2024-07": 7,
+        "2024-07": 2,
         "2024-08": 5,
         "2024-09": 7,
         "2024-10": 3,
@@ -141,46 +141,46 @@
         "2026-04": 2,
         "2026-05": 2,
         "2026-06": 3,
-        "2026-07": 7,
+        "2026-07": 6,
         "2026-08": 2,
         "2026-09": 7,
         "2026-10": 9,
-        "2026-11": 11,
-        "2026-12": 15
+        "2026-11": 12,
+        "2026-12": 19
       }
     },
     {
       "termo": "caneta emagrecedora",
-      "universo_estimado": 54015,
+      "universo_estimado": 54173,
       "lido": 250,
-      "distintos": 249,
+      "distintos": 250,
       "paginas": 5,
       "parou_por": "limite",
       "por_mes": {
-        "2026-10": 22,
-        "2026-11": 80,
-        "2026-12": 147
+        "2026-10": 16,
+        "2026-11": 74,
+        "2026-12": 160
       }
     },
     {
       "termo": "caneta para emagrecer",
       "universo_estimado": 1000000,
       "lido": 250,
-      "distintos": 244,
+      "distintos": 250,
       "paginas": 5,
       "parou_por": "limite",
       "por_mes": {
-        "2026-09": 61,
-        "2026-10": 38,
+        "2026-09": 55,
+        "2026-10": 44,
         "2026-11": 62,
-        "2026-12": 83
+        "2026-12": 89
       }
     },
     {
       "termo": "caneta do Paraguai",
       "universo_estimado": 1000000,
-      "lido": 192,
-      "distintos": 189,
+      "lido": 196,
+      "distintos": 196,
       "paginas": 4,
       "parou_por": "fim_dos_resultados",
       "por_mes": {
@@ -206,27 +206,27 @@
         "2025-12": 2,
         "2026-01": 28,
         "2026-02": 6,
-        "2026-03": 6,
+        "2026-03": 5,
         "2026-04": 6,
-        "2026-05": 5,
-        "2026-06": 9,
-        "2026-07": 12,
-        "2026-08": 6,
-        "2026-09": 15,
-        "2026-10": 7,
-        "2026-11": 24,
-        "2026-12": 28
+        "2026-05": 6,
+        "2026-06": 10,
+        "2026-07": 13,
+        "2026-08": 7,
+        "2026-09": 16,
+        "2026-10": 8,
+        "2026-11": 25,
+        "2026-12": 29
       }
     },
     {
       "termo": "tirzepatida manipulada",
-      "universo_estimado": 151793,
+      "universo_estimado": 151563,
       "lido": 250,
-      "distintos": 250,
+      "distintos": 249,
       "paginas": 5,
       "parou_por": "limite",
       "por_mes": {
-        "2025-05": 3,
+        "2025-05": 2,
         "2025-06": 4,
         "2025-07": 5,
         "2025-08": 8,
@@ -239,8 +239,8 @@
         "2026-03": 9,
         "2026-04": 11,
         "2026-05": 8,
-        "2026-06": 16,
-        "2026-07": 12,
+        "2026-06": 15,
+        "2026-07": 13,
         "2026-08": 23,
         "2026-09": 16,
         "2026-10": 15,
@@ -250,7 +250,7 @@
     },
     {
       "termo": "semaglutida manipulada",
-      "universo_estimado": 77755,
+      "universo_estimado": 78379,
       "lido": 72,
       "distintos": 72,
       "paginas": 2,
@@ -286,9 +286,9 @@
     },
     {
       "termo": "Ozempic sem receita",
-      "universo_estimado": 731557,
-      "lido": 161,
-      "distintos": 161,
+      "universo_estimado": 732024,
+      "lido": 162,
+      "distintos": 162,
       "paginas": 4,
       "parou_por": "fim_dos_resultados",
       "por_mes": {
@@ -327,7 +327,7 @@
         "2025-05": 7,
         "2025-06": 9,
         "2025-07": 4,
-        "2025-08": 9,
+        "2025-08": 8,
         "2025-10": 3,
         "2025-11": 3,
         "2025-12": 1,
@@ -336,19 +336,19 @@
         "2026-04": 3,
         "2026-05": 4,
         "2026-06": 10,
-        "2026-07": 8,
+        "2026-07": 9,
         "2026-08": 6,
         "2026-09": 3,
         "2026-10": 4,
         "2026-11": 8,
-        "2026-12": 5
+        "2026-12": 6
       }
     },
     {
       "termo": "Mounjaro sem receita",
-      "universo_estimado": 544705,
-      "lido": 184,
-      "distintos": 184,
+      "universo_estimado": 545850,
+      "lido": 183,
+      "distintos": 182,
       "paginas": 4,
       "parou_por": "fim_dos_resultados",
       "por_mes": {
@@ -360,7 +360,7 @@
         "2024-11": 1,
         "2025-01": 1,
         "2025-03": 4,
-        "2025-04": 6,
+        "2025-04": 5,
         "2025-05": 10,
         "2025-06": 4,
         "2025-07": 15,
@@ -368,38 +368,38 @@
         "2025-09": 14,
         "2025-10": 11,
         "2025-11": 6,
-        "2025-12": 6,
+        "2025-12": 5,
         "2026-01": 10,
         "2026-02": 8,
         "2026-03": 8,
         "2026-04": 7,
-        "2026-05": 3,
+        "2026-05": 4,
         "2026-06": 5,
         "2026-07": 10,
         "2026-08": 5,
-        "2026-09": 15,
-        "2026-10": 6,
+        "2026-09": 14,
+        "2026-10": 4,
         "2026-11": 6,
-        "2026-12": 6
+        "2026-12": 8
       }
     },
     {
       "termo": "retatrutida",
-      "universo_estimado": 37908,
+      "universo_estimado": 38079,
       "lido": 250,
-      "distintos": 247,
+      "distintos": 249,
       "paginas": 5,
       "parou_por": "limite",
       "por_mes": {
-        "2026-10": 25,
-        "2026-11": 109,
-        "2026-12": 113
+        "2026-10": 18,
+        "2026-11": 110,
+        "2026-12": 121
       }
     }
   ],
-  "videos_distintos": 3084,
-  "videos_com_detalhe": 3084,
-  "canais_distintos": 1956,
+  "videos_distintos": 3082,
+  "videos_com_detalhe": 3082,
+  "canais_distintos": 1953,
   "por_mes": {
     "2022-06": 1,
     "2022-07": 3,
@@ -425,7 +425,7 @@
     "2024-04": 8,
     "2024-05": 6,
     "2024-06": 5,
-    "2024-07": 15,
+    "2024-07": 10,
     "2024-08": 13,
     "2024-09": 15,
     "2024-10": 10,
@@ -434,31 +434,31 @@
     "2025-01": 9,
     "2025-02": 13,
     "2025-03": 25,
-    "2025-04": 31,
-    "2025-05": 48,
+    "2025-04": 30,
+    "2025-05": 47,
     "2025-06": 45,
     "2025-07": 40,
-    "2025-08": 75,
+    "2025-08": 74,
     "2025-09": 47,
-    "2025-10": 49,
+    "2025-10": 50,
     "2025-11": 40,
-    "2025-12": 35,
+    "2025-12": 34,
     "2026-01": 65,
     "2026-02": 45,
-    "2026-03": 37,
+    "2026-03": 36,
     "2026-04": 33,
-    "2026-05": 24,
+    "2026-05": 26,
     "2026-06": 51,
-    "2026-07": 47,
-    "2026-08": 49,
-    "2026-09": 122,
-    "2026-10": 175,
-    "2026-11": 654,
-    "2026-12": 1163
+    "2026-07": 49,
+    "2026-08": 50,
+    "2026-09": 116,
+    "2026-10": 170,
+    "2026-11": 647,
+    "2026-12": 1183
   },
-  "visualizacoes_soma": 178799680,
-  "comentarios_soma": 174763,
-  "videos_em_mais_de_um_termo": 236,
-  "obtido_em": "2026-12-17T17:52:36Z",
-  "run_id": "50118964356"
+  "visualizacoes_soma": 177082216,
+  "comentarios_soma": 174264,
+  "videos_em_mais_de_um_termo": 245,
+  "obtido_em": "2026-12-18T08:21:54Z",
+  "run_id": "50255955625"
 }

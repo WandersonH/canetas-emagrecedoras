@@ -1,0 +1,51 @@
+{
+  "frente": "checagens",
+  "etapa": "gratis",
+  "run_id": "50255955625",
+  "iniciado_em": "2026-12-18T08:44:11Z",
+  "terminado_em": "2026-12-18T08:44:16Z",
+  "consulta": {
+    "termos": [
+      "semaglutida",
+      "tirzepatida",
+      "liraglutida",
+      "Ozempic",
+      "Wegovy",
+      "Mounjaro",
+      "Saxenda",
+      "caneta emagrecedora",
+      "caneta para emagrecer",
+      "caneta do Paraguai",
+      "tirzepatida manipulada",
+      "semaglutida manipulada",
+      "Ozempic sem receita",
+      "Mounjaro sem receita",
+      "retatrutida"
+    ],
+    "inicio": "2022-05-13",
+    "fim": "2026-12-18",
+    "idioma": "pt",
+    "max_paginas_por_termo": 3
+  },
+  "universo": {
+    "valor": null,
+    "fonte": "A Fact Check Tools API não informa quantas checagens existem."
+  },
+  "lido": 4,
+  "amostra": {
+    "n": 4,
+    "como": "checagens distintas (link da agência) com data dentro do período lido"
+  },
+  "parou_por": "fim_dos_resultados",
+  "custo_usd": 0,
+  "arquivos": [
+    {
+      "caminho": "data/checagens/checagens.json",
+      "sha256": "497c61ecc374b469808ccaec37a92cca18e547e0f2c50dd169265af180bd0169",
+      "bytes": 2385,
+      "linhas": null
+    }
+  ],
+  "arquivos_privados": [],
+  "bloqueios": []
+}

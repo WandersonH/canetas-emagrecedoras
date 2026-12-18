@@ -1,23 +1,24 @@
 {
   "nota": "Gerado por scripts/build_estado.py a partir dos manifestos. Campo null é dado ausente.",
-  "manifestos_lidos": 70,
+  "manifestos_lidos": 74,
   "frentes": [
     {
       "id": "youtube",
       "nome": "YouTube",
       "via": "YouTube Data API",
       "paga": false,
-      "coletas": 2,
+      "coletas": 3,
       "universo": null,
       "universo_fonte": "O YouTube informa só uma estimativa por termo (pageInfo.totalResults), registrada em data/youtube/agregado.json; os termos se sobrepõem e a soma não é universo.",
-      "lido": 3359,
-      "amostra": 3084,
+      "lido": 3363,
+      "amostra": 3082,
       "amostra_como": "vídeos distintos da busca por data, até 5 páginas de 50 por termo",
       "cobertura": "parcial",
-      "ultima_coleta": "2026-12-17T17:53:25Z",
+      "ultima_coleta": "2026-12-18T08:22:34Z",
       "runs": [
         "45261726207",
-        "50118964356"
+        "50118964356",
+        "50255955625"
       ]
     },
     {
@@ -25,18 +26,19 @@
       "nome": "Google Trends",
       "via": "consulta pública",
       "paga": false,
-      "coletas": 3,
+      "coletas": 4,
       "universo": null,
       "universo_fonte": "O Google Trends dá índice relativo de 0 a 100, sem total de buscas.",
       "lido": 964,
       "amostra": 4,
       "amostra_como": "grupos de termos com série semanal no Brasil (índice 0-100)",
       "cobertura": "completa",
-      "ultima_coleta": "2026-12-17T17:55:21Z",
+      "ultima_coleta": "2026-12-18T08:25:20Z",
       "runs": [
         "45264522808",
         "45331537196",
-        "50118964356"
+        "50118964356",
+        "50255955625"
       ]
     },
     {
@@ -44,18 +46,19 @@
       "nome": "Imprensa",
       "via": "Google Notícias (RSS)",
       "paga": false,
-      "coletas": 3,
+      "coletas": 4,
       "universo": null,
       "universo_fonte": "O Google Notícias não informa o total de resultados.",
-      "lido": 14585,
-      "amostra": 9961,
+      "lido": 14577,
+      "amostra": 9920,
       "amostra_como": "notícias distintas (link) do RSS, por termo e mês, até 100 por consulta",
       "cobertura": "parcial",
-      "ultima_coleta": "2026-12-17T18:15:33Z",
+      "ultima_coleta": "2026-12-18T08:44:11Z",
       "runs": [
         "45264522808",
         "45331537196",
-        "50118964356"
+        "50118964356",
+        "50255955625"
       ]
     },
     {
@@ -63,18 +66,19 @@
       "nome": "Checagens",
       "via": "Google Fact Check Tools API",
       "paga": false,
-      "coletas": 3,
+      "coletas": 4,
       "universo": null,
       "universo_fonte": "A Fact Check Tools API não informa quantas checagens existem.",
       "lido": 4,
       "amostra": 4,
       "amostra_como": "checagens distintas (link da agência) com data dentro do período lido",
       "cobertura": "parcial",
-      "ultima_coleta": "2026-12-17T18:15:40Z",
+      "ultima_coleta": "2026-12-18T08:44:16Z",
       "runs": [
         "45264522808",
         "45331537196",
-        "50118964356"
+        "50118964356",
+        "50255955625"
       ]
     },
     {
